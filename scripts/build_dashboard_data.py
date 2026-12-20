@@ -29,11 +29,65 @@ DATASETS = {
 }
 
 
+def compute_pareto_flags(models: list[dict[str, Any]]) -> None:
+    """Annotate each benchmark model in-place with fp_score and is_pareto_optimal."""
+    for a in models:
+        aa_a = a.get("aa_index")
+        cost_a = a.get("cost_per_task_usd")
+        if aa_a and cost_a and cost_a > 0:
+            a["fp_score"] = round(aa_a / cost_a, 2)
+        else:
+            a["fp_score"] = None
+
+        if not (isinstance(aa_a, (int, float)) and isinstance(cost_a, (int, float)) and cost_a > 0):
+            a["is_pareto_optimal"] = False
+            continue
+
+        dominated = False
+        for b in models:
+            if b is a:
+                continue
+            aa_b = b.get("aa_index")
+            cost_b = b.get("cost_per_task_usd")
+            if not (isinstance(aa_b, (int, float)) and isinstance(cost_b, (int, float)) and cost_b > 0):
+                continue
+            if aa_b >= aa_a and cost_b <= cost_a and (aa_b > aa_a or cost_b < cost_a):
+                dominated = True
+                break
+        a["is_pareto_optimal"] = not dominated
+
+
+def sanitize_openrouter_models(models: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    cleaned: list[dict[str, Any]] = []
+    for m in models:
+        in_p = m.get("input_per_1m_usd")
+        out_p = m.get("output_per_1m_usd")
+        if in_p is not None and in_p < 0:
+            in_p = None
+        if out_p is not None and out_p < 0:
+            out_p = None
+        is_dynamic = bool(m.get("is_dynamic")) or in_p is None or out_p is None
+        is_free = (not is_dynamic) and in_p == 0.0 and out_p == 0.0
+        cleaned.append(
+            {
+                "id": m.get("id"),
+                "name": m.get("name"),
+                "context_length": m.get("context_length"),
+                "input_per_1m_usd": in_p,
+                "output_per_1m_usd": out_p,
+                "is_free": is_free,
+                "is_dynamic": is_dynamic,
+            }
+        )
+    return cleaned
+
+
 def build_bundle(data_dir: Path = DATA_DIR) -> dict[str, Any]:
     bundle: dict[str, Any] = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "datasets": {},
         "snapshot_summary": None,
+        "openrouter_models": [],
     }
 
     for key, filename in DATASETS.items():
@@ -42,22 +96,35 @@ def build_bundle(data_dir: Path = DATA_DIR) -> dict[str, Any]:
             raise FileNotFoundError(f"Veri dosyası bulunamadı: {path}")
         bundle["datasets"][key] = json.loads(path.read_text(encoding="utf-8"))
 
-    # Compute F/P scores for benchmarks so the frontend and CLI share identical math
-    for model in bundle["datasets"]["benchmarks"].get("models", []):
-        aa = model.get("aa_index")
-        cost = model.get("cost_per_task_usd")
-        if aa and cost and cost > 0:
-            model["fp_score"] = round(aa / cost, 2)
+    # Compute F/P scores and Pareto frontier flags so frontend and CLI share identical math
+    compute_pareto_flags(bundle["datasets"]["benchmarks"].get("models", []))
+
+    # Compute break-even FX rates for subscriptions (with VAT)
+    subs_ds = bundle["datasets"]["subscriptions"]
+    vat = subs_ds.get("reference_fx", {}).get("tr_vat_rate", 0.20)
+    for sub in subs_ds.get("subscriptions", []):
+        us_usd = sub.get("us_web_usd")
+        local_try = sub.get("tr_store_or_local_try")
+        if (
+            isinstance(us_usd, (int, float))
+            and us_usd > 0
+            and isinstance(local_try, (int, float))
+            and local_try > 0
+        ):
+            sub["break_even_fx_with_vat"] = round(local_try / (us_usd * (1 + vat)), 2)
         else:
-            model["fp_score"] = None
+            sub["break_even_fx_with_vat"] = None
 
     snapshot_path = data_dir / "snapshots" / "latest_models.json"
     if snapshot_path.exists():
         snap = json.loads(snapshot_path.read_text(encoding="utf-8"))
+        sanitized = sanitize_openrouter_models(snap.get("models", []))
+        bundle["openrouter_models"] = sanitized
         bundle["snapshot_summary"] = {
             "updated_at": snap.get("updated_at"),
-            "total_models": snap.get("total_models", 0),
-            "free_models_count": snap.get("free_models_count", 0),
+            "total_models": len(sanitized),
+            "free_models_count": sum(1 for m in sanitized if m["is_free"]),
+            "dynamic_models_count": sum(1 for m in sanitized if m["is_dynamic"]),
         }
 
     return bundle
@@ -79,7 +146,7 @@ def main() -> None:
             shutil.copy2(asset, DOCS_ASSETS_DIR / asset.name)
     print(
         f"Dashboard paketi oluşturuldu: {BUNDLE_JSON_PATH} ve {BUNDLE_JS_PATH} "
-        f"({len(bundle['datasets'])} veri seti)."
+        f"({len(bundle['datasets'])} veri seti, {len(bundle['openrouter_models'])} OpenRouter modeli)."
     )
 
 

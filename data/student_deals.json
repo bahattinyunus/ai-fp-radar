@@ -220,6 +220,7 @@
       "id": "gemini-38-flash-price-hike",
       "event": "Gemini 3.8 Flash API fiyatı 2x zamlanıyor ($0,75/$3,75 -> $1,50/$7,50)",
       "date": "2027-01-01",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
       "checked_at": "2026-12-20"
     }
   ]

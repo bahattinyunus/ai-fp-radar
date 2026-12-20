@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-fp-radar"
+version = "0.2.0"
+description = "Yapay zeka F/P benchmarklari, Turkiye kanal arbitraji, API maliyet simulatoru, gizlilik/ZDR matrisi ve CLI araci."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/bahattinyunus/ai-fp-radar"
+Repository = "https://github.com/bahattinyunus/ai-fp-radar"
+
+[project.scripts]
+ai-fp-radar = "scripts.fp_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scripts*"]

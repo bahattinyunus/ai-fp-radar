@@ -18,11 +18,22 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Validate datasets against AGENTS.md rules
         run: python scripts/validate_data.py
 
       - name: Build dashboard data bundle
         run: python scripts/build_dashboard_data.py
+
+      - name: Validate dashboard bundle sync
+        run: python scripts/validate_data.py --check-bundle
+
+      - name: Check frontend JavaScript syntax
+        run: node --check docs/app.js
 
       - name: Run unit tests
         run: python -m unittest discover -s tests -v

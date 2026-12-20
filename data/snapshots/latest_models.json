@@ -2,6 +2,7 @@
   "updated_at": "2026-12-20T08:45:57.550267+00:00",
   "total_models": 479,
   "free_models_count": 18,
+  "dynamic_models_count": 9,
   "models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -9,7 +10,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -17,7 +19,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -25,7 +28,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -33,7 +37,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "google/lyria-4",
@@ -41,7 +46,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -49,7 +55,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -57,7 +64,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -65,7 +73,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -73,7 +82,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -81,7 +91,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "openrouter/free",
@@ -89,7 +100,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "prime-intellect/intellect-4:free",
@@ -97,7 +109,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -105,7 +118,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "scaledown/toolcall-fast:free",
@@ -113,7 +127,8 @@
       "context_length": 100000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "scaledown/toolcall:free",
@@ -121,7 +136,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3:free",
@@ -129,7 +145,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -137,7 +154,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -145,79 +163,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
-      "is_free": true
-    },
-    {
-      "id": "nvidia/switchyard",
-      "name": "NVIDIA: Switchyard",
-      "context_length": 1000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/auto",
-      "name": "Auto Router",
-      "context_length": 2000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/auto-beta",
-      "name": "Auto Router (Beta)",
-      "context_length": 2000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/auto-code",
-      "name": "Auto Code",
-      "context_length": 2000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/bodybuilder",
-      "name": "Body Builder (beta)",
-      "context_length": 128000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/fusion",
-      "name": "OpenRouter: Fusion",
-      "context_length": 1000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "openrouter/pareto-code",
-      "name": "Pareto Code Router",
-      "context_length": 2000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "typesafe/jev-router",
-      "name": "TypeSafe: Jev Router",
-      "context_length": 1000000,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
-    },
-    {
-      "id": "~unbiased/pareto-latest",
-      "name": "Pareto Latest",
-      "context_length": 262144,
-      "input_per_1m_usd": -1000000.0,
-      "output_per_1m_usd": -1000000.0,
-      "is_free": false
+      "is_free": true,
+      "is_dynamic": false
     },
     {
       "id": "scaledown/extract",
@@ -225,7 +172,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.04,
       "output_per_1m_usd": 0.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "scaledown/summarize",
@@ -233,7 +181,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.04,
       "output_per_1m_usd": 0.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -241,7 +190,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.029,
       "output_per_1m_usd": 0.03,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inclusionai/ling-3.0-flash",
@@ -249,7 +199,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.021,
       "output_per_1m_usd": 0.063,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -257,7 +208,8 @@
       "context_length": 8192,
       "input_per_1m_usd": 0.04,
       "output_per_1m_usd": 0.05,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
@@ -265,7 +217,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.023,
       "output_per_1m_usd": 0.068,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
@@ -273,7 +226,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.02,
       "output_per_1m_usd": 0.096,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -281,7 +235,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0248,
       "output_per_1m_usd": 0.099,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -289,7 +244,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.08,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -297,7 +253,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.08,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-oss-20b:batch",
@@ -305,7 +262,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.024,
       "output_per_1m_usd": 0.112,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -313,7 +271,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.032,
       "output_per_1m_usd": 0.117,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/ministral-8b-2512:batch",
@@ -321,7 +280,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.075,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -329,7 +289,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.03,
       "output_per_1m_usd": 0.12,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -337,7 +298,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -345,7 +307,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.03,
       "output_per_1m_usd": 0.13,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -353,7 +316,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.03,
       "output_per_1m_usd": 0.13,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -361,7 +325,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.042,
       "output_per_1m_usd": 0.12,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-oss-120b:batch",
@@ -369,7 +334,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.0296,
       "output_per_1m_usd": 0.136,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -377,7 +343,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.02,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/nova-micro-v1",
@@ -385,7 +352,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.035,
       "output_per_1m_usd": 0.14,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inference-net/schematron-v2-turbo",
@@ -393,7 +361,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.03,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -401,7 +370,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.035,
       "output_per_1m_usd": 0.149,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cohere/command-r7b-12-2024",
@@ -409,7 +379,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.0375,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "gryphe/mythomax-l2-13b",
@@ -417,7 +388,8 @@
       "context_length": 4096,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.11,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -425,7 +397,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.048,
       "output_per_1m_usd": 0.144,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -433,7 +406,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -441,7 +415,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -449,7 +424,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -457,7 +433,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "rekaai/reka-edge",
@@ -465,7 +442,8 @@
       "context_length": 16384,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -473,7 +451,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.029,
       "output_per_1m_usd": 0.175,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-oss-120b",
@@ -481,7 +460,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.037,
       "output_per_1m_usd": 0.17,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -489,7 +469,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen4-35b-a3b:batch",
@@ -497,7 +478,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.03,
       "output_per_1m_usd": 0.18,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "microsoft/phi-4",
@@ -505,7 +487,8 @@
       "context_length": 16384,
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.14,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "prism-ml/ternary-bonsai-2-9b",
@@ -513,7 +496,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.13,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-9b",
@@ -521,7 +505,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.085,
       "output_per_1m_usd": 0.125,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -529,7 +514,8 @@
       "context_length": 8192,
       "input_per_1m_usd": 0.044,
       "output_per_1m_usd": 0.177,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -537,7 +523,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.0562,
       "output_per_1m_usd": 0.1688,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -545,7 +532,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.042,
       "output_per_1m_usd": 0.184,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~z-ai/glm-flash-latest",
@@ -553,7 +541,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.042,
       "output_per_1m_usd": 0.184,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
@@ -561,7 +550,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.18,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~deepseek/deepseek-v4-flash-latest",
@@ -569,7 +559,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.18,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-flash",
@@ -577,7 +568,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.09,
       "output_per_1m_usd": 0.18,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
@@ -585,7 +577,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inference-net/schematron-v2-small",
@@ -593,7 +586,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.23,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "liquid/lfm-3-1.7b",
@@ -601,7 +595,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -609,7 +604,8 @@
       "context_length": 300000,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.24,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -617,7 +613,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -625,7 +622,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.225,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/ministral-8b-2512",
@@ -633,7 +631,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3-nano-30b-a3b",
@@ -641,7 +640,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.24,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-luna-pro:batch",
@@ -649,7 +649,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-luna:batch",
@@ -657,7 +658,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling-2-mini:tee",
@@ -665,7 +667,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.24,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
@@ -673,7 +676,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "rekaai/reka-flash-3",
@@ -681,7 +685,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -689,7 +694,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.084,
       "output_per_1m_usd": 0.24,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -697,7 +703,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.065,
       "output_per_1m_usd": 0.26,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tencent/hy4-flash",
@@ -705,7 +712,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.281,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -713,7 +721,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.18,
       "output_per_1m_usd": 0.18,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-14b",
@@ -721,7 +730,8 @@
       "context_length": 40960,
       "input_per_1m_usd": 0.12,
       "output_per_1m_usd": 0.24,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-32b",
@@ -729,7 +739,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.28,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
@@ -737,7 +748,8 @@
       "context_length": 8192,
       "input_per_1m_usd": 0.074,
       "output_per_1m_usd": 0.295,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tencent/hy-mt2-7b",
@@ -745,7 +757,8 @@
       "context_length": 8192,
       "input_per_1m_usd": 0.074,
       "output_per_1m_usd": 0.295,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-small-2603:batch",
@@ -753,7 +766,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.3,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-mini:batch",
@@ -761,7 +775,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.3,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -769,7 +784,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.33,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -777,7 +793,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.098,
       "output_per_1m_usd": 0.294,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -785,7 +802,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.096,
       "output_per_1m_usd": 0.296,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-4-scout",
@@ -793,7 +811,8 @@
       "context_length": 1310720,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.3,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -801,7 +820,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/voxtral-small-24b-2507",
@@ -809,7 +829,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.3,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -817,7 +838,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.3,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -825,7 +847,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.35,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "xiaomi/mimo-v2.6-flash",
@@ -833,7 +856,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.14,
       "output_per_1m_usd": 0.28,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "upstage/solar-pro-4-contributor",
@@ -841,7 +865,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.09,
       "output_per_1m_usd": 0.36,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5-nano",
@@ -849,7 +874,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -857,7 +883,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.0605,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -865,7 +892,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -873,7 +901,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.12,
       "output_per_1m_usd": 0.36,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "bytedance-seed/seed-2.0-mini",
@@ -881,7 +910,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-2.5-flash-lite",
@@ -889,7 +919,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4.1-nano",
@@ -897,7 +928,8 @@
       "context_length": 1047576,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "prime-intellect/intellect-4",
@@ -905,7 +937,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -913,7 +946,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.125,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -921,7 +955,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.48,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-3-27b-it",
@@ -929,7 +964,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.45,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-oss-safeguard-20b",
@@ -937,7 +973,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.17,
       "output_per_1m_usd": 0.36,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "particle-ai/particle-1",
@@ -945,7 +982,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "prism-ml/ternary-bonsai-2-27b",
@@ -953,7 +991,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-flash:tee",
@@ -961,7 +1000,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~z-ai/glm-flash-latest:tee",
@@ -969,7 +1009,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-haiku-5.5",
@@ -977,7 +1018,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-ember",
@@ -985,7 +1027,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/codestral-2508:batch",
@@ -993,7 +1036,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.45,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-luna",
@@ -1001,7 +1045,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-luna-pro",
@@ -1009,7 +1054,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~anthropic/claude-haiku-latest",
@@ -1017,7 +1063,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~openai/gpt-luna-latest",
@@ -1025,7 +1072,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -1033,7 +1081,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -1041,7 +1090,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.47,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-30b-a3b",
@@ -1049,7 +1099,8 @@
       "context_length": 40960,
       "input_per_1m_usd": 0.12,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -1057,7 +1108,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.47,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-omni-flash",
@@ -1065,7 +1117,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.47,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -1073,7 +1126,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.034,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~deepseek/deepseek-flash-latest",
@@ -1081,7 +1135,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.034,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v3.2",
@@ -1089,7 +1144,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 0.38,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-235b-a22b-2507",
@@ -1097,7 +1153,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.09,
       "output_per_1m_usd": 0.55,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -1105,7 +1162,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v3.2-exp",
@@ -1113,7 +1171,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.27,
       "output_per_1m_usd": 0.41,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-luna-pro:batch",
@@ -1121,7 +1180,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-luna:batch",
@@ -1129,7 +1189,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-nano:batch",
@@ -1137,7 +1198,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.625,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cohere/command-r-08-2024",
@@ -1145,7 +1207,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "liquid/lfm-2.5-24b-a2b",
@@ -1153,7 +1216,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.7,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -1161,7 +1225,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-small-2603",
@@ -1169,7 +1234,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-mini",
@@ -1177,7 +1243,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-mini-2024-07-18",
@@ -1185,7 +1252,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -1193,7 +1261,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -1201,7 +1270,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "upstage/solar-pro4",
@@ -1209,7 +1279,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen-2.5-72b-instruct",
@@ -1217,7 +1288,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.36,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -1225,7 +1297,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thedrummer/cydonia-24b-v4.1",
@@ -1233,7 +1306,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 0.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thedrummer/unslopnemo-12b",
@@ -1241,7 +1315,8 @@
       "context_length": 1024000,
       "input_per_1m_usd": 0.4,
       "output_per_1m_usd": 0.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -1249,7 +1324,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.065,
       "output_per_1m_usd": 0.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -1257,7 +1333,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.2156,
       "output_per_1m_usd": 0.6468,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-lite-image:batch",
@@ -1265,7 +1342,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.125,
       "output_per_1m_usd": 0.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-lite:batch",
@@ -1273,7 +1351,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.125,
       "output_per_1m_usd": 0.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -1281,7 +1360,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.351,
       "output_per_1m_usd": 0.555,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-coder-next",
@@ -1289,7 +1369,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.12,
       "output_per_1m_usd": 0.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -1297,7 +1378,8 @@
       "context_length": 261795,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -1305,7 +1387,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 0.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4.1-mini:batch",
@@ -1313,7 +1396,8 @@
       "context_length": 1047576,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -1321,7 +1405,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 0.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -1329,7 +1414,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.12,
       "output_per_1m_usd": 0.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen-plus",
@@ -1337,7 +1423,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 0.78,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -1345,7 +1432,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 0.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m3:batch",
@@ -1353,7 +1441,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.224,
       "output_per_1m_usd": 0.88,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.7-plus:batch",
@@ -1361,7 +1450,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.23,
       "output_per_1m_usd": 0.92,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-coder-flash",
@@ -1369,7 +1459,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.195,
       "output_per_1m_usd": 0.975,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -1377,7 +1468,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 0.95,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inclusionai/ling-3.2-flash",
@@ -1385,7 +1477,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 0.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-glimmer-30b:batch",
@@ -1393,7 +1486,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.24,
       "output_per_1m_usd": 0.96,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/codestral-2508",
@@ -1401,7 +1495,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 0.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-4.6v",
@@ -1409,7 +1504,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 0.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -1417,7 +1513,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 1.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -1425,7 +1522,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v3.1-terminus",
@@ -1433,7 +1531,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.27,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-chat",
@@ -1441,7 +1540,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.2574,
       "output_per_1m_usd": 1.0287,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemma-2-27b-it",
@@ -1449,7 +1549,8 @@
       "context_length": 8192,
       "input_per_1m_usd": 0.65,
       "output_per_1m_usd": 0.65,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-coder",
@@ -1457,7 +1558,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-4.5-air",
@@ -1465,7 +1567,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -1473,7 +1576,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.435,
       "output_per_1m_usd": 0.87,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.6-flash",
@@ -1481,7 +1585,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.1875,
       "output_per_1m_usd": 1.125,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling-small:batch",
@@ -1489,7 +1594,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.36,
       "output_per_1m_usd": 0.96,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "stepfun/step-3.7-flash",
@@ -1497,7 +1603,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-4-maverick",
@@ -1505,7 +1612,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.35,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thedrummer/skyfall-36b-v2",
@@ -1513,7 +1621,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.55,
       "output_per_1m_usd": 0.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-3.3-70b-instruct",
@@ -1521,7 +1630,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.59,
       "output_per_1m_usd": 0.79,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.5-flash-lite:batch",
@@ -1529,7 +1639,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 1.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "morph/morph-v3-large:batch",
@@ -1537,7 +1648,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.45,
       "output_per_1m_usd": 0.95,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -1545,7 +1657,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-luna-pro",
@@ -1553,7 +1666,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -1561,7 +1675,8 @@
       "context_length": 1024000,
       "input_per_1m_usd": 0.28,
       "output_per_1m_usd": 1.13,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -1569,7 +1684,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.72,
       "output_per_1m_usd": 0.72,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-nano",
@@ -1577,7 +1693,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3",
@@ -1585,7 +1702,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.0697,
       "output_per_1m_usd": 1.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
@@ -1593,7 +1711,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "inclusionai/ling-3.2-air",
@@ -1601,7 +1720,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-glimmer-1.5",
@@ -1609,7 +1729,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -1617,7 +1738,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -1625,7 +1747,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m3",
@@ -1633,7 +1756,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "motif-technologies/motif-3",
@@ -1641,7 +1765,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -1649,7 +1774,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -1657,7 +1783,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3:batch",
@@ -1665,7 +1792,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.28,
       "output_per_1m_usd": 1.249,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.7-plus",
@@ -1673,7 +1801,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.32,
       "output_per_1m_usd": 1.28,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-flashx",
@@ -1681,7 +1810,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.37,
       "output_per_1m_usd": 1.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
@@ -1689,7 +1819,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.37,
       "output_per_1m_usd": 1.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-27b:tee",
@@ -1697,7 +1828,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 1.56,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perceptron/perceptron-mk1",
@@ -1705,7 +1837,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perceptron/perceptron-mk1.5",
@@ -1713,7 +1846,8 @@
       "context_length": 36864,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling-small",
@@ -1721,7 +1855,8 @@
       "context_length": 524288,
       "input_per_1m_usd": 0.45,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -1729,7 +1864,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.66,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tencent/hy4",
@@ -1737,7 +1873,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.417,
       "output_per_1m_usd": 1.2505,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3-flash-preview:batch",
@@ -1745,7 +1882,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -1753,7 +1891,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-lite-image",
@@ -1761,7 +1900,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-lite-preview",
@@ -1769,7 +1909,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cohere/command-a-plus",
@@ -1777,7 +1918,8 @@
       "context_length": 192000,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen2.5-vl-72b-instruct",
@@ -1785,7 +1927,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-plus-02-15",
@@ -1793,7 +1936,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 1.56,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -1801,7 +1945,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.55,
       "output_per_1m_usd": 1.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~deepseek/deepseek-flash-latest:tee",
@@ -1809,7 +1954,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.55,
       "output_per_1m_usd": 1.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/ergo-1.0:batch",
@@ -1817,7 +1963,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -1825,7 +1972,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 1.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "morph/morph-v3-fast",
@@ -1833,7 +1981,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 1.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4.1-mini",
@@ -1841,7 +1990,8 @@
       "context_length": 1047576,
       "input_per_1m_usd": 0.4,
       "output_per_1m_usd": 1.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perplexity/sonar",
@@ -1849,7 +1999,8 @@
       "context_length": 127072,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 1.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-27b",
@@ -1857,7 +2008,8 @@
       "context_length": 1024000,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 1.96,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-3.0-mini",
@@ -1865,7 +2017,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.7,
       "output_per_1m_usd": 1.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-3.5-mini",
@@ -1873,7 +2026,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.7,
       "output_per_1m_usd": 1.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-plus-20260420",
@@ -1881,7 +2035,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "relace/relace-apply-3",
@@ -1889,7 +2044,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 0.85,
       "output_per_1m_usd": 1.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-27b:tee",
@@ -1897,7 +2053,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.225,
       "output_per_1m_usd": 1.88,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -1905,7 +2062,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.21,
       "output_per_1m_usd": 1.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-4.7",
@@ -1913,7 +2071,8 @@
       "context_length": 202752,
       "input_per_1m_usd": 0.4,
       "output_per_1m_usd": 1.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-27b:batch",
@@ -1921,7 +2080,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.16,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "bytedance-seed/seed-2.0-lite",
@@ -1929,7 +2089,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.6-flash:batch",
@@ -1937,7 +2098,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 1.875,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.7-flash:batch",
@@ -1945,7 +2107,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 1.875,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.8-flash:batch",
@@ -1953,7 +2116,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 1.875,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5-mini",
@@ -1961,7 +2125,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.1-codex-mini",
@@ -1969,7 +2134,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -1977,7 +2143,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.325,
       "output_per_1m_usd": 1.95,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
@@ -1985,7 +2152,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 2.08,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -1993,7 +2161,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.8812,
       "output_per_1m_usd": 1.5082,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m2.7",
@@ -2001,7 +2170,8 @@
       "context_length": 196608,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 1.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-2.0",
@@ -2009,7 +2179,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 1.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
@@ -2017,7 +2188,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 1.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-4.6",
@@ -2025,7 +2197,8 @@
       "context_length": 202752,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5",
@@ -2033,7 +2206,8 @@
       "context_length": 204800,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 1.92,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-mini:batch",
@@ -2041,7 +2215,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 2.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -2049,7 +2224,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.66,
       "output_per_1m_usd": 1.98,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~deepseek/deepseek-pro-latest",
@@ -2057,7 +2233,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.66,
       "output_per_1m_usd": 1.98,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "deepseek/deepseek-r1-0528",
@@ -2065,7 +2242,8 @@
       "context_length": 163840,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.15,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "radixark/daisyrose-27b",
@@ -2073,7 +2251,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -2081,7 +2260,8 @@
       "context_length": 32768,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.5-flash-lite",
@@ -2089,7 +2269,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -2097,7 +2278,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.7,
       "output_per_1m_usd": 2.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "morph/morph-v3-large",
@@ -2105,7 +2287,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.9,
       "output_per_1m_usd": 1.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-27b",
@@ -2113,7 +2296,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 2.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-haiku-4.5:batch",
@@ -2121,7 +2305,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "bytedance-seed/seed-2-1-turbo",
@@ -2129,7 +2314,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nex-agi/nex-ic",
@@ -2137,7 +2323,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 2.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-terra-pro:batch",
@@ -2145,7 +2332,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-terra:batch",
@@ -2153,7 +2341,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-audio-mini",
@@ -2161,7 +2350,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 2.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.3:batch",
@@ -2169,7 +2359,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 2.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.2",
@@ -2177,7 +2368,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.62,
       "output_per_1m_usd": 2.42,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -2185,7 +2377,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.33,
       "output_per_1m_usd": 2.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/ergo-1.0",
@@ -2193,7 +2386,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.78,
       "output_per_1m_usd": 2.34,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.6-27b:tee",
@@ -2201,7 +2395,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.31,
       "output_per_1m_usd": 3.04,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -2209,7 +2404,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.45,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -2217,7 +2413,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.85,
       "output_per_1m_usd": 2.65,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3-flash-preview",
@@ -2225,7 +2422,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-image",
@@ -2233,7 +2431,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-flash-image-preview",
@@ -2241,7 +2440,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "elorian/glimpse",
@@ -2249,7 +2449,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -2257,7 +2458,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "tngtech/deepseek-r1t2-chimera",
@@ -2265,7 +2467,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 2.625,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.6-27b",
@@ -2273,7 +2476,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.45,
       "output_per_1m_usd": 3.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "stepfun/step-5",
@@ -2281,7 +2485,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 2.7,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.20",
@@ -2289,7 +2494,8 @@
       "context_length": 2000000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
@@ -2297,7 +2503,8 @@
       "context_length": 2000000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.3",
@@ -2305,7 +2512,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 2.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.1",
@@ -2313,7 +2521,8 @@
       "context_length": 204800,
       "input_per_1m_usd": 0.94,
       "output_per_1m_usd": 2.95,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -2321,7 +2530,8 @@
       "context_length": 202752,
       "input_per_1m_usd": 0.94,
       "output_per_1m_usd": 2.95,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "minimax/minimax-m4",
@@ -2329,7 +2539,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 3.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "amazon/nova-pro-v1",
@@ -2337,7 +2548,8 @@
       "context_length": 300000,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 3.2,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "nousresearch/hermes-4-405b",
@@ -2345,7 +2557,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "relace/relace-search",
@@ -2353,7 +2566,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 3.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -2361,7 +2575,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.65,
       "output_per_1m_usd": 3.41,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -2369,7 +2584,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.63,
       "output_per_1m_usd": 3.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -2377,7 +2593,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.7-flash",
@@ -2385,7 +2602,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -2393,7 +2611,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-helium:batch",
@@ -2401,7 +2620,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-nano-banana-2.1:batch",
@@ -2409,7 +2629,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-medium-3-5:batch",
@@ -2417,7 +2638,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-max-0902:batch",
@@ -2425,7 +2647,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 1.15,
       "output_per_1m_usd": 3.45,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -2433,7 +2656,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.825,
       "output_per_1m_usd": 4.125,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4.1:batch",
@@ -2441,7 +2665,8 @@
       "context_length": 1047576,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 4.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "baidu/ernie-light-dt-1.0-intl",
@@ -2449,7 +2674,8 @@
       "context_length": 1024000,
       "input_per_1m_usd": 1.13,
       "output_per_1m_usd": 3.94,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -2457,7 +2683,8 @@
       "context_length": 202752,
       "input_per_1m_usd": 1.2,
       "output_per_1m_usd": 4.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.5-flash:batch",
@@ -2465,7 +2692,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 4.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-mini",
@@ -2473,7 +2701,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 4.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~openai/gpt-mini-latest",
@@ -2481,7 +2710,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 4.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-spark-1.1",
@@ -2489,7 +2719,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 4.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-spark-1.2",
@@ -2497,7 +2728,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 4.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-spark-1.3",
@@ -2505,7 +2737,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 4.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-spark-open",
@@ -2513,7 +2746,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 4.25,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.1:batch",
@@ -2521,7 +2755,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.625,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen4-max",
@@ -2529,7 +2764,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.425,
       "output_per_1m_usd": 4.275,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.4",
@@ -2537,7 +2773,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.4,
       "output_per_1m_usd": 4.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~z-ai/glm-latest",
@@ -2545,7 +2782,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.4,
       "output_per_1m_usd": 4.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.7-max",
@@ -2553,7 +2791,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.475,
       "output_per_1m_usd": 4.425,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -2561,7 +2800,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.372,
       "output_per_1m_usd": 5.583,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-haiku-4.5",
@@ -2569,7 +2809,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-5.5:batch",
@@ -2577,7 +2818,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-5:batch",
@@ -2585,7 +2827,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-sol-pro:batch",
@@ -2593,7 +2836,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-sol:batch",
@@ -2601,7 +2845,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-sol-pro:batch",
@@ -2609,7 +2854,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-sol:batch",
@@ -2617,7 +2863,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -2625,7 +2872,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -2633,7 +2881,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-sol-pro:batch",
@@ -2641,7 +2890,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-sol:batch",
@@ -2649,7 +2899,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~openai/gpt-terra-latest",
@@ -2657,7 +2908,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "thinkingmachines/inkling",
@@ -2665,7 +2917,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.2,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o:batch",
@@ -2673,7 +2926,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 5.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.6:batch",
@@ -2681,7 +2935,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 1.6,
       "output_per_1m_usd": 4.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.7:batch",
@@ -2689,7 +2944,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 1.6,
       "output_per_1m_usd": 4.8,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "writer/palmyra-x5",
@@ -2697,7 +2953,8 @@
       "context_length": 1040000,
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "z-ai/glm-5.3-prime",
@@ -2705,7 +2962,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.68,
       "output_per_1m_usd": 5.28,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-pro-preview:batch",
@@ -2713,7 +2971,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-terra-pro:batch",
@@ -2721,7 +2980,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-terra:batch",
@@ -2729,7 +2989,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2:batch",
@@ -2737,7 +2998,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.875,
       "output_per_1m_usd": 7.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "sakana/sakana-namazu",
@@ -2745,7 +3007,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 1.9,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/pixtral-large-2502",
@@ -2753,7 +3016,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-2.4t-a95b",
@@ -2761,7 +3025,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-max-0902",
@@ -2769,7 +3034,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "sakana/fugu-max",
@@ -2777,7 +3043,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.5",
@@ -2785,7 +3052,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.6",
@@ -2793,7 +3061,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "x-ai/grok-4.7",
@@ -2801,7 +3070,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~x-ai/grok-latest",
@@ -2809,7 +3079,8 @@
       "context_length": 500000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -2817,7 +3088,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.207,
       "output_per_1m_usd": 8.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~moonshotai/kimi-pro-latest",
@@ -2825,7 +3097,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.207,
       "output_per_1m_usd": 8.1,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4:batch",
@@ -2833,7 +3106,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-3.0",
@@ -2841,7 +3115,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "aion-labs/aion-3.5",
@@ -2849,7 +3124,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 6.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-4.6:batch",
@@ -2857,7 +3133,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -2865,7 +3142,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-neon:batch",
@@ -2873,7 +3151,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-helium",
@@ -2881,7 +3160,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-nano-banana-2.1",
@@ -2889,7 +3169,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-nano-banana-3",
@@ -2897,7 +3178,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "mistralai/mistral-medium-3-5",
@@ -2905,7 +3187,8 @@
       "context_length": 262144,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~google/gemini-flash-latest",
@@ -2913,7 +3196,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~google/gemini-helium-latest",
@@ -2921,7 +3205,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 7.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4.1",
@@ -2929,7 +3214,8 @@
       "context_length": 1047576,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 8.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perplexity/sonar-deep-research",
@@ -2937,7 +3223,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 8.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perplexity/sonar-reasoning-pro",
@@ -2945,7 +3232,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 8.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -2953,7 +3241,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 9.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-omni-1.1-flash",
@@ -2961,7 +3250,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 9.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-omni-1.2-flash",
@@ -2969,7 +3259,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 1.5,
       "output_per_1m_usd": 9.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -2977,7 +3268,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5",
@@ -2985,7 +3277,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.1",
@@ -2993,7 +3286,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.1-codex",
@@ -3001,7 +3295,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.1-codex-max",
@@ -3009,7 +3304,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.25,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k3:tee",
@@ -3017,7 +3313,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.85,
       "output_per_1m_usd": 9.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~moonshotai/kimi-latest:tee",
@@ -3025,7 +3322,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 1.85,
       "output_per_1m_usd": 9.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-5.5:batch",
@@ -3033,7 +3331,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-5",
@@ -3041,7 +3340,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-5.5",
@@ -3049,7 +3349,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-argon:batch",
@@ -3057,7 +3358,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-carbon:batch",
@@ -3065,7 +3367,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-sol",
@@ -3073,7 +3376,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-sol-pro",
@@ -3081,7 +3385,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -3089,7 +3394,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.1-sol-pro",
@@ -3097,7 +3403,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -3105,7 +3412,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -3113,7 +3421,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~anthropic/claude-sonnet-latest",
@@ -3121,7 +3430,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~openai/gpt-sol-latest",
@@ -3129,7 +3439,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cohere/command-a",
@@ -3137,7 +3448,8 @@
       "context_length": 256000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "cohere/command-r-plus-08-2024",
@@ -3145,7 +3457,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o",
@@ -3153,7 +3466,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-2024-08-06",
@@ -3161,7 +3475,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-2024-11-20",
@@ -3169,7 +3484,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-audio",
@@ -3177,7 +3493,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -3185,7 +3502,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.35,
       "output_per_1m_usd": 8.7,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k3:batch",
@@ -3193,7 +3511,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 2.28,
       "output_per_1m_usd": 11.4,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3-pro-image",
@@ -3201,7 +3520,8 @@
       "context_length": 131072,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3-pro-image-preview",
@@ -3209,7 +3529,8 @@
       "context_length": 65536,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-pro-preview",
@@ -3217,7 +3538,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-3.1-pro-preview-customtools",
@@ -3225,7 +3547,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -3233,7 +3556,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-terra-pro",
@@ -3241,7 +3565,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.5:batch",
@@ -3249,7 +3574,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 12.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.6:batch",
@@ -3257,7 +3583,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 12.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.7:batch",
@@ -3265,7 +3592,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 12.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.8:batch",
@@ -3273,7 +3601,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 12.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-5:batch",
@@ -3281,7 +3610,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 12.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2",
@@ -3289,7 +3619,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.75,
       "output_per_1m_usd": 14.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2-chat",
@@ -3297,7 +3628,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 1.75,
       "output_per_1m_usd": 14.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2-codex",
@@ -3305,7 +3637,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.75,
       "output_per_1m_usd": 14.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.3-codex",
@@ -3313,7 +3646,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 1.75,
       "output_per_1m_usd": 14.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "qwen/qwen3.8-max-prime",
@@ -3321,7 +3655,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 12.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -3329,7 +3664,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.192,
       "output_per_1m_usd": 15.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~moonshotai/kimi-latest",
@@ -3337,7 +3673,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.192,
       "output_per_1m_usd": 15.9,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4",
@@ -3345,7 +3682,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.5:batch",
@@ -3353,7 +3691,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-sol-pro:batch",
@@ -3361,7 +3700,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
@@ -3369,7 +3709,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-4.5",
@@ -3377,7 +3718,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-sonnet-4.6",
@@ -3385,7 +3727,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "fireworks/ember-1",
@@ -3393,7 +3736,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-neon",
@@ -3401,7 +3745,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perplexity/sonar-pro",
@@ -3409,7 +3754,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "perplexity/sonar-pro-search",
@@ -3417,7 +3763,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~google/gemini-neon-latest",
@@ -3425,7 +3772,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-4o-2024-05-13",
@@ -3433,7 +3781,8 @@
       "context_length": 128000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "juice/juice-1",
@@ -3441,7 +3790,8 @@
       "context_length": 32000,
       "input_per_1m_usd": 3.2,
       "output_per_1m_usd": 17.6,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-image-2",
@@ -3449,7 +3799,8 @@
       "context_length": 272000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 15.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5.2:batch",
@@ -3457,7 +3808,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-5.5",
@@ -3465,7 +3817,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-argon",
@@ -3473,7 +3826,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "google/gemini-4-carbon",
@@ -3481,7 +3835,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "meta/muse-wonder",
@@ -3489,7 +3844,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-astra-pro:batch",
@@ -3497,7 +3853,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-astra:batch",
@@ -3505,7 +3862,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.3-astra:batch",
@@ -3513,7 +3871,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~anthropic/claude-opus-latest",
@@ -3521,7 +3880,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -3529,7 +3889,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~google/gemini-pro-latest",
@@ -3537,7 +3898,8 @@
       "context_length": 1048576,
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5.1:batch",
@@ -3545,7 +3907,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5:batch",
@@ -3553,7 +3916,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.5",
@@ -3561,7 +3925,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.6",
@@ -3569,7 +3934,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.7",
@@ -3577,7 +3943,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.8",
@@ -3585,7 +3952,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-5",
@@ -3593,7 +3961,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-astra-pro:batch",
@@ -3601,7 +3970,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-astra:batch",
@@ -3609,7 +3979,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.5",
@@ -3617,7 +3988,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -3625,7 +3997,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-sol-pro",
@@ -3633,7 +4006,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-chat-latest",
@@ -3641,7 +4015,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "sakana/fugu-ultra",
@@ -3649,7 +4024,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "sakana/fugu-ultra-v2",
@@ -3657,7 +4033,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.1:batch",
@@ -3665,7 +4042,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 7.5,
       "output_per_1m_usd": 37.5,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -3673,7 +4051,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-mythos-5.2",
@@ -3681,7 +4060,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -3689,7 +4069,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -3697,7 +4078,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -3705,7 +4087,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~anthropic/claude-fable-latest",
@@ -3713,7 +4096,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "~openai/gpt-astra-latest",
@@ -3721,7 +4105,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 8.0,
       "output_per_1m_usd": 40.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -3729,7 +4114,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-fable-5.1",
@@ -3737,7 +4123,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-mythos-5",
@@ -3745,7 +4132,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-mythos-5.1",
@@ -3753,7 +4141,8 @@
       "context_length": 1000000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-astra",
@@ -3761,7 +4150,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-6-astra-pro",
@@ -3769,7 +4159,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.6-cyber",
@@ -3777,7 +4168,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 12.5,
       "output_per_1m_usd": 75.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -3785,7 +4177,8 @@
       "context_length": 200000,
       "input_per_1m_usd": 15.0,
       "output_per_1m_usd": 75.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2-pro:batch",
@@ -3793,7 +4186,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 10.5,
       "output_per_1m_usd": 84.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-pro:batch",
@@ -3801,7 +4195,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 15.0,
       "output_per_1m_usd": 90.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.5-pro:batch",
@@ -3809,7 +4204,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 15.0,
       "output_per_1m_usd": 90.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.2-pro",
@@ -3817,7 +4213,8 @@
       "context_length": 400000,
       "input_per_1m_usd": 21.0,
       "output_per_1m_usd": 168.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.4-pro",
@@ -3825,7 +4222,8 @@
       "context_length": 1050000,
       "input_per_1m_usd": 30.0,
       "output_per_1m_usd": 180.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
     },
     {
       "id": "openai/gpt-5.5-pro",
@@ -3833,7 +4231,89 @@
       "context_length": 1050000,
       "input_per_1m_usd": 30.0,
       "output_per_1m_usd": 180.0,
-      "is_free": false
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "nvidia/switchyard",
+      "name": "NVIDIA: Switchyard",
+      "context_length": 1000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/auto",
+      "name": "Auto Router",
+      "context_length": 2000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/auto-beta",
+      "name": "Auto Router (Beta)",
+      "context_length": 2000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/auto-code",
+      "name": "Auto Code",
+      "context_length": 2000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/bodybuilder",
+      "name": "Body Builder (beta)",
+      "context_length": 128000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/fusion",
+      "name": "OpenRouter: Fusion",
+      "context_length": 1000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "openrouter/pareto-code",
+      "name": "Pareto Code Router",
+      "context_length": 2000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "typesafe/jev-router",
+      "name": "TypeSafe: Jev Router",
+      "context_length": 1000000,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
+    },
+    {
+      "id": "~unbiased/pareto-latest",
+      "name": "Pareto Latest",
+      "context_length": 262144,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "is_free": false,
+      "is_dynamic": true
     }
   ]
 }

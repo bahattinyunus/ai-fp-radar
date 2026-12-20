@@ -2,13 +2,16 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 from typing import Any
 
 DATA_DIR = Path("data")
+DOCS_DATA_DIR = Path("docs/data")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 HTTP_URL_RE = re.compile(r"^https?://[^\s]+$")
 
@@ -25,13 +28,53 @@ REQUIRED_FILES = [
     "local_llms.json",
 ]
 
+VALID_RISK_LEVELS = {"critical", "high", "medium", "low", "local"}
+VALID_BILLING_PERIODS = {"monthly", "yearly"}
+GREY_MARKET_TERMS = (
+    "paylaşımlı",
+    "gri pazar",
+    "shared account",
+    "cracked",
+    "yetkisiz proxy",
+)
+
 
 def is_valid_iso_date(value: Any) -> bool:
-    return isinstance(value, str) and bool(ISO_DATE_RE.match(value))
+    if not isinstance(value, str) or not ISO_DATE_RE.match(value):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
 
 
 def is_valid_url(value: Any) -> bool:
     return isinstance(value, str) and bool(HTTP_URL_RE.match(value))
+
+
+def check_no_grey_market(
+    filename: str,
+    entries: list[dict[str, Any]],
+    name_keys: tuple[str, ...] = ("name", "provider", "program"),
+) -> list[str]:
+    """AGENTS.md kural 6: gri pazar / paylaşımlı hesap / yetkisiz proxy satıcıları önerilmez."""
+    errors: list[str] = []
+    for idx, item in enumerate(entries):
+        if not isinstance(item, dict):
+            continue
+        for key in name_keys:
+            val = item.get(key)
+            if not isinstance(val, str):
+                continue
+            low = val.lower()
+            for term in GREY_MARKET_TERMS:
+                if term in low:
+                    errors.append(
+                        f"{filename}[{idx}]: yasaklı gri pazar / paylaşımlı hesap ifadesi "
+                        f"('{term}') tespit edildi -> '{val}'."
+                    )
+    return errors
 
 
 def validate_entries(
@@ -82,51 +125,70 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
                 errors.append("subscriptions.json: 'reference_fx.rate' pozitif sayı olmalı.")
             if not is_valid_iso_date(fx.get("date")):
                 errors.append("subscriptions.json: 'reference_fx.date' (YYYY-MM-DD) eksik.")
+            subs = payload.get("subscriptions", [])
             errors.extend(
                 validate_entries(
                     filename,
-                    payload.get("subscriptions", []),
+                    subs,
                     required_keys=(
                         "provider",
                         "plan",
                         "us_web_usd",
                         "tr_web_approx_try",
                         "tr_store_or_local_try",
+                        "local_channel_name",
+                        "billing_period",
                         "cheaper_channel",
                     ),
                 )
             )
+            for idx, item in enumerate(subs):
+                if isinstance(item, dict) and item.get("billing_period") not in VALID_BILLING_PERIODS:
+                    errors.append(
+                        f"subscriptions.json[{idx}]: 'billing_period' {sorted(VALID_BILLING_PERIODS)} "
+                        "değerlerinden biri olmalı."
+                    )
+            errors.extend(check_no_grey_market(filename, subs, ("provider", "plan")))
 
         elif filename == "aggregators.json":
+            aggs = payload.get("aggregators", [])
             errors.extend(
                 validate_entries(
                     filename,
-                    payload.get("aggregators", []),
+                    aggs,
                     required_keys=("name", "pricing", "quota_unit"),
                 )
             )
+            errors.extend(check_no_grey_market(filename, aggs, ("name",)))
 
         elif filename == "coding_tools.json":
+            globals_list = payload.get("global_coding_tools", [])
+            china_list = payload.get("china_coding_plans", [])
             errors.extend(
                 validate_entries(
                     f"{filename}#global_coding_tools",
-                    payload.get("global_coding_tools", []),
+                    globals_list,
                     required_keys=("name", "paid_plans", "quota_and_traps"),
                 )
             )
             errors.extend(
                 validate_entries(
                     f"{filename}#china_coding_plans",
-                    payload.get("china_coding_plans", []),
+                    china_list,
                     required_keys=("name", "pricing", "jurisdiction_warning"),
                 )
             )
+            errors.extend(check_no_grey_market(f"{filename}#global_coding_tools", globals_list, ("name",)))
+            errors.extend(check_no_grey_market(f"{filename}#china_coding_plans", china_list, ("name",)))
 
         elif filename == "student_deals.json":
+            active = payload.get("active_deals", [])
+            expired = payload.get("expired_or_trap_deals", [])
+            events = payload.get("critical_price_events", [])
             errors.extend(
                 validate_entries(
                     f"{filename}#active_deals",
-                    payload.get("active_deals", []),
+                    active,
                     required_keys=("id", "program", "offer", "turkey_eligible"),
                 )
             )
@@ -134,37 +196,73 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
             errors.extend(
                 validate_entries(
                     f"{filename}#expired_or_trap_deals",
-                    payload.get("expired_or_trap_deals", []),
+                    expired,
                     require_source_url=False,
                     required_keys=("id", "program", "reason"),
                 )
             )
+            if events:
+                errors.extend(
+                    validate_entries(
+                        f"{filename}#critical_price_events",
+                        events,
+                        require_source_url=True,
+                        required_keys=("id", "event", "date"),
+                    )
+                )
+                for idx, ev in enumerate(events):
+                    if isinstance(ev, dict) and not is_valid_iso_date(ev.get("date")):
+                        errors.append(
+                            f"{filename}#critical_price_events[{idx}]: geçerli 'date' (YYYY-MM-DD) eksik."
+                        )
+            seen_ids: set[str] = set()
+            for bucket_name, bucket in (("active_deals", active), ("expired_or_trap_deals", expired)):
+                for idx, item in enumerate(bucket):
+                    if not isinstance(item, dict):
+                        continue
+                    did = item.get("id")
+                    if did in seen_ids:
+                        errors.append(f"{filename}#{bucket_name}[{idx}]: tekrarlanan id -> '{did}'.")
+                    elif did:
+                        seen_ids.add(did)
+            errors.extend(check_no_grey_market(f"{filename}#active_deals", active, ("program",)))
 
         elif filename == "privacy_matrix.json":
-            # AGENTS.md kural 5: yargı bölgesi, eğitim varsayılanı ve ZDR istisnaları ayrı alanlarda.
+            # AGENTS.md kural 5: yargı bölgesi, disk KV cache, eğitim varsayılanı ve ZDR istisnaları ayrı alanlarda.
+            services = payload.get("services", [])
             errors.extend(
                 validate_entries(
                     filename,
-                    payload.get("services", []),
-                    require_source_url=False,
+                    services,
+                    require_source_url=True,
                     required_keys=(
                         "service",
                         "jurisdiction",
                         "default_training_or_risk",
+                        "disk_kv_cache",
+                        "risk_level",
                         "mitigation",
                         "zdr_exceptions",
                     ),
                 )
             )
+            for idx, item in enumerate(services):
+                if isinstance(item, dict) and item.get("risk_level") not in VALID_RISK_LEVELS:
+                    errors.append(
+                        f"privacy_matrix.json[{idx}]: 'risk_level' {sorted(VALID_RISK_LEVELS)} "
+                        "değerlerinden biri olmalı."
+                    )
 
         elif filename == "free_apis.json":
+            apis = payload.get("free_apis", [])
             errors.extend(
                 validate_entries(
                     filename,
-                    payload.get("free_apis", []),
+                    apis,
                     required_keys=("provider", "limits", "trains_on_data"),
                 )
             )
+            errors.extend(check_no_grey_market(filename, apis, ("provider",)))
 
         elif filename == "startup_credits.json":
             errors.extend(
@@ -185,7 +283,15 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
                     required_keys=("model", "provider", "aa_index", "cost_per_task_usd"),
                 )
             )
+            seen_models: set[str] = set()
             for idx, m in enumerate(models):
+                if not isinstance(m, dict):
+                    continue
+                mname = m.get("model")
+                if mname in seen_models:
+                    errors.append(f"benchmarks.json[{idx}]: tekrarlanan model adı -> '{mname}'.")
+                elif mname:
+                    seen_models.add(mname)
                 if not isinstance(m.get("aa_index"), (int, float)) or m["aa_index"] <= 0:
                     errors.append(f"benchmarks.json[{idx}]: 'aa_index' pozitif sayı olmalı.")
                 if (
@@ -197,20 +303,24 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
                     )
 
         elif filename == "gateways_and_hosts.json":
+            gateways = payload.get("gateways", [])
+            hosts = payload.get("open_weight_hosts", [])
             errors.extend(
                 validate_entries(
                     f"{filename}#gateways",
-                    payload.get("gateways", []),
+                    gateways,
                     required_keys=("name", "credit_fee", "byok_fee", "zdr_support"),
                 )
             )
             errors.extend(
                 validate_entries(
                     f"{filename}#open_weight_hosts",
-                    payload.get("open_weight_hosts", []),
+                    hosts,
                     required_keys=("name", "pricing_highlights", "best_for"),
                 )
             )
+            errors.extend(check_no_grey_market(f"{filename}#gateways", gateways, ("name",)))
+            errors.extend(check_no_grey_market(f"{filename}#open_weight_hosts", hosts, ("name",)))
 
         elif filename == "local_llms.json":
             errors.extend(
@@ -231,14 +341,78 @@ def validate_all(data_dir: Path = DATA_DIR) -> list[str]:
     return errors
 
 
-def main() -> int:
+def validate_bundle(
+    data_dir: Path = DATA_DIR,
+    docs_data_dir: Path = DOCS_DATA_DIR,
+) -> list[str]:
+    """Verify docs/data/radar-bundle.{json,js} exist, parse cleanly, and match data/."""
+    errors: list[str] = []
+    json_path = docs_data_dir / "radar-bundle.json"
+    js_path = docs_data_dir / "radar-bundle.js"
+
+    if not json_path.exists():
+        return [f"Eksik bundle dosyası: {json_path}"]
+    if not js_path.exists():
+        return [f"Eksik bundle dosyası: {js_path}"]
+
+    try:
+        bundle = json.loads(json_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return [f"{json_path}: geçersiz JSON ({exc})"]
+
+    js_text = js_path.read_text(encoding="utf-8")
+    if "window.RADAR_DATA =" not in js_text:
+        errors.append(f"{js_path}: 'window.RADAR_DATA =' ataması bulunamadı.")
+
+    datasets = bundle.get("datasets") or {}
+    expected_keys = {Path(f).stem for f in REQUIRED_FILES}
+    if set(datasets.keys()) != expected_keys:
+        errors.append(
+            f"Bundle veri seti anahtarları uyuşmuyor: "
+            f"beklenen={sorted(expected_keys)}, bulunan={sorted(datasets.keys())}"
+        )
+        return errors
+
+    bench_src = json.loads((data_dir / "benchmarks.json").read_text(encoding="utf-8"))
+    subs_src = json.loads((data_dir / "subscriptions.json").read_text(encoding="utf-8"))
+    if len(datasets["benchmarks"].get("models", [])) != len(bench_src.get("models", [])):
+        errors.append("Bundle 'benchmarks.models' sayısı data/benchmarks.json ile uyuşmuyor.")
+    if len(datasets["subscriptions"].get("subscriptions", [])) != len(subs_src.get("subscriptions", [])):
+        errors.append("Bundle 'subscriptions' sayısı data/subscriptions.json ile uyuşmuyor.")
+
+    for m in bundle.get("openrouter_models", []):
+        if (m.get("input_per_1m_usd") is not None and m["input_per_1m_usd"] < 0) or (
+            m.get("output_per_1m_usd") is not None and m["output_per_1m_usd"] < 0
+        ):
+            errors.append(f"Bundle openrouter_models negatif fiyat içeriyor: {m.get('id')}")
+            break
+
+    return errors
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Validate ai-fp-radar datasets and bundle.")
+    parser.add_argument(
+        "--check-bundle",
+        action="store_true",
+        help="docs/data/radar-bundle.{json,js} senkronizasyonunu da doğrula.",
+    )
+    args = parser.parse_args(argv)
+
     errors = validate_all()
+    if args.check_bundle:
+        errors.extend(validate_bundle())
+
     if errors:
         print(f"Doğrulama BAŞARISIZ ({len(errors)} hata):")
         for err in errors:
             print(f"  - {err}")
         return 1
-    print(f"Doğrulama BAŞARILI: {len(REQUIRED_FILES)} veri dosyası AGENTS.md kurallarına uyuyor.")
+
+    suffix = " ve dashboard bundle" if args.check_bundle else ""
+    print(
+        f"Doğrulama BAŞARILI: {len(REQUIRED_FILES)} veri dosyası{suffix} AGENTS.md kurallarına uyuyor."
+    )
     return 0
 
 
