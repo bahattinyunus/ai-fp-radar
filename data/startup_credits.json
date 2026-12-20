@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-20",
+  "programs": [
+    {
+      "name": "Google for Startups Cloud Program",
+      "credits_up_to_usd": 350000,
+      "summary": "Standart $200.000 · AI Track $350.000 (<2 yıl, <$5M yatırım)",
+      "source_url": "https://cloud.google.com/startup",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Cloudflare for Startups",
+      "credits_up_to_usd": 250000,
+      "summary": "$250.000'a kadar (bootstrapped / stealth ≤5 yıl, kabul görece erişilebilir)",
+      "source_url": "https://www.cloudflare.com/forstartups/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "AWS Activate",
+      "credits_up_to_usd": 200000,
+      "summary": "Founders $1.000–$5.000 (yatırımcısız) · Portfolio $100.000–$200.000+ (AI Startups)",
+      "source_url": "https://aws.amazon.com/activate/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Microsoft for Startups Founders Hub",
+      "credits_up_to_usd": 150000,
+      "summary": "$150.000'a kadar (Azure OpenAI + GitHub Enterprise, yatırım şartı olmadan giriş)",
+      "source_url": "https://www.microsoft.com/en-us/startups",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Retool for Startups",
+      "credits_up_to_usd": 60000,
+      "summary": "$60.000'a kadar kredi",
+      "source_url": "https://retool.com/startups",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Notion for Startups",
+      "credits_up_to_usd": null,
+      "summary": "6 ay ücretsiz Plus + AI eklentisi",
+      "source_url": "https://www.notion.so/startups",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Airtable for Startups",
+      "credits_up_to_usd": 2000,
+      "summary": "$2.000 kredi",
+      "source_url": "https://www.airtable.com/startups",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Stripe Startups",
+      "credits_up_to_usd": 500,
+      "summary": "$500 kredi + $20.000 işlem hacmine kadar komisyon muafiyeti",
+      "source_url": "https://stripe.com/startups",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "DigitalOcean Hatch / PostHog / Datadog",
+      "credits_up_to_usd": null,
+      "summary": "Bulut altyapı, ürün analitiği ve gözlemlenebilirlik startup kredi programları",
+      "source_url": "https://www.digitalocean.com/hatch",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-12-20",
+  "business_model_notes": [
+    "Kullanılmayan kota (breakage): Pasif kullanıcılar aktif kullanıcıları sübvanse eder.",
+    "Puan/kredi çarpanları: Ağır akıl yürütme ve video modelleri yüksek kredi yakar.",
+    "Bağlam penceresi, ajan görevi ve önbellek (prompt caching) sınırları.",
+    "Toptan API havuzu ile tek abonelikte çoklu model sunumu."
+  ],
+  "aggregators": [
+    {
+      "name": "T3 Chat",
+      "pricing": "Free / Pro $8/ay / Premier $50/ay",
+      "quota_unit": "Yayımlanmayan aylık limit",
+      "transparency_and_limits": "Uzun sohbet/büyük dosya mesajı ~$0,05–0,30 yakar; arada $20 paketi yok, video yok, takım faturası yok.",
+      "best_for": "Düşük bütçeyle hızlı sohbet arayüzünde birden fazla model denemek.",
+      "source_url": "https://t3.chat",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Abacus ChatLLM",
+      "pricing": "Free yok · Basic $10/ay (ilk ay $7) · Pro $20/ay · Max $100/ay",
+      "quota_unit": "Basic: 20.000 kredi/ay · Pro: 30.000 kredi/ay",
+      "transparency_and_limits": "100+ model, görsel/video dahil. Basic'te AI Agent ayda 3 sohbetle sınırlı; limit bitince hafif modeller kalır.",
+      "best_for": "Çoklu sohbet + uygun fiyatlı görsel/video denemesi.",
+      "source_url": "https://abacus.ai/chatllm",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Poe (Quora)",
+      "pricing": "$4,99 / $19,99 / $49,99 / $99,99 / $249,99 /ay",
+      "quota_unit": "$4,99: 10.000 puan/gün · $19,99: 660.000 puan/ay (devreder)",
+      "transparency_and_limits": "Mesaj başı puan maliyetini açık yayımlayan tek büyük platform (~700 kısa Opus 5.5 mesajı / 660K puan).",
+      "best_for": "Farklı botları ve modelleri şeffaf maliyetle yan yana kıyaslamak.",
+      "source_url": "https://poe.com",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Mammouth AI",
+      "pricing": "€/$12 (yıllık 10) / 24 (yıllık 20) / 72 (yıllık 60) + KDV",
+      "quota_unit": "1x / 3x / 10x kullanım (3 saatlik yenileme)",
+      "transparency_and_limits": "Her plana Mammouth Code + $2 / $4 / $10 API kredisi dahil; ana sayfadaki '10' fiyatı yıllık taahhüttür.",
+      "best_for": "Avrupa merkezli çoklu model + küçük API kredisi isteyenler.",
+      "source_url": "https://mammouth.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Venice.ai",
+      "pricing": "Free / Pro $18 / Pro Plus $68 / Max $200 /ay",
+      "quota_unit": "Pro: sınırsız metin + 1.000 görsel/gün + 100 kredi",
+      "transparency_and_limits": "Gizlilik odaklı; şifreli sohbet yedeği; Pro Plus ($75) ve Max ($225) aylık API kredisi devri (2–3 ay) verir.",
+      "best_for": "Gizlilik odaklı sohbet ve sansürsüz açık ağırlık modelleri.",
+      "source_url": "https://venice.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Monica",
+      "pricing": "Pro $8,3/ay (yıllık $99) / Max $16,6 (yıllık $199) / Ultra $82,9",
+      "quota_unit": "Temel + gelişmiş sorgu kotası + 1.500–20.000 Advanced Credit",
+      "transparency_and_limits": "Tarayıcı eklentisi, ChatPDF, görsel/video (Veo 3.1, Seedance 2.5) hepsi bir arada; promosyon/yıllık kilitli.",
+      "best_for": "Tarayıcı içi asistan + çoklu medya araçları.",
+      "source_url": "https://monica.im",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Raycast Pro+",
+      "pricing": "$16/ay (yıllık $192; Pro 500 kredi)",
+      "quota_unit": "3.000 kredi/ay (Max: 7.500 kredi)",
+      "transparency_and_limits": "Geliştirici launcher + tüm büyük modeller + BYOK (kendi anahtarını/aboneliğini bağlama).",
+      "best_for": "Klavye odaklı geliştirici iş akışı.",
+      "source_url": "https://www.raycast.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Kagi Assistant",
+      "pricing": "Starter $5 / Pro $10 / Ultimate $25 (yıllık $54/$108/$270)",
+      "quota_unit": "Plan ücreti ≈ AI kullanım ödeneği ($25 → $25)",
+      "transparency_and_limits": "Özel/reklamsız arama + çoklu model; Research modu Ultimate'da.",
+      "best_for": "Reklamsız arama motoru + şeffaf AI ödeneği isteyenler.",
+      "source_url": "https://kagi.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Zemith",
+      "pricing": "Free (1.100 kredi/gün) / Plus ₺809/ay (yıllık ₺9.108) / Pro ₺1.499/ay",
+      "quota_unit": "Plus: 1,5M kredi · Pro: 3M kredi (ek 800K = ₺499, süresiz)",
+      "transparency_and_limits": "GPT-6.2 Astra/Sol, Claude 5.5 Opus, Gemini 4 Neon, Grok, DeepSeek, Kimi, Qwen + video tek TL faturada.",
+      "best_for": "Türkiye'de yerel TL fatura ile çoklu model erişimi.",
+      "source_url": "https://zemith.com",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

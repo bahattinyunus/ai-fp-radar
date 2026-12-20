@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-20",
+  "golden_rule": "Müşteri verisi, şirket içi gizli kod, savunma/sağlık verisi veya kimlik bilgilerini ücretsiz API katmanlarına, gri pazar proxy'lere ve varsayılan yönlendirici ayarlarına göndermeyin.",
+  "services": [
+    {
+      "service": "Gri Pazar / İndirimli Proxy / Paylaşımlı Hesaplar",
+      "jurisdiction": "Bilinmeyen / Yetkisiz 3. Parti",
+      "default_training_or_risk": "KRİTİK TEHLİKE: Anthropic Eylül 2026 Tehdit İstihbaratı Raporu, bazı indirimli proxy satıcılarının trafiği başka modele yönlendirdiğini ve credential harvester ile anahtar çalıp sattığını belgeledi.",
+      "mitigation": "Asla kullanmayın ve önermeyin.",
+      "zdr_exceptions": "Yok — doğrudan güvenlik ihlali riski.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "Resmî DeepSeek API / Web",
+      "jurisdiction": "Çin Halk Cumhuriyeti (Hangzhou)",
+      "default_training_or_risk": "11 Kasım 2026 tarihli Çince Open Platform politikasına göre (EN URL 404) aksi yazılı sözleşme yoksa anonimleştirilmiş API girdileri eğitimde kullanılabilir; kapatılamayan disk KV prefix cache (saatler/günler) ve ≥6 ay yasal log saklama var.",
+      "mitigation": "Hassas veri göndermeyin; açık ağırlıkları yerelde (Ollama/vLLM) veya ABD/AB merkezli ZDR uç noktalarından çağırın.",
+      "zdr_exceptions": "Resmî uç noktada ZDR yok.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "Google AI Studio (Ücretsiz Katman)",
+      "jurisdiction": "Google Küresel",
+      "default_training_or_risk": "AB/AEA/İngiltere dışı bölgelerde gönderilen veriler model eğitimi için kullanılabilir ve insan inceleyiciler tarafından görülebilir.",
+      "mitigation": "Hassas işler için Google Cloud Billing bağlayarak ücretli katmana geçin veya Vertex AI kullanın.",
+      "zdr_exceptions": "Cloud Billing / Vertex AI üzerinde kötüye kullanım log istisnası ayrıca doğrulanmalıdır.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "OpenRouter (Router / Gateway)",
+      "jurisdiction": "Seçilen alt sağlayıcıya göre değişir",
+      "default_training_or_risk": "Varsayılan yönlendirme veri saklayan veya eğiten uç noktalara ya da Çin merkezli sağlayıcılara gidebilir.",
+      "mitigation": "İsteklerde provider.only, zdr: true, data_collection: 'deny' kullanın ve hesap gizlilik ayarlarından katı ZDR + kara liste açın.",
+      "zdr_exceptions": "ZDR beyanı çekirdek düzeyinde teknik kilit değil sözleşme beyanıdır; eklentiler/web search (Firecrawl hariç) kapsam dışıdır; 27 Ekim 2026'dan beri ZDR dahil tüm trafik CSAM için anlık taranır.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "OpenAI API",
+      "jurisdiction": "ABD / seçilen veri bölgesi",
+      "default_training_or_risk": "API katmanında varsayılan eğitim yok. 22 Eylül 2026'dan itibaren Private Safety Processing ile ZDR genişletildi.",
+      "mitigation": "Bireysel sohbet hesabı yerine API + ZDR / Private Safety Processing kullanın.",
+      "zdr_exceptions": "GPU-local cache 24 saate kadar, background disk durumu ~10 dk kalabilir; CSAM istisnası sürer.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "Anthropic API",
+      "jurisdiction": "ABD / AWS Bedrock / Vertex AI",
+      "default_training_or_risk": "API katmanında varsayılan eğitim yok.",
+      "mitigation": "Hassas işler için API, ZDR anlaşması veya Bedrock/Vertex AI kullanın.",
+      "zdr_exceptions": "Kapsamlı sınır modelleri (Covered Models, ör. Fable) için 30 günlük okunabilir güvenlik saklama penceresi zorunlu tutulabilir.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "GitHub Copilot",
+      "jurisdiction": "Microsoft / GitHub",
+      "default_training_or_risk": "24 Nisan 2026'dan beri Free, Pro ve Pro+ planlarında etkileşim verisi kapatılmazsa eğitime girer (opt-out). Student, Business ve Enterprise muaftır.",
+      "mitigation": "Free/Pro/Pro+ hesaplarında Copilot gizlilik ayarlarından eğitim iznini kapatın.",
+      "zdr_exceptions": "Student, Business ve Enterprise eğitimden muaf.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "service": "Yerel Çıkarım (Ollama / vLLM / llama.cpp)",
+      "jurisdiction": "Kendi donanımınız (lokal)",
+      "default_training_or_risk": "Ağ çıkışı yok, eğitim yok.",
+      "mitigation": "Gizli kaynak kod, KVKK ve savunma/sağlık verileri için en temiz çözüm.",
+      "zdr_exceptions": "Yok — tam izolasyon.",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

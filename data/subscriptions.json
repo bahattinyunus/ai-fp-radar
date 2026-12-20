@@ -1,0 +1,155 @@
+{
+  "checked_at": "2026-12-20",
+  "reference_fx": {
+    "pair": "USD/TRY",
+    "rate": 51.42,
+    "date": "2026-12-18",
+    "tr_vat_rate": 0.20
+  },
+  "subscriptions": [
+    {
+      "provider": "Anthropic",
+      "plan": "Claude Pro (Aylık)",
+      "us_web_usd": 20.0,
+      "tr_web_with_vat_usd": 24.0,
+      "tr_web_approx_try": 1234,
+      "tr_store_or_local_try": 999.99,
+      "cheaper_channel": "App Store (~234 TL/ay kâr)",
+      "notes": "Claude Code dahil; Opus/Fable erişimi; 5 saatlik + haftalık pencere.",
+      "source_url": "https://www.anthropic.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Anthropic",
+      "plan": "Claude Pro (Yıllık)",
+      "us_web_usd": 200.0,
+      "tr_web_with_vat_usd": 240.0,
+      "tr_web_approx_try": 12340,
+      "tr_store_or_local_try": 11999.99,
+      "cheaper_channel": "App Store (~340 TL/yıl kâr, 51+ kurda)",
+      "notes": "Aylık $17 eşdeğeri.",
+      "source_url": "https://www.anthropic.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Anthropic",
+      "plan": "Claude Max (eski 5x)",
+      "us_web_usd": 100.0,
+      "tr_web_with_vat_usd": 120.0,
+      "tr_web_approx_try": 6170,
+      "tr_store_or_local_try": 6999.99,
+      "cheaper_channel": "Web (~830 TL/ay kâr)",
+      "notes": "30 Ekim 2026'da Max 5x'ten Max olarak adlandırıldı.",
+      "source_url": "https://www.anthropic.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Anthropic",
+      "plan": "Claude Ultra (eski 20x)",
+      "us_web_usd": 200.0,
+      "tr_web_with_vat_usd": 240.0,
+      "tr_web_approx_try": 12340,
+      "tr_store_or_local_try": 12999.99,
+      "cheaper_channel": "Web (~660 TL/ay kâr)",
+      "notes": "30 Ekim 2026'da Max 20x'ten Ultra olarak adlandırıldı.",
+      "source_url": "https://www.anthropic.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "OpenAI",
+      "plan": "ChatGPT Go",
+      "us_web_usd": 8.0,
+      "tr_web_with_vat_usd": 6.0,
+      "tr_web_approx_try": 309,
+      "tr_store_or_local_try": null,
+      "cheaper_channel": "Web (reklam içerebilir)",
+      "notes": "TR web fiyatı $6/ay (KDV dahil); reklam gösterilebilir.",
+      "source_url": "https://openai.com/chatgpt/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "OpenAI",
+      "plan": "ChatGPT Plus",
+      "us_web_usd": 20.0,
+      "tr_web_with_vat_usd": 24.0,
+      "tr_web_approx_try": 1234,
+      "tr_store_or_local_try": 999.99,
+      "cheaper_channel": "App Store (~234 TL/ay kâr)",
+      "notes": "Codex, Deep Research ve genel kullanım.",
+      "source_url": "https://openai.com/chatgpt/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "OpenAI",
+      "plan": "ChatGPT Pro (100 / 200 / 500)",
+      "us_web_usd": 200.0,
+      "tr_web_with_vat_usd": 240.0,
+      "tr_web_approx_try": 12340,
+      "tr_store_or_local_try": null,
+      "cheaper_channel": "Web",
+      "notes": "Pro 100 ($120 KDV dh. ~6.170 TL), Pro 200 ($200+KDV ~12.340 TL), Pro 500 ($600 KDV dh. ~30.851 TL).",
+      "source_url": "https://openai.com/chatgpt/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Google",
+      "plan": "Google AI Plus (400 GB / 2 TB)",
+      "us_web_usd": null,
+      "tr_web_with_vat_usd": null,
+      "tr_web_approx_try": null,
+      "tr_store_or_local_try": 199.99,
+      "cheaper_channel": "Doğrudan Google One (~$3,89 KDV dahil)",
+      "notes": "400 GB ₺199,99/ay · 2 TB ₺359,99/ay. Yerel TL fiyatlama.",
+      "source_url": "https://one.google.com/about/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Google",
+      "plan": "Google AI Pro (5 TB / 10 TB)",
+      "us_web_usd": 19.99,
+      "tr_web_with_vat_usd": null,
+      "tr_web_approx_try": null,
+      "tr_store_or_local_try": 869.99,
+      "cheaper_channel": "Doğrudan Google One (~$16,92 KDV dahil)",
+      "notes": "5 TB ₺869,99/ay · 10 TB ₺979,99/ay. YT Premium Lite, Antigravity (Claude 5.5 dahil), Google ekosistemi.",
+      "source_url": "https://one.google.com/about/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Google",
+      "plan": "Google AI Ultra (20 TB / 30 TB)",
+      "us_web_usd": 199.99,
+      "tr_web_with_vat_usd": null,
+      "tr_web_approx_try": null,
+      "tr_store_or_local_try": 4749.99,
+      "cheaper_channel": "Doğrudan Google One (17 Kas 2026 zamlı)",
+      "notes": "20 TB ₺4.749,99/ay · 30 TB ₺8.999,99/ay. ABD'de $99,99–$199,99/ay.",
+      "source_url": "https://one.google.com/about/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Perplexity",
+      "plan": "Perplexity Pro / Max",
+      "us_web_usd": 20.0,
+      "tr_web_with_vat_usd": null,
+      "tr_web_approx_try": null,
+      "tr_store_or_local_try": 999.99,
+      "cheaper_channel": "Resmi TR (KDV dahil)",
+      "notes": "Pro ₺999,99/ay (1 Tem 2026'da ₺599,99'dan çıktı), Max ₺8.999,99/ay. Yıllık $200 / $2.000.",
+      "source_url": "https://www.perplexity.ai/pro",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "xAI / X",
+      "plan": "The X Subscription (Grok + Grok Build + X)",
+      "us_web_usd": 30.0,
+      "tr_web_with_vat_usd": null,
+      "tr_web_approx_try": null,
+      "tr_store_or_local_try": null,
+      "cheaper_channel": "Yıllık plan (~2 ay avantaj)",
+      "notes": "Plus $8 · Premium $30 · Super $100 · Ultra $200 (yıllık $80/$300/$1.000/$2.000). Premium eski SuperGrok + Premium+'ı birleştirir.",
+      "source_url": "https://x.ai/grok",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

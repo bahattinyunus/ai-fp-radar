@@ -1,0 +1,107 @@
+{
+  "checked_at": "2026-12-20",
+  "global_coding_tools": [
+    {
+      "name": "GitHub Copilot",
+      "free_tier": "2.000 tamamlama/ay, CLI & agent",
+      "paid_plans": "Pro $10 ($15 kredi) · Pro+ $39 ($70) · Max $100 ($200) · Bus. $19 · Ent. $39",
+      "quota_and_traps": "1 kredi = $0,01. Pro, Claude Code ve Codex 3. parti ajanlarını içerir. Free/Pro/Pro+ eğitim verisi opt-out (Student muaf).",
+      "source_url": "https://github.com/features/copilot/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Claude Code",
+      "free_tier": "Yok",
+      "paid_plans": "Claude Pro $20 ($17 yıl.) · Max $100 · Ultra $200",
+      "quota_and_traps": "5 saatlik + haftalık pencere; Fable Pro'da ek kredi ister (lansman promosyonu 16 Kas 2026'da bitti).",
+      "source_url": "https://www.anthropic.com/claude-code",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "OpenAI Codex",
+      "free_tier": "ChatGPT Free (hızlı iş)",
+      "paid_plans": "Go $8 · Plus $20 · Pro $100 / $200 / $500",
+      "quota_and_traps": "5 saatlik pencere (Plus'ta ~15–160 yerel GPT-6.1 Sol mesajı); Pro'da 5 saat limiti yok.",
+      "source_url": "https://openai.com/codex",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Grok Build (eski Cursor)",
+      "free_tier": "Sınırlı (yalnız Grok/Composer)",
+      "paid_plans": "Plus $8 · Premium $30 (4x) · Super $100 (15x) · Ultra $200 (50x)",
+      "quota_and_traps": "30 Kas 2026'da Cursor'dan yeniden markalandı. Tuzak: Claude/GPT/Gemini haftalık havuza dahil değil, API liste fiyatından düşer (Teams +$0,25/M).",
+      "source_url": "https://x.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Devin Desktop (eski Windsurf)",
+      "free_tier": "Hafif kota, sınırsız Tab",
+      "paid_plans": "Pro $20 · Max $200 · Teams $80 + $40/koltuk",
+      "quota_and_traps": "30 Kas 2026'da Cognition altında Windsurf'ten yeniden markalandı. Günlük/haftalık yuvarlanan kota; aşım API fiyatından.",
+      "source_url": "https://cognition.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Google Antigravity",
+      "free_tier": "Bireysel ücretsiz",
+      "paid_plans": "Google AI Pro (TR ₺869,99 / ABD $19,99) · AI Ultra",
+      "quota_and_traps": "Ücretli (deneme dışı) Pro planda Claude 5.5 dahil; 5 saat + haftalık yenileme. Kişisel hesaplar 18 Haz 2026'da Gemini CLI'dan buraya taşındı.",
+      "source_url": "https://antigravity.google",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Gemini CLI",
+      "free_tier": "Yalnız AI Studio unpaid API key (Flash, ~250 RPD)",
+      "paid_plans": "Code Assist Std/Ent (9 Eki 2026'da yeni satış durdu) veya ücretli API",
+      "quota_and_traps": "Kişisel Google/One hesapları 18 Haz 2026'da Antigravity CLI'a taşındı.",
+      "source_url": "https://github.com/google-gemini/gemini-cli",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Zed / Kiro / Augment / Replit / Lovable",
+      "free_tier": "Zed / Kiro / Lovable ücretsiz katman mevcut",
+      "paid_plans": "Zed Pro $10 ($5 token) · Kiro $20/$40/$100/$200 · Augment $20 · Replit Core $20 · Lovable $25 (100 kredi)",
+      "quota_and_traps": "Replit/Lovable tam uygulama üretim odaklı; Zed hafif BYOK editör.",
+      "source_url": "https://zed.dev/pricing",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "china_coding_plans": [
+    {
+      "name": "Z.ai (Zhipu) GLM Coding Plan",
+      "pricing": "Lite $18/ay (yıllık $12,60) · Pro $80/ay (6x) · Max $168/ay (14x) | CN: ¥118 / ¥538 / ¥1.078",
+      "models": ["GLM-5.3", "GLM-5.3-Flash", "GLM-5.4"],
+      "limits": "Lite: 2.000 kredi/5 sa, 10.000/hafta (~$66–$133 API değerinde girdi). 30 Tem 2026'da kredi sistemine geçti.",
+      "jurisdiction_warning": "Çin merkezli sağlayıcı; hassas/kurumsal kaynak kodu için gizlilik politikasını doğrulayın.",
+      "source_url": "https://z.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Kimi Code",
+      "pricing": "Plus $19/ay ($15 yıllık) · Pro $39 (2x) · Max $99 (5x, 1M) · Ultra $199 (10x, 1M)",
+      "models": ["Kimi K3"],
+      "limits": "Üyelik kotasını paylaşan API anahtarı üretilebilir.",
+      "jurisdiction_warning": "Çin merkezli (Moonshot AI).",
+      "source_url": "https://www.kimi.com",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Alibaba Model Studio Coding Plan",
+      "pricing": "Pro $50/ay (Çin'de ¥200, ilk ay ¥39,9; Lite 20 Mar/13 Nis 2026'da kapandı)",
+      "models": ["Qwen", "GLM", "Kimi", "MiniMax"],
+      "limits": "6.000 istek/5 sa · 45.000/hafta · 90.000/ay. Günlük 09:30 Beijing'de kontenjan yenilenir.",
+      "jurisdiction_warning": "Yalnız etkileşimli kodlama araçları içindir; otomasyon betiği/custom backend yasak! Çin yargı bölgesi.",
+      "source_url": "https://www.alibabacloud.com/product/modelstudio",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "MiniMax M Plan / Token Plan",
+      "pricing": "Uluslararası aylık Plus $22 / Max $55 / Ultra $132 (yıllık $220 / $550 / $1.320)",
+      "models": ["MiniMax-M4"],
+      "limits": "MiniMax Code + Claude Code / Codex / OpenCode uyumlu API anahtarı.",
+      "jurisdiction_warning": "Çin merkezli sağlayıcı.",
+      "source_url": "https://www.minimax.io",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

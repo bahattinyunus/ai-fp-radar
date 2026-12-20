@@ -1,0 +1,226 @@
+{
+  "checked_at": "2026-12-20",
+  "active_deals": [
+    {
+      "id": "google-ai-plus-tr",
+      "program": "Google AI Plus (Türkiye Öğrenci)",
+      "offer": "12 ay ücretsiz (Gemini Omni, 2x limit, 400 GB, video, çalışma not defteri)",
+      "normal_value": "₺199,99/ay (₺2.399,88/yıl)",
+      "turkey_eligible": true,
+      "verification": "Kişisel Gmail + SheerID (18+, yükseköğretim)",
+      "deadline": "2026-12-31",
+      "auto_renews": true,
+      "notes": "2025'te AI Pro alanlar da yararlanabilir. 13. ayda otomatik ücretlenir — takvime iptal hatırlatıcısı ekleyin.",
+      "source_url": "https://one.google.com/about/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "google-ai-pro-tr-discount",
+      "program": "Google AI Pro (Türkiye Öğrenci İndirimi)",
+      "offer": "İndirimli öğrenci fiyatı (oturum açınca görünür)",
+      "normal_value": "₺869,99/ay",
+      "turkey_eligible": true,
+      "verification": "Kişisel Gmail + SheerID",
+      "deadline": null,
+      "auto_renews": true,
+      "notes": "12 ay ücretsiz Google AI Pro yalnızca ABD öğrencilerine açıktır (son tarih 2026-12-31).",
+      "source_url": "https://one.google.com/about/plans",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "github-copilot-student",
+      "program": "GitHub Copilot Student",
+      "offer": "Ücretsiz sınırsız tamamlama + 200 AI kredisi/ay (Auto model) + Student Developer Pack",
+      "normal_value": "$10/ay",
+      "turkey_eligible": true,
+      "verification": "GitHub Education (.edu.tr / öğrenci belgesi)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "20 Nisan 2026'da duran yeni kayıtlar 17 Haziran 2026'da tekrar açıldı. Veriler model eğitiminden muaftır.",
+      "source_url": "https://education.github.com/pack",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "jetbrains-student",
+      "program": "JetBrains All Products Pack (Öğrenci)",
+      "offer": "Tüm profesyonel IDE'ler ücretsiz + JetBrains AI (30 gün AI Pro, sonrası AI Free)",
+      "normal_value": "~$289/yıl",
+      "turkey_eligible": true,
+      "verification": "Üniversite e-postası (.edu.tr) veya ISIC",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Yıllık yenilenir; mezuniyet sonrası %40 indirim.",
+      "source_url": "https://www.jetbrains.com/community/education/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "microsoft-365-edu",
+      "program": "Microsoft 365 Eğitim + Copilot Chat",
+      "offer": "Ücretsiz (A1/A3/A5 okul lisansı); Bireysel planda %50 indirim (~$4,99/ay)",
+      "normal_value": "₺329,99/ay (Bireysel)",
+      "turkey_eligible": true,
+      "verification": "Okul e-postası (copilot.cloud üzerinden kontrol)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Bireysel indirimde yıllık yeniden doğrulama gerekir.",
+      "source_url": "https://www.microsoft.com/en-us/education/products/office",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "adobe-cc-pro-tr",
+      "program": "Adobe Creative Cloud Pro (Firefly dahil)",
+      "offer": "İlk yıl ₺669,00/ay (KDV dahil)",
+      "normal_value": "₺1.339,20/ay (KDV dahil)",
+      "turkey_eligible": true,
+      "verification": "Öğrenci doğrulaması",
+      "deadline": null,
+      "auto_renews": true,
+      "notes": "Yıllık plan taahhüdü; ikinci yıl normal öğrenci/yenileme ücretine geçer.",
+      "source_url": "https://www.adobe.com/tr/creativecloud/buy/students.html",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "perplexity-education-pro",
+      "program": "Perplexity Education Pro",
+      "offer": "Pro planda %50 indirim ($10/ay, yıllıkta daha düşük)",
+      "normal_value": "$20/ay",
+      "turkey_eligible": true,
+      "verification": "SheerID doğrulaması",
+      "deadline": null,
+      "auto_renews": true,
+      "notes": "Yılda bir yeniden doğrulama gerekir.",
+      "source_url": "https://www.perplexity.ai/hub/blog/perplexity-education",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "azure-for-students",
+      "program": "Azure for Students",
+      "offer": "Kredi kartısız $100 kredi (12 ay) + ücretsiz bulut/AI servisleri",
+      "normal_value": "$100/yıl",
+      "turkey_eligible": true,
+      "verification": "Üniversite e-postası",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Yıllık yenilenebilir; kredi kartı gerektirmez.",
+      "source_url": "https://azure.microsoft.com/en-us/free/students/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "mistral-vibe-education",
+      "program": "Mistral Vibe (Education)",
+      "offer": "$5,99/ay",
+      "normal_value": "$14,99/ay",
+      "turkey_eligible": null,
+      "verification": "Okul e-postası (bölge kontrolü gerekir)",
+      "deadline": null,
+      "auto_renews": true,
+      "notes": "Okul e-postası geçerli kaldıkça aktif.",
+      "source_url": "https://mistral.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "lovable-student",
+      "program": "Lovable (Öğrenci)",
+      "offer": "%50 indirim ($12,50/ay)",
+      "normal_value": "$25/ay",
+      "turkey_eligible": null,
+      "verification": "Öğrenci doğrulaması (bölge kontrolü gerekir)",
+      "deadline": null,
+      "auto_renews": true,
+      "notes": "Maksimum 12 ay geçerlidir.",
+      "source_url": "https://lovable.dev",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "figma-for-education",
+      "program": "Figma for Education",
+      "offer": "1 yıl ücretsiz Professional planı (yükseköğretimde 3.000 AI kredisi/ay)",
+      "normal_value": "~$144/yıl",
+      "turkey_eligible": null,
+      "verification": "Okul e-postası + SheerID (bölge kontrolü gerekir)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Her yıl yeniden başvuru gerekir.",
+      "source_url": "https://www.figma.com/education/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "notion-for-education",
+      "program": "Notion for Education",
+      "offer": "Ücretsiz Plus planı (sınırsız sayfa, 5 MB üstü dosya yükleme)",
+      "normal_value": "$10/ay",
+      "turkey_eligible": true,
+      "verification": ".edu.tr e-postası",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Uyarı: Notion AI dahil değildir.",
+      "source_url": "https://www.notion.so/product/notion-for-education",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "aws-new-account",
+      "program": "AWS Yeni Hesap (Herkese)",
+      "offer": "$200 kredi / 6 ay (Amazon Bedrock üzerinde Claude Code vb.)",
+      "normal_value": "$200",
+      "turkey_eligible": true,
+      "verification": "Kredi kartı gerekir",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Harcama alarmı (AWS Budgets) kurmayı unutmayın.",
+      "source_url": "https://aws.amazon.com/free/",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "expired_or_trap_deals": [
+    {
+      "id": "cursor-grok-build-student",
+      "program": "Cursor → Grok Build (1 yıl ücretsiz öğrenci)",
+      "closed_date": "2026-06-25",
+      "reason": "Dolandırıcılık nedeniyle yeni kayıtlara kapatıldı. Cursor 30 Kasım 2026'da Grok Build oldu; yeni başvurular yalnızca etkinlik kredileri veya akademik/araştırma formu üzerinden.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "chatgpt-plus-4mo-us",
+      "program": "ChatGPT Plus (4 ay ücretsiz)",
+      "closed_date": "2026-10-31",
+      "reason": "Yalnızca ABD öğrencilerine özeldi ve sona erdi. Türkiye'de aktif bireysel öğrenci indirimi yok.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "google-ai-pro-us-only",
+      "program": "Google AI Pro (12 ay ücretsiz, 5 TB)",
+      "closed_date": "2026-12-31",
+      "reason": "Bölge kısıtı: Yalnızca ABD öğrencilerine açık. Türkiye'deki ücretsiz teklif Google AI Plus'tır.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "ms-ultimate-college-bundle",
+      "program": "Microsoft Ultimate College Bundle",
+      "closed_date": "2026-09-30",
+      "reason": "Satış 31 Ağustos 2026, kullanım 30 Eylül 2026'da sona erdi.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "google-ai-pro-tr-2025",
+      "program": "Google AI Pro TR 2025 ücretsiz yılı",
+      "closed_date": "2025-12-09",
+      "reason": "2025 kampanyası kapandı; 2026'da yerini Google AI Plus aldı.",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "claude-student-none",
+      "program": "Claude (Anthropic) Bireysel Öğrenci İndirimi",
+      "closed_date": null,
+      "reason": "Bireysel öğrenci indirimi yok ($20/ay, yıllık $17/ay). Yalnızca üniversite anlaşmalı Claude for Education ve dönemsel Claude Campus mevcut.",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "critical_price_events": [
+    {
+      "id": "gemini-38-flash-price-hike",
+      "event": "Gemini 3.8 Flash API fiyatı 2x zamlanıyor ($0,75/$3,75 -> $1,50/$7,50)",
+      "date": "2027-01-01",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

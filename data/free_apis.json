@@ -1,0 +1,104 @@
+{
+  "checked_at": "2026-12-20",
+  "free_apis": [
+    {
+      "provider": "Google AI Studio",
+      "models": ["Gemini Flash", "Gemini Flash-Lite", "Gemma 4", "Gemini Helium"],
+      "limits": "5–15 RPM · 20–1.500 RPD",
+      "context_length": "1M'e kadar",
+      "trains_on_data": true,
+      "training_notes": "AB/AEA/UK dışı ücretsiz katmanda EVET (Cloud Billing bağlayınca hayır).",
+      "credit_card_required": false,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Groq",
+      "models": ["GPT OSS 120B/20B", "Llama 3.3 70B (~320 tok/s)", "Mixtral"],
+      "limits": "30 RPM · 1.000 RPD (8K TPM / 200K TPD)",
+      "context_length": "128K",
+      "trains_on_data": false,
+      "training_notes": "Hayır.",
+      "credit_card_required": false,
+      "source_url": "https://console.groq.com/docs/rate-limits",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Cerebras",
+      "models": ["GPT OSS 120B", "Qwen 3.8 27B", "Llama 3.3 70B"],
+      "limits": "Free Trial: 5 RPM · 1M token/gün (+kartla $5 / 30 gün)",
+      "context_length": "1M'e kadar",
+      "trains_on_data": false,
+      "training_notes": "Hayır.",
+      "credit_card_required": false,
+      "source_url": "https://inference-docs.cerebras.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "OpenRouter (:free)",
+      "models": ["20+ açık ağırlıklı model"],
+      "limits": "20 RPM · 50 RPD ($10 kredi yükleyince 1.000 RPD)",
+      "context_length": "1M'e kadar",
+      "trains_on_data": null,
+      "training_notes": "Alt sağlayıcıya göre değişir; hesap gizlilik ayarından data_collection: deny açın.",
+      "credit_card_required": false,
+      "source_url": "https://openrouter.ai/docs/api-reference/limits",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Mistral (Experiment)",
+      "models": ["Codestral", "Mistral Small/Large"],
+      "limits": "Konsola göre (~1B token/ay raporlandı; telefon doğrulama şart)",
+      "context_length": "32K–256K",
+      "trains_on_data": true,
+      "training_notes": "EVET — Experiment katmanı verileri eğitimde kullanır.",
+      "credit_card_required": false,
+      "source_url": "https://mistral.ai/technology/#pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Cloudflare Workers AI",
+      "models": ["20+ açık ağırlıklı model"],
+      "limits": "10.000 Neuron/gün (aşım $0,011/1K)",
+      "context_length": "2K–8K",
+      "trains_on_data": false,
+      "training_notes": "Hayır.",
+      "credit_card_required": false,
+      "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "GitHub Models",
+      "models": ["Llama", "Phi", "Çeşitli açık ve frontier modeller"],
+      "limits": "15 RPM · 150–1.000 RPD",
+      "context_length": "8K–128K",
+      "trains_on_data": false,
+      "training_notes": "Hayır.",
+      "credit_card_required": false,
+      "source_url": "https://github.com/marketplace/models",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "Cohere (Trial)",
+      "models": ["Command R+", "Embed", "Rerank"],
+      "limits": "20 RPM · 1.000 çağrı/ay (yalnız test, ticari değil)",
+      "context_length": "128K",
+      "trains_on_data": false,
+      "training_notes": "Hayır (yalnız değerlendirme/test amaçlı).",
+      "credit_card_required": false,
+      "source_url": "https://cohere.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "models": ["Nemotron", "Llama"],
+      "limits": "Prototip / araştırma amaçlı (üretimde AI Enterprise lisansı gerekir)",
+      "context_length": "128K",
+      "trains_on_data": false,
+      "training_notes": "Hayır.",
+      "credit_card_required": false,
+      "source_url": "https://build.nvidia.com",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}
