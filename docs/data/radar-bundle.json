@@ -1,0 +1,1242 @@
+{
+  "generated_at": "2026-12-20T11:29:54.106753+00:00",
+  "datasets": {
+    "benchmarks": {
+      "checked_at": "2026-12-20",
+      "formula": "F/P Skoru = AA Kalite Endeksi / Görev Başına Ortalama Maliyet ($)",
+      "cache_note": "Önbellek uçurumu: DeepSeek V4.1 Flash off-peak cache hit $0,003/M, GPT-6 Luna cache $0,01/M, GPT-6 Astra uncached $10/M (1.000x–3.333x fark).",
+      "models": [
+        {
+          "model": "Claude Fable 5.2 Max",
+          "provider": "Anthropic",
+          "aa_index": 62,
+          "input_per_1m_usd": 8.0,
+          "output_per_1m_usd": 40.0,
+          "cost_per_task_usd": 32.63,
+          "context_length": "1M",
+          "pricing_note": "Sınır kalite lideri; yüksek düşünme maliyeti.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 1.9
+        },
+        {
+          "model": "GPT-6.3 Astra Max",
+          "provider": "OpenAI",
+          "aa_index": 61,
+          "input_per_1m_usd": 8.0,
+          "output_per_1m_usd": 40.0,
+          "cost_per_task_usd": 8.06,
+          "context_length": "1M",
+          "pricing_note": "Aynı liste fiyatında Fable'a göre ~4x daha düşük görev başı maliyet.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 7.57
+        },
+        {
+          "model": "Gemini 4 Neon Xhigh",
+          "provider": "Google",
+          "aa_index": 59,
+          "input_per_1m_usd": 3.0,
+          "output_per_1m_usd": 15.0,
+          "cost_per_task_usd": 7.52,
+          "context_length": "1M",
+          "pricing_note": "Üst seviye akıl yürütme ve dengeli görev maliyeti.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 7.85
+        },
+        {
+          "model": "Claude Opus 5.5 Max",
+          "provider": "Anthropic",
+          "aa_index": 55,
+          "input_per_1m_usd": 4.0,
+          "output_per_1m_usd": 20.0,
+          "cost_per_task_usd": 12.22,
+          "context_length": "1M",
+          "pricing_note": "Kodlama ve uzun muhakeme odaklı.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 4.5
+        },
+        {
+          "model": "Gemini 4 Carbon High",
+          "provider": "Google",
+          "aa_index": 55,
+          "input_per_1m_usd": 4.0,
+          "output_per_1m_usd": 20.0,
+          "cost_per_task_usd": 8.8,
+          "context_length": "1M",
+          "pricing_note": "Yüksek bağlam + orta-üst görev maliyeti.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 6.25
+        },
+        {
+          "model": "Gemini Helium Xhigh",
+          "provider": "Google",
+          "aa_index": 55,
+          "input_per_1m_usd": 1.5,
+          "output_per_1m_usd": 7.5,
+          "cost_per_task_usd": 3.8,
+          "context_length": "1M",
+          "pricing_note": "55 kalite bandında en verimli seçeneklerden biri.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 14.47
+        },
+        {
+          "model": "GPT-6.2 Sol Max",
+          "provider": "OpenAI",
+          "aa_index": 54,
+          "input_per_1m_usd": 2.0,
+          "output_per_1m_usd": 10.0,
+          "cost_per_task_usd": 1.14,
+          "context_length": "1M",
+          "pricing_note": "Yüksek kalite (54) + çok düşük görev başı maliyet ($1,14) ile üst segment F/P yıldızı.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 47.37
+        },
+        {
+          "model": "Claude Sonnet 5.5 Max",
+          "provider": "Anthropic",
+          "aa_index": 52,
+          "input_per_1m_usd": 2.0,
+          "output_per_1m_usd": 10.0,
+          "cost_per_task_usd": 12.25,
+          "context_length": "1M",
+          "pricing_note": "Aynı liste fiyatlı GPT-6.2 Sol'a göre daha uzun düşünme çıktısı sebebiyle yüksek görev maliyeti.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 4.24
+        },
+        {
+          "model": "GPT-6.1 Terra Max",
+          "provider": "OpenAI",
+          "aa_index": 47,
+          "input_per_1m_usd": 1.0,
+          "output_per_1m_usd": 5.0,
+          "cost_per_task_usd": 1.08,
+          "context_length": "1M",
+          "pricing_note": "Ekonomik orta-üst sınıf genel amaçlı model.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 43.52
+        },
+        {
+          "model": "MiniMax-M4 Max",
+          "provider": "MiniMax",
+          "aa_index": 43,
+          "input_per_1m_usd": null,
+          "output_per_1m_usd": null,
+          "cost_per_task_usd": 1.91,
+          "context_length": "1M",
+          "pricing_note": "Açık ağırlık / 3. parti barındırma seçenekleri mevcut.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 22.51
+        },
+        {
+          "model": "DeepSeek V4.1 Flash 1214",
+          "provider": "DeepSeek",
+          "aa_index": 38,
+          "input_per_1m_usd": 0.15,
+          "output_per_1m_usd": 0.6,
+          "cost_per_task_usd": 0.97,
+          "context_length": "1M",
+          "pricing_note": "Off-peak $0,15/$0,60 · Peak $0,30/$1,20. Off-peak cache hit $0,003/M.",
+          "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+          "checked_at": "2026-12-20",
+          "fp_score": 39.18
+        },
+        {
+          "model": "Muse Ember 1.1 Max",
+          "provider": "Muse",
+          "aa_index": 37,
+          "input_per_1m_usd": null,
+          "output_per_1m_usd": null,
+          "cost_per_task_usd": 0.0882,
+          "context_length": "1M",
+          "pricing_note": "Ultra düşük görev başı maliyet ($0,0882) ile yüksek hacimli işlerde öne çıkar.",
+          "source_url": "https://artificialanalysis.ai/",
+          "checked_at": "2026-12-20",
+          "fp_score": 419.5
+        },
+        {
+          "model": "Claude Haiku 5.5",
+          "provider": "Anthropic",
+          "aa_index": 36,
+          "input_per_1m_usd": 0.1,
+          "output_per_1m_usd": 0.5,
+          "cost_per_task_usd": 0.41,
+          "context_length": "100K",
+          "pricing_note": "Hızlı ve düşük maliyetli sınıflandırma/özetleme işleri.",
+          "source_url": "https://www.anthropic.com/pricing",
+          "checked_at": "2026-12-20",
+          "fp_score": 87.8
+        }
+      ]
+    },
+    "subscriptions": {
+      "checked_at": "2026-12-20",
+      "reference_fx": {
+        "pair": "USD/TRY",
+        "rate": 51.42,
+        "date": "2026-12-18",
+        "tr_vat_rate": 0.2
+      },
+      "subscriptions": [
+        {
+          "provider": "Anthropic",
+          "plan": "Claude Pro (Aylık)",
+          "us_web_usd": 20.0,
+          "tr_web_with_vat_usd": 24.0,
+          "tr_web_approx_try": 1234,
+          "tr_store_or_local_try": 999.99,
+          "cheaper_channel": "App Store (~234 TL/ay kâr)",
+          "notes": "Claude Code dahil; Opus/Fable erişimi; 5 saatlik + haftalık pencere.",
+          "source_url": "https://www.anthropic.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Anthropic",
+          "plan": "Claude Pro (Yıllık)",
+          "us_web_usd": 200.0,
+          "tr_web_with_vat_usd": 240.0,
+          "tr_web_approx_try": 12340,
+          "tr_store_or_local_try": 11999.99,
+          "cheaper_channel": "App Store (~340 TL/yıl kâr, 51+ kurda)",
+          "notes": "Aylık $17 eşdeğeri.",
+          "source_url": "https://www.anthropic.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Anthropic",
+          "plan": "Claude Max (eski 5x)",
+          "us_web_usd": 100.0,
+          "tr_web_with_vat_usd": 120.0,
+          "tr_web_approx_try": 6170,
+          "tr_store_or_local_try": 6999.99,
+          "cheaper_channel": "Web (~830 TL/ay kâr)",
+          "notes": "30 Ekim 2026'da Max 5x'ten Max olarak adlandırıldı.",
+          "source_url": "https://www.anthropic.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Anthropic",
+          "plan": "Claude Ultra (eski 20x)",
+          "us_web_usd": 200.0,
+          "tr_web_with_vat_usd": 240.0,
+          "tr_web_approx_try": 12340,
+          "tr_store_or_local_try": 12999.99,
+          "cheaper_channel": "Web (~660 TL/ay kâr)",
+          "notes": "30 Ekim 2026'da Max 20x'ten Ultra olarak adlandırıldı.",
+          "source_url": "https://www.anthropic.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "OpenAI",
+          "plan": "ChatGPT Go",
+          "us_web_usd": 8.0,
+          "tr_web_with_vat_usd": 6.0,
+          "tr_web_approx_try": 309,
+          "tr_store_or_local_try": null,
+          "cheaper_channel": "Web (reklam içerebilir)",
+          "notes": "TR web fiyatı $6/ay (KDV dahil); reklam gösterilebilir.",
+          "source_url": "https://openai.com/chatgpt/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "OpenAI",
+          "plan": "ChatGPT Plus",
+          "us_web_usd": 20.0,
+          "tr_web_with_vat_usd": 24.0,
+          "tr_web_approx_try": 1234,
+          "tr_store_or_local_try": 999.99,
+          "cheaper_channel": "App Store (~234 TL/ay kâr)",
+          "notes": "Codex, Deep Research ve genel kullanım.",
+          "source_url": "https://openai.com/chatgpt/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "OpenAI",
+          "plan": "ChatGPT Pro (100 / 200 / 500)",
+          "us_web_usd": 200.0,
+          "tr_web_with_vat_usd": 240.0,
+          "tr_web_approx_try": 12340,
+          "tr_store_or_local_try": null,
+          "cheaper_channel": "Web",
+          "notes": "Pro 100 ($120 KDV dh. ~6.170 TL), Pro 200 ($200+KDV ~12.340 TL), Pro 500 ($600 KDV dh. ~30.851 TL).",
+          "source_url": "https://openai.com/chatgpt/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Google",
+          "plan": "Google AI Plus (400 GB / 2 TB)",
+          "us_web_usd": null,
+          "tr_web_with_vat_usd": null,
+          "tr_web_approx_try": null,
+          "tr_store_or_local_try": 199.99,
+          "cheaper_channel": "Doğrudan Google One (~$3,89 KDV dahil)",
+          "notes": "400 GB ₺199,99/ay · 2 TB ₺359,99/ay. Yerel TL fiyatlama.",
+          "source_url": "https://one.google.com/about/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Google",
+          "plan": "Google AI Pro (5 TB / 10 TB)",
+          "us_web_usd": 19.99,
+          "tr_web_with_vat_usd": null,
+          "tr_web_approx_try": null,
+          "tr_store_or_local_try": 869.99,
+          "cheaper_channel": "Doğrudan Google One (~$16,92 KDV dahil)",
+          "notes": "5 TB ₺869,99/ay · 10 TB ₺979,99/ay. YT Premium Lite, Antigravity (Claude 5.5 dahil), Google ekosistemi.",
+          "source_url": "https://one.google.com/about/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Google",
+          "plan": "Google AI Ultra (20 TB / 30 TB)",
+          "us_web_usd": 199.99,
+          "tr_web_with_vat_usd": null,
+          "tr_web_approx_try": null,
+          "tr_store_or_local_try": 4749.99,
+          "cheaper_channel": "Doğrudan Google One (17 Kas 2026 zamlı)",
+          "notes": "20 TB ₺4.749,99/ay · 30 TB ₺8.999,99/ay. ABD'de $99,99–$199,99/ay.",
+          "source_url": "https://one.google.com/about/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Perplexity",
+          "plan": "Perplexity Pro / Max",
+          "us_web_usd": 20.0,
+          "tr_web_with_vat_usd": null,
+          "tr_web_approx_try": null,
+          "tr_store_or_local_try": 999.99,
+          "cheaper_channel": "Resmi TR (KDV dahil)",
+          "notes": "Pro ₺999,99/ay (1 Tem 2026'da ₺599,99'dan çıktı), Max ₺8.999,99/ay. Yıllık $200 / $2.000.",
+          "source_url": "https://www.perplexity.ai/pro",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "xAI / X",
+          "plan": "The X Subscription (Grok + Grok Build + X)",
+          "us_web_usd": 30.0,
+          "tr_web_with_vat_usd": null,
+          "tr_web_approx_try": null,
+          "tr_store_or_local_try": null,
+          "cheaper_channel": "Yıllık plan (~2 ay avantaj)",
+          "notes": "Plus $8 · Premium $30 · Super $100 · Ultra $200 (yıllık $80/$300/$1.000/$2.000). Premium eski SuperGrok + Premium+'ı birleştirir.",
+          "source_url": "https://x.ai/grok",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "aggregators": {
+      "checked_at": "2026-12-20",
+      "business_model_notes": [
+        "Kullanılmayan kota (breakage): Pasif kullanıcılar aktif kullanıcıları sübvanse eder.",
+        "Puan/kredi çarpanları: Ağır akıl yürütme ve video modelleri yüksek kredi yakar.",
+        "Bağlam penceresi, ajan görevi ve önbellek (prompt caching) sınırları.",
+        "Toptan API havuzu ile tek abonelikte çoklu model sunumu."
+      ],
+      "aggregators": [
+        {
+          "name": "T3 Chat",
+          "pricing": "Free / Pro $8/ay / Premier $50/ay",
+          "quota_unit": "Yayımlanmayan aylık limit",
+          "transparency_and_limits": "Uzun sohbet/büyük dosya mesajı ~$0,05–0,30 yakar; arada $20 paketi yok, video yok, takım faturası yok.",
+          "best_for": "Düşük bütçeyle hızlı sohbet arayüzünde birden fazla model denemek.",
+          "source_url": "https://t3.chat",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Abacus ChatLLM",
+          "pricing": "Free yok · Basic $10/ay (ilk ay $7) · Pro $20/ay · Max $100/ay",
+          "quota_unit": "Basic: 20.000 kredi/ay · Pro: 30.000 kredi/ay",
+          "transparency_and_limits": "100+ model, görsel/video dahil. Basic'te AI Agent ayda 3 sohbetle sınırlı; limit bitince hafif modeller kalır.",
+          "best_for": "Çoklu sohbet + uygun fiyatlı görsel/video denemesi.",
+          "source_url": "https://abacus.ai/chatllm",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Poe (Quora)",
+          "pricing": "$4,99 / $19,99 / $49,99 / $99,99 / $249,99 /ay",
+          "quota_unit": "$4,99: 10.000 puan/gün · $19,99: 660.000 puan/ay (devreder)",
+          "transparency_and_limits": "Mesaj başı puan maliyetini açık yayımlayan tek büyük platform (~700 kısa Opus 5.5 mesajı / 660K puan).",
+          "best_for": "Farklı botları ve modelleri şeffaf maliyetle yan yana kıyaslamak.",
+          "source_url": "https://poe.com",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Mammouth AI",
+          "pricing": "€/$12 (yıllık 10) / 24 (yıllık 20) / 72 (yıllık 60) + KDV",
+          "quota_unit": "1x / 3x / 10x kullanım (3 saatlik yenileme)",
+          "transparency_and_limits": "Her plana Mammouth Code + $2 / $4 / $10 API kredisi dahil; ana sayfadaki '10' fiyatı yıllık taahhüttür.",
+          "best_for": "Avrupa merkezli çoklu model + küçük API kredisi isteyenler.",
+          "source_url": "https://mammouth.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Venice.ai",
+          "pricing": "Free / Pro $18 / Pro Plus $68 / Max $200 /ay",
+          "quota_unit": "Pro: sınırsız metin + 1.000 görsel/gün + 100 kredi",
+          "transparency_and_limits": "Gizlilik odaklı; şifreli sohbet yedeği; Pro Plus ($75) ve Max ($225) aylık API kredisi devri (2–3 ay) verir.",
+          "best_for": "Gizlilik odaklı sohbet ve sansürsüz açık ağırlık modelleri.",
+          "source_url": "https://venice.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Monica",
+          "pricing": "Pro $8,3/ay (yıllık $99) / Max $16,6 (yıllık $199) / Ultra $82,9",
+          "quota_unit": "Temel + gelişmiş sorgu kotası + 1.500–20.000 Advanced Credit",
+          "transparency_and_limits": "Tarayıcı eklentisi, ChatPDF, görsel/video (Veo 3.1, Seedance 2.5) hepsi bir arada; promosyon/yıllık kilitli.",
+          "best_for": "Tarayıcı içi asistan + çoklu medya araçları.",
+          "source_url": "https://monica.im",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Raycast Pro+",
+          "pricing": "$16/ay (yıllık $192; Pro 500 kredi)",
+          "quota_unit": "3.000 kredi/ay (Max: 7.500 kredi)",
+          "transparency_and_limits": "Geliştirici launcher + tüm büyük modeller + BYOK (kendi anahtarını/aboneliğini bağlama).",
+          "best_for": "Klavye odaklı geliştirici iş akışı.",
+          "source_url": "https://www.raycast.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Kagi Assistant",
+          "pricing": "Starter $5 / Pro $10 / Ultimate $25 (yıllık $54/$108/$270)",
+          "quota_unit": "Plan ücreti ≈ AI kullanım ödeneği ($25 → $25)",
+          "transparency_and_limits": "Özel/reklamsız arama + çoklu model; Research modu Ultimate'da.",
+          "best_for": "Reklamsız arama motoru + şeffaf AI ödeneği isteyenler.",
+          "source_url": "https://kagi.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Zemith",
+          "pricing": "Free (1.100 kredi/gün) / Plus ₺809/ay (yıllık ₺9.108) / Pro ₺1.499/ay",
+          "quota_unit": "Plus: 1,5M kredi · Pro: 3M kredi (ek 800K = ₺499, süresiz)",
+          "transparency_and_limits": "GPT-6.2 Astra/Sol, Claude 5.5 Opus, Gemini 4 Neon, Grok, DeepSeek, Kimi, Qwen + video tek TL faturada.",
+          "best_for": "Türkiye'de yerel TL fatura ile çoklu model erişimi.",
+          "source_url": "https://zemith.com",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "coding_tools": {
+      "checked_at": "2026-12-20",
+      "global_coding_tools": [
+        {
+          "name": "GitHub Copilot",
+          "free_tier": "2.000 tamamlama/ay, CLI & agent",
+          "paid_plans": "Pro $10 ($15 kredi) · Pro+ $39 ($70) · Max $100 ($200) · Bus. $19 · Ent. $39",
+          "quota_and_traps": "1 kredi = $0,01. Pro, Claude Code ve Codex 3. parti ajanlarını içerir. Free/Pro/Pro+ eğitim verisi opt-out (Student muaf).",
+          "source_url": "https://github.com/features/copilot/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Claude Code",
+          "free_tier": "Yok",
+          "paid_plans": "Claude Pro $20 ($17 yıl.) · Max $100 · Ultra $200",
+          "quota_and_traps": "5 saatlik + haftalık pencere; Fable Pro'da ek kredi ister (lansman promosyonu 16 Kas 2026'da bitti).",
+          "source_url": "https://www.anthropic.com/claude-code",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "OpenAI Codex",
+          "free_tier": "ChatGPT Free (hızlı iş)",
+          "paid_plans": "Go $8 · Plus $20 · Pro $100 / $200 / $500",
+          "quota_and_traps": "5 saatlik pencere (Plus'ta ~15–160 yerel GPT-6.1 Sol mesajı); Pro'da 5 saat limiti yok.",
+          "source_url": "https://openai.com/codex",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Grok Build (eski Cursor)",
+          "free_tier": "Sınırlı (yalnız Grok/Composer)",
+          "paid_plans": "Plus $8 · Premium $30 (4x) · Super $100 (15x) · Ultra $200 (50x)",
+          "quota_and_traps": "30 Kas 2026'da Cursor'dan yeniden markalandı. Tuzak: Claude/GPT/Gemini haftalık havuza dahil değil, API liste fiyatından düşer (Teams +$0,25/M).",
+          "source_url": "https://x.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Devin Desktop (eski Windsurf)",
+          "free_tier": "Hafif kota, sınırsız Tab",
+          "paid_plans": "Pro $20 · Max $200 · Teams $80 + $40/koltuk",
+          "quota_and_traps": "30 Kas 2026'da Cognition altında Windsurf'ten yeniden markalandı. Günlük/haftalık yuvarlanan kota; aşım API fiyatından.",
+          "source_url": "https://cognition.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Google Antigravity",
+          "free_tier": "Bireysel ücretsiz",
+          "paid_plans": "Google AI Pro (TR ₺869,99 / ABD $19,99) · AI Ultra",
+          "quota_and_traps": "Ücretli (deneme dışı) Pro planda Claude 5.5 dahil; 5 saat + haftalık yenileme. Kişisel hesaplar 18 Haz 2026'da Gemini CLI'dan buraya taşındı.",
+          "source_url": "https://antigravity.google",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Gemini CLI",
+          "free_tier": "Yalnız AI Studio unpaid API key (Flash, ~250 RPD)",
+          "paid_plans": "Code Assist Std/Ent (9 Eki 2026'da yeni satış durdu) veya ücretli API",
+          "quota_and_traps": "Kişisel Google/One hesapları 18 Haz 2026'da Antigravity CLI'a taşındı.",
+          "source_url": "https://github.com/google-gemini/gemini-cli",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Zed / Kiro / Augment / Replit / Lovable",
+          "free_tier": "Zed / Kiro / Lovable ücretsiz katman mevcut",
+          "paid_plans": "Zed Pro $10 ($5 token) · Kiro $20/$40/$100/$200 · Augment $20 · Replit Core $20 · Lovable $25 (100 kredi)",
+          "quota_and_traps": "Replit/Lovable tam uygulama üretim odaklı; Zed hafif BYOK editör.",
+          "source_url": "https://zed.dev/pricing",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "china_coding_plans": [
+        {
+          "name": "Z.ai (Zhipu) GLM Coding Plan",
+          "pricing": "Lite $18/ay (yıllık $12,60) · Pro $80/ay (6x) · Max $168/ay (14x) | CN: ¥118 / ¥538 / ¥1.078",
+          "models": [
+            "GLM-5.3",
+            "GLM-5.3-Flash",
+            "GLM-5.4"
+          ],
+          "limits": "Lite: 2.000 kredi/5 sa, 10.000/hafta (~$66–$133 API değerinde girdi). 30 Tem 2026'da kredi sistemine geçti.",
+          "jurisdiction_warning": "Çin merkezli sağlayıcı; hassas/kurumsal kaynak kodu için gizlilik politikasını doğrulayın.",
+          "source_url": "https://z.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Kimi Code",
+          "pricing": "Plus $19/ay ($15 yıllık) · Pro $39 (2x) · Max $99 (5x, 1M) · Ultra $199 (10x, 1M)",
+          "models": [
+            "Kimi K3"
+          ],
+          "limits": "Üyelik kotasını paylaşan API anahtarı üretilebilir.",
+          "jurisdiction_warning": "Çin merkezli (Moonshot AI).",
+          "source_url": "https://www.kimi.com",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Alibaba Model Studio Coding Plan",
+          "pricing": "Pro $50/ay (Çin'de ¥200, ilk ay ¥39,9; Lite 20 Mar/13 Nis 2026'da kapandı)",
+          "models": [
+            "Qwen",
+            "GLM",
+            "Kimi",
+            "MiniMax"
+          ],
+          "limits": "6.000 istek/5 sa · 45.000/hafta · 90.000/ay. Günlük 09:30 Beijing'de kontenjan yenilenir.",
+          "jurisdiction_warning": "Yalnız etkileşimli kodlama araçları içindir; otomasyon betiği/custom backend yasak! Çin yargı bölgesi.",
+          "source_url": "https://www.alibabacloud.com/product/modelstudio",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "MiniMax M Plan / Token Plan",
+          "pricing": "Uluslararası aylık Plus $22 / Max $55 / Ultra $132 (yıllık $220 / $550 / $1.320)",
+          "models": [
+            "MiniMax-M4"
+          ],
+          "limits": "MiniMax Code + Claude Code / Codex / OpenCode uyumlu API anahtarı.",
+          "jurisdiction_warning": "Çin merkezli sağlayıcı.",
+          "source_url": "https://www.minimax.io",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "gateways_and_hosts": {
+      "checked_at": "2026-12-20",
+      "gateways": [
+        {
+          "name": "OpenRouter",
+          "credit_fee": "%5,5 (Business %8; min $0,80)",
+          "byok_fee": "$25K/ay'a ücretsiz, sonra %5",
+          "zdr_support": "Sözleşmesel ZDR routing (eklentiler hariç, CSAM taraması dahil)",
+          "notes": "En geniş model kataloğu, otomatik fallback ve ZDR filtreleme.",
+          "source_url": "https://openrouter.ai/docs/faq",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Vercel AI Gateway",
+          "credit_fee": "%0",
+          "byok_fee": "%0",
+          "zdr_support": "Alt sağlayıcı politikasına bağlı",
+          "notes": "Ekip ve proje bazlı bütçe limiti, tek SDK entegrasyonu.",
+          "source_url": "https://vercel.com/docs/ai-gateway",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Cloudflare AI Gateway",
+          "credit_fee": "%5 (Unified Billing)",
+          "byok_fee": "%0",
+          "zdr_support": "Loglama kapatılabilir; edge cache kontrolü",
+          "notes": "Edge önbellekleme, rate limiting ve ücretsiz 100K log.",
+          "source_url": "https://developers.cloudflare.com/ai-gateway/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "RouterPlus",
+          "credit_fee": "%0",
+          "byok_fee": "%0",
+          "zdr_support": "Sağlayıcıya bağlı",
+          "notes": "Otomatik failover ve sıfır komisyon yönlendirme.",
+          "source_url": "https://routerplus.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "LiteLLM",
+          "credit_fee": "%0 (self-hosted)",
+          "byok_fee": "%0",
+          "zdr_support": "Tam ağ ve veri izolasyonu",
+          "notes": "Açık kaynak, kendi sunucunuzda bütçe, anahtar ve uyumluluk kontrolü.",
+          "source_url": "https://docs.litellm.ai/",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "open_weight_hosts": [
+        {
+          "name": "DeepInfra",
+          "pricing_highlights": "Genellikle en düşük liste fiyatı + Flex 0,8x + H100 $2,90/sa",
+          "discounts": "Flex (0,8x)",
+          "best_for": "Maliyet odaklı açık ağırlık API çağrıları ve özel GPU kiralama.",
+          "source_url": "https://deepinfra.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Fireworks AI",
+          "pricing_highlights": "Düşük gecikmeli çıkarım + Batch %50 + Spot %30 indirim",
+          "discounts": "Batch %50, Spot %30",
+          "best_for": "Yüksek hız ve toplu (batch) iş yükleri.",
+          "source_url": "https://fireworks.ai/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Together AI",
+          "pricing_highlights": "Batch API, Dedicated/PTU ve fine-tuning desteği",
+          "discounts": "Batch ve kurumsal PTU",
+          "best_for": "Özel ince ayar (fine-tuning) ve öngörülebilir kurumsal kapasite.",
+          "source_url": "https://www.together.ai/pricing",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "free_apis": {
+      "checked_at": "2026-12-20",
+      "free_apis": [
+        {
+          "provider": "Google AI Studio",
+          "models": [
+            "Gemini Flash",
+            "Gemini Flash-Lite",
+            "Gemma 4",
+            "Gemini Helium"
+          ],
+          "limits": "5–15 RPM · 20–1.500 RPD",
+          "context_length": "1M'e kadar",
+          "trains_on_data": true,
+          "training_notes": "AB/AEA/UK dışı ücretsiz katmanda EVET (Cloud Billing bağlayınca hayır).",
+          "credit_card_required": false,
+          "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Groq",
+          "models": [
+            "GPT OSS 120B/20B",
+            "Llama 3.3 70B (~320 tok/s)",
+            "Mixtral"
+          ],
+          "limits": "30 RPM · 1.000 RPD (8K TPM / 200K TPD)",
+          "context_length": "128K",
+          "trains_on_data": false,
+          "training_notes": "Hayır.",
+          "credit_card_required": false,
+          "source_url": "https://console.groq.com/docs/rate-limits",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Cerebras",
+          "models": [
+            "GPT OSS 120B",
+            "Qwen 3.8 27B",
+            "Llama 3.3 70B"
+          ],
+          "limits": "Free Trial: 5 RPM · 1M token/gün (+kartla $5 / 30 gün)",
+          "context_length": "1M'e kadar",
+          "trains_on_data": false,
+          "training_notes": "Hayır.",
+          "credit_card_required": false,
+          "source_url": "https://inference-docs.cerebras.ai/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "OpenRouter (:free)",
+          "models": [
+            "20+ açık ağırlıklı model"
+          ],
+          "limits": "20 RPM · 50 RPD ($10 kredi yükleyince 1.000 RPD)",
+          "context_length": "1M'e kadar",
+          "trains_on_data": null,
+          "training_notes": "Alt sağlayıcıya göre değişir; hesap gizlilik ayarından data_collection: deny açın.",
+          "credit_card_required": false,
+          "source_url": "https://openrouter.ai/docs/api-reference/limits",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Mistral (Experiment)",
+          "models": [
+            "Codestral",
+            "Mistral Small/Large"
+          ],
+          "limits": "Konsola göre (~1B token/ay raporlandı; telefon doğrulama şart)",
+          "context_length": "32K–256K",
+          "trains_on_data": true,
+          "training_notes": "EVET — Experiment katmanı verileri eğitimde kullanır.",
+          "credit_card_required": false,
+          "source_url": "https://mistral.ai/technology/#pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Cloudflare Workers AI",
+          "models": [
+            "20+ açık ağırlıklı model"
+          ],
+          "limits": "10.000 Neuron/gün (aşım $0,011/1K)",
+          "context_length": "2K–8K",
+          "trains_on_data": false,
+          "training_notes": "Hayır.",
+          "credit_card_required": false,
+          "source_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "GitHub Models",
+          "models": [
+            "Llama",
+            "Phi",
+            "Çeşitli açık ve frontier modeller"
+          ],
+          "limits": "15 RPM · 150–1.000 RPD",
+          "context_length": "8K–128K",
+          "trains_on_data": false,
+          "training_notes": "Hayır.",
+          "credit_card_required": false,
+          "source_url": "https://github.com/marketplace/models",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "Cohere (Trial)",
+          "models": [
+            "Command R+",
+            "Embed",
+            "Rerank"
+          ],
+          "limits": "20 RPM · 1.000 çağrı/ay (yalnız test, ticari değil)",
+          "context_length": "128K",
+          "trains_on_data": false,
+          "training_notes": "Hayır (yalnız değerlendirme/test amaçlı).",
+          "credit_card_required": false,
+          "source_url": "https://cohere.com/pricing",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "provider": "NVIDIA NIM",
+          "models": [
+            "Nemotron",
+            "Llama"
+          ],
+          "limits": "Prototip / araştırma amaçlı (üretimde AI Enterprise lisansı gerekir)",
+          "context_length": "128K",
+          "trains_on_data": false,
+          "training_notes": "Hayır.",
+          "credit_card_required": false,
+          "source_url": "https://build.nvidia.com",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "privacy_matrix": {
+      "checked_at": "2026-12-20",
+      "golden_rule": "Müşteri verisi, şirket içi gizli kod, savunma/sağlık verisi veya kimlik bilgilerini ücretsiz API katmanlarına, gri pazar proxy'lere ve varsayılan yönlendirici ayarlarına göndermeyin.",
+      "services": [
+        {
+          "service": "Gri Pazar / İndirimli Proxy / Paylaşımlı Hesaplar",
+          "jurisdiction": "Bilinmeyen / Yetkisiz 3. Parti",
+          "default_training_or_risk": "KRİTİK TEHLİKE: Anthropic Eylül 2026 Tehdit İstihbaratı Raporu, bazı indirimli proxy satıcılarının trafiği başka modele yönlendirdiğini ve credential harvester ile anahtar çalıp sattığını belgeledi.",
+          "mitigation": "Asla kullanmayın ve önermeyin.",
+          "zdr_exceptions": "Yok — doğrudan güvenlik ihlali riski.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "Resmî DeepSeek API / Web",
+          "jurisdiction": "Çin Halk Cumhuriyeti (Hangzhou)",
+          "default_training_or_risk": "11 Kasım 2026 tarihli Çince Open Platform politikasına göre (EN URL 404) aksi yazılı sözleşme yoksa anonimleştirilmiş API girdileri eğitimde kullanılabilir; kapatılamayan disk KV prefix cache (saatler/günler) ve ≥6 ay yasal log saklama var.",
+          "mitigation": "Hassas veri göndermeyin; açık ağırlıkları yerelde (Ollama/vLLM) veya ABD/AB merkezli ZDR uç noktalarından çağırın.",
+          "zdr_exceptions": "Resmî uç noktada ZDR yok.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "Google AI Studio (Ücretsiz Katman)",
+          "jurisdiction": "Google Küresel",
+          "default_training_or_risk": "AB/AEA/İngiltere dışı bölgelerde gönderilen veriler model eğitimi için kullanılabilir ve insan inceleyiciler tarafından görülebilir.",
+          "mitigation": "Hassas işler için Google Cloud Billing bağlayarak ücretli katmana geçin veya Vertex AI kullanın.",
+          "zdr_exceptions": "Cloud Billing / Vertex AI üzerinde kötüye kullanım log istisnası ayrıca doğrulanmalıdır.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "OpenRouter (Router / Gateway)",
+          "jurisdiction": "Seçilen alt sağlayıcıya göre değişir",
+          "default_training_or_risk": "Varsayılan yönlendirme veri saklayan veya eğiten uç noktalara ya da Çin merkezli sağlayıcılara gidebilir.",
+          "mitigation": "İsteklerde provider.only, zdr: true, data_collection: 'deny' kullanın ve hesap gizlilik ayarlarından katı ZDR + kara liste açın.",
+          "zdr_exceptions": "ZDR beyanı çekirdek düzeyinde teknik kilit değil sözleşme beyanıdır; eklentiler/web search (Firecrawl hariç) kapsam dışıdır; 27 Ekim 2026'dan beri ZDR dahil tüm trafik CSAM için anlık taranır.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "OpenAI API",
+          "jurisdiction": "ABD / seçilen veri bölgesi",
+          "default_training_or_risk": "API katmanında varsayılan eğitim yok. 22 Eylül 2026'dan itibaren Private Safety Processing ile ZDR genişletildi.",
+          "mitigation": "Bireysel sohbet hesabı yerine API + ZDR / Private Safety Processing kullanın.",
+          "zdr_exceptions": "GPU-local cache 24 saate kadar, background disk durumu ~10 dk kalabilir; CSAM istisnası sürer.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "Anthropic API",
+          "jurisdiction": "ABD / AWS Bedrock / Vertex AI",
+          "default_training_or_risk": "API katmanında varsayılan eğitim yok.",
+          "mitigation": "Hassas işler için API, ZDR anlaşması veya Bedrock/Vertex AI kullanın.",
+          "zdr_exceptions": "Kapsamlı sınır modelleri (Covered Models, ör. Fable) için 30 günlük okunabilir güvenlik saklama penceresi zorunlu tutulabilir.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "GitHub Copilot",
+          "jurisdiction": "Microsoft / GitHub",
+          "default_training_or_risk": "24 Nisan 2026'dan beri Free, Pro ve Pro+ planlarında etkileşim verisi kapatılmazsa eğitime girer (opt-out). Student, Business ve Enterprise muaftır.",
+          "mitigation": "Free/Pro/Pro+ hesaplarında Copilot gizlilik ayarlarından eğitim iznini kapatın.",
+          "zdr_exceptions": "Student, Business ve Enterprise eğitimden muaf.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "service": "Yerel Çıkarım (Ollama / vLLM / llama.cpp)",
+          "jurisdiction": "Kendi donanımınız (lokal)",
+          "default_training_or_risk": "Ağ çıkışı yok, eğitim yok.",
+          "mitigation": "Gizli kaynak kod, KVKK ve savunma/sağlık verileri için en temiz çözüm.",
+          "zdr_exceptions": "Yok — tam izolasyon.",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "student_deals": {
+      "checked_at": "2026-12-20",
+      "active_deals": [
+        {
+          "id": "google-ai-plus-tr",
+          "program": "Google AI Plus (Türkiye Öğrenci)",
+          "offer": "12 ay ücretsiz (Gemini Omni, 2x limit, 400 GB, video, çalışma not defteri)",
+          "normal_value": "₺199,99/ay (₺2.399,88/yıl)",
+          "turkey_eligible": true,
+          "verification": "Kişisel Gmail + SheerID (18+, yükseköğretim)",
+          "deadline": "2026-12-31",
+          "auto_renews": true,
+          "notes": "2025'te AI Pro alanlar da yararlanabilir. 13. ayda otomatik ücretlenir — takvime iptal hatırlatıcısı ekleyin.",
+          "source_url": "https://one.google.com/about/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "google-ai-pro-tr-discount",
+          "program": "Google AI Pro (Türkiye Öğrenci İndirimi)",
+          "offer": "İndirimli öğrenci fiyatı (oturum açınca görünür)",
+          "normal_value": "₺869,99/ay",
+          "turkey_eligible": true,
+          "verification": "Kişisel Gmail + SheerID",
+          "deadline": null,
+          "auto_renews": true,
+          "notes": "12 ay ücretsiz Google AI Pro yalnızca ABD öğrencilerine açıktır (son tarih 2026-12-31).",
+          "source_url": "https://one.google.com/about/plans",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "github-copilot-student",
+          "program": "GitHub Copilot Student",
+          "offer": "Ücretsiz sınırsız tamamlama + 200 AI kredisi/ay (Auto model) + Student Developer Pack",
+          "normal_value": "$10/ay",
+          "turkey_eligible": true,
+          "verification": "GitHub Education (.edu.tr / öğrenci belgesi)",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "20 Nisan 2026'da duran yeni kayıtlar 17 Haziran 2026'da tekrar açıldı. Veriler model eğitiminden muaftır.",
+          "source_url": "https://education.github.com/pack",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "jetbrains-student",
+          "program": "JetBrains All Products Pack (Öğrenci)",
+          "offer": "Tüm profesyonel IDE'ler ücretsiz + JetBrains AI (30 gün AI Pro, sonrası AI Free)",
+          "normal_value": "~$289/yıl",
+          "turkey_eligible": true,
+          "verification": "Üniversite e-postası (.edu.tr) veya ISIC",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Yıllık yenilenir; mezuniyet sonrası %40 indirim.",
+          "source_url": "https://www.jetbrains.com/community/education/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "microsoft-365-edu",
+          "program": "Microsoft 365 Eğitim + Copilot Chat",
+          "offer": "Ücretsiz (A1/A3/A5 okul lisansı); Bireysel planda %50 indirim (~$4,99/ay)",
+          "normal_value": "₺329,99/ay (Bireysel)",
+          "turkey_eligible": true,
+          "verification": "Okul e-postası (copilot.cloud üzerinden kontrol)",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Bireysel indirimde yıllık yeniden doğrulama gerekir.",
+          "source_url": "https://www.microsoft.com/en-us/education/products/office",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "adobe-cc-pro-tr",
+          "program": "Adobe Creative Cloud Pro (Firefly dahil)",
+          "offer": "İlk yıl ₺669,00/ay (KDV dahil)",
+          "normal_value": "₺1.339,20/ay (KDV dahil)",
+          "turkey_eligible": true,
+          "verification": "Öğrenci doğrulaması",
+          "deadline": null,
+          "auto_renews": true,
+          "notes": "Yıllık plan taahhüdü; ikinci yıl normal öğrenci/yenileme ücretine geçer.",
+          "source_url": "https://www.adobe.com/tr/creativecloud/buy/students.html",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "perplexity-education-pro",
+          "program": "Perplexity Education Pro",
+          "offer": "Pro planda %50 indirim ($10/ay, yıllıkta daha düşük)",
+          "normal_value": "$20/ay",
+          "turkey_eligible": true,
+          "verification": "SheerID doğrulaması",
+          "deadline": null,
+          "auto_renews": true,
+          "notes": "Yılda bir yeniden doğrulama gerekir.",
+          "source_url": "https://www.perplexity.ai/hub/blog/perplexity-education",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "azure-for-students",
+          "program": "Azure for Students",
+          "offer": "Kredi kartısız $100 kredi (12 ay) + ücretsiz bulut/AI servisleri",
+          "normal_value": "$100/yıl",
+          "turkey_eligible": true,
+          "verification": "Üniversite e-postası",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Yıllık yenilenebilir; kredi kartı gerektirmez.",
+          "source_url": "https://azure.microsoft.com/en-us/free/students/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "mistral-vibe-education",
+          "program": "Mistral Vibe (Education)",
+          "offer": "$5,99/ay",
+          "normal_value": "$14,99/ay",
+          "turkey_eligible": null,
+          "verification": "Okul e-postası (bölge kontrolü gerekir)",
+          "deadline": null,
+          "auto_renews": true,
+          "notes": "Okul e-postası geçerli kaldıkça aktif.",
+          "source_url": "https://mistral.ai",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "lovable-student",
+          "program": "Lovable (Öğrenci)",
+          "offer": "%50 indirim ($12,50/ay)",
+          "normal_value": "$25/ay",
+          "turkey_eligible": null,
+          "verification": "Öğrenci doğrulaması (bölge kontrolü gerekir)",
+          "deadline": null,
+          "auto_renews": true,
+          "notes": "Maksimum 12 ay geçerlidir.",
+          "source_url": "https://lovable.dev",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "figma-for-education",
+          "program": "Figma for Education",
+          "offer": "1 yıl ücretsiz Professional planı (yükseköğretimde 3.000 AI kredisi/ay)",
+          "normal_value": "~$144/yıl",
+          "turkey_eligible": null,
+          "verification": "Okul e-postası + SheerID (bölge kontrolü gerekir)",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Her yıl yeniden başvuru gerekir.",
+          "source_url": "https://www.figma.com/education/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "notion-for-education",
+          "program": "Notion for Education",
+          "offer": "Ücretsiz Plus planı (sınırsız sayfa, 5 MB üstü dosya yükleme)",
+          "normal_value": "$10/ay",
+          "turkey_eligible": true,
+          "verification": ".edu.tr e-postası",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Uyarı: Notion AI dahil değildir.",
+          "source_url": "https://www.notion.so/product/notion-for-education",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "aws-new-account",
+          "program": "AWS Yeni Hesap (Herkese)",
+          "offer": "$200 kredi / 6 ay (Amazon Bedrock üzerinde Claude Code vb.)",
+          "normal_value": "$200",
+          "turkey_eligible": true,
+          "verification": "Kredi kartı gerekir",
+          "deadline": null,
+          "auto_renews": false,
+          "notes": "Harcama alarmı (AWS Budgets) kurmayı unutmayın.",
+          "source_url": "https://aws.amazon.com/free/",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "expired_or_trap_deals": [
+        {
+          "id": "cursor-grok-build-student",
+          "program": "Cursor → Grok Build (1 yıl ücretsiz öğrenci)",
+          "closed_date": "2026-06-25",
+          "reason": "Dolandırıcılık nedeniyle yeni kayıtlara kapatıldı. Cursor 30 Kasım 2026'da Grok Build oldu; yeni başvurular yalnızca etkinlik kredileri veya akademik/araştırma formu üzerinden.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "chatgpt-plus-4mo-us",
+          "program": "ChatGPT Plus (4 ay ücretsiz)",
+          "closed_date": "2026-10-31",
+          "reason": "Yalnızca ABD öğrencilerine özeldi ve sona erdi. Türkiye'de aktif bireysel öğrenci indirimi yok.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "google-ai-pro-us-only",
+          "program": "Google AI Pro (12 ay ücretsiz, 5 TB)",
+          "closed_date": "2026-12-31",
+          "reason": "Bölge kısıtı: Yalnızca ABD öğrencilerine açık. Türkiye'deki ücretsiz teklif Google AI Plus'tır.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "ms-ultimate-college-bundle",
+          "program": "Microsoft Ultimate College Bundle",
+          "closed_date": "2026-09-30",
+          "reason": "Satış 31 Ağustos 2026, kullanım 30 Eylül 2026'da sona erdi.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "google-ai-pro-tr-2025",
+          "program": "Google AI Pro TR 2025 ücretsiz yılı",
+          "closed_date": "2025-12-09",
+          "reason": "2025 kampanyası kapandı; 2026'da yerini Google AI Plus aldı.",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "id": "claude-student-none",
+          "program": "Claude (Anthropic) Bireysel Öğrenci İndirimi",
+          "closed_date": null,
+          "reason": "Bireysel öğrenci indirimi yok ($20/ay, yıllık $17/ay). Yalnızca üniversite anlaşmalı Claude for Education ve dönemsel Claude Campus mevcut.",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "critical_price_events": [
+        {
+          "id": "gemini-38-flash-price-hike",
+          "event": "Gemini 3.8 Flash API fiyatı 2x zamlanıyor ($0,75/$3,75 -> $1,50/$7,50)",
+          "date": "2027-01-01",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "startup_credits": {
+      "checked_at": "2026-12-20",
+      "programs": [
+        {
+          "name": "Google for Startups Cloud Program",
+          "credits_up_to_usd": 350000,
+          "summary": "Standart $200.000 · AI Track $350.000 (<2 yıl, <$5M yatırım)",
+          "source_url": "https://cloud.google.com/startup",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Cloudflare for Startups",
+          "credits_up_to_usd": 250000,
+          "summary": "$250.000'a kadar (bootstrapped / stealth ≤5 yıl, kabul görece erişilebilir)",
+          "source_url": "https://www.cloudflare.com/forstartups/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "AWS Activate",
+          "credits_up_to_usd": 200000,
+          "summary": "Founders $1.000–$5.000 (yatırımcısız) · Portfolio $100.000–$200.000+ (AI Startups)",
+          "source_url": "https://aws.amazon.com/activate/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Microsoft for Startups Founders Hub",
+          "credits_up_to_usd": 150000,
+          "summary": "$150.000'a kadar (Azure OpenAI + GitHub Enterprise, yatırım şartı olmadan giriş)",
+          "source_url": "https://www.microsoft.com/en-us/startups",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Retool for Startups",
+          "credits_up_to_usd": 60000,
+          "summary": "$60.000'a kadar kredi",
+          "source_url": "https://retool.com/startups",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Notion for Startups",
+          "credits_up_to_usd": null,
+          "summary": "6 ay ücretsiz Plus + AI eklentisi",
+          "source_url": "https://www.notion.so/startups",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Airtable for Startups",
+          "credits_up_to_usd": 2000,
+          "summary": "$2.000 kredi",
+          "source_url": "https://www.airtable.com/startups",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Stripe Startups",
+          "credits_up_to_usd": 500,
+          "summary": "$500 kredi + $20.000 işlem hacmine kadar komisyon muafiyeti",
+          "source_url": "https://stripe.com/startups",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "DigitalOcean Hatch / PostHog / Datadog",
+          "credits_up_to_usd": null,
+          "summary": "Bulut altyapı, ürün analitiği ve gözlemlenebilirlik startup kredi programları",
+          "source_url": "https://www.digitalocean.com/hatch",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    },
+    "local_llms": {
+      "checked_at": "2026-12-20",
+      "engines": [
+        {
+          "name": "Ollama",
+          "best_for": "Varsayılan localhost API, en kolay tek komut kurulumu",
+          "platforms": "Windows, macOS, Linux",
+          "source_url": "https://ollama.com/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "vLLM",
+          "best_for": "Çoklu kullanıcı, yüksek throughput ve üretim servisleri",
+          "platforms": "Linux (CUDA / ROCm)",
+          "source_url": "https://docs.vllm.ai/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "LM Studio",
+          "best_for": "Masaüstü GUI, kolay GGUF/MLX model yönetimi ve yerel sunucu",
+          "platforms": "Windows, macOS, Linux",
+          "source_url": "https://lmstudio.ai/",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "llama.cpp",
+          "best_for": "CPU/hibrit çalışma ve en ince kuantizasyon kontrolü",
+          "platforms": "Windows, macOS, Linux",
+          "source_url": "https://github.com/ggml-org/llama.cpp",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "name": "Jan",
+          "best_for": "Tamamen çevrimdışı, gizlilik odaklı masaüstü sohbet uygulaması",
+          "platforms": "Windows, macOS, Linux",
+          "source_url": "https://jan.ai/",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "hardware_tiers": [
+        {
+          "tier_label": "8 GB VRAM",
+          "min_memory_gb": 8,
+          "models": [
+            {
+              "ollama_tag": "qwen3.5:4b",
+              "size_gb": 4.0,
+              "use_case": "Hızlı genel sohbet ve hafif kod tamamlama"
+            }
+          ],
+          "source_url": "https://ollama.com/library",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "tier_label": "16 GB RAM / VRAM",
+          "min_memory_gb": 16,
+          "models": [
+            {
+              "ollama_tag": "qwen3.5:9b",
+              "size_gb": 7.6,
+              "use_case": "Dengeli günlük geliştirici asistanı"
+            },
+            {
+              "ollama_tag": "gemma4:12b",
+              "size_gb": 8.0,
+              "use_case": "Güçlü çok dilli (Türkçe dahil) metin ve analiz"
+            }
+          ],
+          "source_url": "https://ollama.com/library",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "tier_label": "24 GB VRAM / 32 GB RAM",
+          "min_memory_gb": 24,
+          "models": [
+            {
+              "ollama_tag": "devstral-small-2:24b",
+              "size_gb": 15.0,
+              "use_case": "Ajanik yazılım geliştirme ve depo düzenleme"
+            },
+            {
+              "ollama_tag": "qwen3-coder:30b",
+              "size_gb": 19.0,
+              "use_case": "Yüksek kaliteli yerel kod üretimi ve refactoring"
+            },
+            {
+              "ollama_tag": "gemma4:26b",
+              "size_gb": 19.0,
+              "use_case": "Derin akıl yürütme ve teknik dokümantasyon"
+            }
+          ],
+          "source_url": "https://ollama.com/library",
+          "checked_at": "2026-12-20"
+        },
+        {
+          "tier_label": "64 GB RAM (Hibrit MoE)",
+          "min_memory_gb": 64,
+          "models": [
+            {
+              "ollama_tag": "qwen4:35b-a3b",
+              "size_gb": 37.0,
+              "use_case": "MoE mimarisi ile düşük aktif parametre, yüksek hız ve kalite"
+            },
+            {
+              "ollama_tag": "qwen3.6:35b",
+              "size_gb": 23.0,
+              "use_case": "Uzun bağlamlı karmaşık görevler ve yerel araştırma"
+            }
+          ],
+          "source_url": "https://ollama.com/library",
+          "checked_at": "2026-12-20"
+        }
+      ]
+    }
+  },
+  "snapshot_summary": {
+    "updated_at": "2026-12-20T08:45:57.550267+00:00",
+    "total_models": 479,
+    "free_models_count": 18
+  }
+}

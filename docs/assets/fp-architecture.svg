@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="ai-fp-radar Mimari ve Veri Akisi Diyagrami">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.14"/>
+    </linearGradient>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06b6d4"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b5cf6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="500" rx="16" fill="url(#archBg)"/>
+  <rect x="1" y="1" width="1198" height="498" rx="15" fill="none" stroke="#94a3b8" stroke-opacity="0.18"/>
+
+  <!-- Header -->
+  <text x="42" y="46" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#f8fafc">ai-fp-radar Veri &amp; Otomasyon Mimarisi</text>
+  <text x="42" y="70" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" fill="#94a3b8">Yapılandırılmış 10 JSON veri seti → AGENTS.md şema doğrulaması → İnteraktif Web Panosu, CLI ve Haftalık GitHub Actions</text>
+
+  <!-- Left 4 Pillars (Data Sources) -->
+  <g transform="translate(42, 102)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <!-- Pillar 1 -->
+    <rect x="0" y="0" width="330" height="78" rx="12" fill="#0f1b2e" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="16" y="25" font-size="13" font-weight="700" fill="#6ee7b7">1. F/P Benchmark &amp; API Fiyatları</text>
+    <text x="16" y="47" font-size="12" fill="#cbd5e1">benchmarks.json · free_apis.json</text>
+    <text x="16" y="65" font-size="11.5" fill="#94a3b8">AA Kalite / $/Görev + OpenRouter Snapshot</text>
+
+    <!-- Pillar 2 -->
+    <rect x="0" y="96" width="330" height="78" rx="12" fill="#0f1b2e" stroke="#06b6d4" stroke-opacity="0.45"/>
+    <text x="16" y="121" font-size="13" font-weight="700" fill="#67e8f9">2. TR Arbitrajı &amp; Öğrenci Fırsatları</text>
+    <text x="16" y="143" font-size="12" fill="#cbd5e1">subscriptions.json · student_deals.json</text>
+    <text x="16" y="161" font-size="11.5" fill="#94a3b8">Web +%20 KDV vs App Store · Kapanmış Tuzaklar</text>
+
+    <!-- Pillar 3 -->
+    <rect x="0" y="192" width="330" height="78" rx="12" fill="#0f1b2e" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="16" y="217" font-size="13" font-weight="700" fill="#fcd34d">3. Gizlilik &amp; ZDR Matrisi</text>
+    <text x="16" y="239" font-size="12" fill="#cbd5e1">privacy_matrix.json · coding_tools.json</text>
+    <text x="16" y="257" font-size="11.5" fill="#94a3b8">Yargı Bölgesi · Disk KV Cache · ZDR İstisnaları</text>
+
+    <!-- Pillar 4 -->
+    <rect x="0" y="288" width="330" height="78" rx="12" fill="#0f1b2e" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="16" y="313" font-size="13" font-weight="700" fill="#c4b5fd">4. Gateway, Startup &amp; Yerel LLM</text>
+    <text x="16" y="335" font-size="12" fill="#cbd5e1">gateways_and_hosts.json · local_llms.json</text>
+    <text x="16" y="353" font-size="11.5" fill="#94a3b8">LiteLLM / OpenRouter · Startup Kredi · Ollama</text>
+  </g>
+
+  <!-- Connectors Left -> Center -->
+  <path d="M 372 141 C 430 141, 440 232, 488 232" fill="none" stroke="#10b981" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <path d="M 372 237 C 430 237, 440 264, 488 264" fill="none" stroke="#06b6d4" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <path d="M 372 333 C 430 333, 440 298, 488 298" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <path d="M 372 429 C 430 429, 440 332, 488 332" fill="none" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Center Engine -->
+  <g transform="translate(494, 178)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="0" y="0" width="250" height="210" rx="16" fill="url(#coreGrad)" stroke="#10b981" stroke-width="1.6"/>
+    <text x="125" y="38" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.1" fill="#6ee7b7">RADAR ENGINE &amp; CI</text>
+    <text x="125" y="64" text-anchor="middle" font-size="18" font-weight="800" fill="#f8fafc">Python Otomasyon</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" fill="#e2e8f0">
+      <text x="20" y="102">• validate_data.py</text>
+      <text x="20" y="126">• fetch_prices.py</text>
+      <text x="20" y="150">• check_deadlines.py</text>
+      <text x="20" y="174">• build_dashboard_data.py</text>
+    </g>
+    <text x="125" y="198" text-anchor="middle" font-size="11" fill="#94a3b8">GitHub Actions (Pazartesi + PR CI)</text>
+  </g>
+
+  <!-- Connectors Center -> Right -->
+  <path d="M 744 236 C 792 236, 804 164, 852 164" fill="none" stroke="#10b981" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <path d="M 744 283 C 792 283, 804 283, 852 283" fill="none" stroke="#06b6d4" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <path d="M 744 330 C 792 330, 804 402, 852 402" fill="none" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+  <!-- Right 3 Outputs -->
+  <g transform="translate(858, 114)" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <!-- Output 1 -->
+    <rect x="0" y="0" width="300" height="98" rx="12" fill="#0f1b2e" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="16" y="28" font-size="14" font-weight="700" fill="#6ee7b7">İnteraktif Web Panosu</text>
+    <text x="16" y="50" font-size="12" fill="#cbd5e1">docs/index.html (GitHub Pages)</text>
+    <text x="16" y="72" font-size="11.5" fill="#94a3b8">Canlı USD/TRY + KDV Arbitrajı, F/P Grafiği</text>
+    <text x="16" y="88" font-size="11.5" fill="#94a3b8">ve Bütçe/Gizlilik Playbook Seçici</text>
+
+    <!-- Output 2 -->
+    <rect x="0" y="120" width="300" height="98" rx="12" fill="#0f1b2e" stroke="#06b6d4" stroke-opacity="0.45"/>
+    <text x="16" y="148" font-size="14" font-weight="700" fill="#67e8f9">Geliştirici CLI Aracı</text>
+    <text x="16" y="170" font-size="12" fill="#cbd5e1">python scripts/fp_cli.py</text>
+    <text x="16" y="192" font-size="11.5" fill="#94a3b8">benchmarks · arbitrage --fx · deadlines</text>
+    <text x="16" y="208" font-size="11.5" fill="#94a3b8">privacy --query · local --vram</text>
+
+    <!-- Output 3 -->
+    <rect x="0" y="240" width="300" height="98" rx="12" fill="#0f1b2e" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="16" y="268" font-size="14" font-weight="700" fill="#c4b5fd">Canlı Rapor &amp; Diff Arşivi</text>
+    <text x="16" y="290" font-size="12" fill="#cbd5e1">README.md · data/snapshots/</text>
+    <text x="16" y="312" font-size="11.5" fill="#94a3b8">last_diff.md · deadlines_report.md</text>
+    <text x="16" y="328" font-size="11.5" fill="#94a3b8">AGENTS.md uyumlu doğrulanmış kaynaklar</text>
+  </g>
+</svg>

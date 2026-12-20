@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-12-20",
+  "gateways": [
+    {
+      "name": "OpenRouter",
+      "credit_fee": "%5,5 (Business %8; min $0,80)",
+      "byok_fee": "$25K/ay'a ücretsiz, sonra %5",
+      "zdr_support": "Sözleşmesel ZDR routing (eklentiler hariç, CSAM taraması dahil)",
+      "notes": "En geniş model kataloğu, otomatik fallback ve ZDR filtreleme.",
+      "source_url": "https://openrouter.ai/docs/faq",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Vercel AI Gateway",
+      "credit_fee": "%0",
+      "byok_fee": "%0",
+      "zdr_support": "Alt sağlayıcı politikasına bağlı",
+      "notes": "Ekip ve proje bazlı bütçe limiti, tek SDK entegrasyonu.",
+      "source_url": "https://vercel.com/docs/ai-gateway",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Cloudflare AI Gateway",
+      "credit_fee": "%5 (Unified Billing)",
+      "byok_fee": "%0",
+      "zdr_support": "Loglama kapatılabilir; edge cache kontrolü",
+      "notes": "Edge önbellekleme, rate limiting ve ücretsiz 100K log.",
+      "source_url": "https://developers.cloudflare.com/ai-gateway/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "RouterPlus",
+      "credit_fee": "%0",
+      "byok_fee": "%0",
+      "zdr_support": "Sağlayıcıya bağlı",
+      "notes": "Otomatik failover ve sıfır komisyon yönlendirme.",
+      "source_url": "https://routerplus.ai",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "LiteLLM",
+      "credit_fee": "%0 (self-hosted)",
+      "byok_fee": "%0",
+      "zdr_support": "Tam ağ ve veri izolasyonu",
+      "notes": "Açık kaynak, kendi sunucunuzda bütçe, anahtar ve uyumluluk kontrolü.",
+      "source_url": "https://docs.litellm.ai/",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "open_weight_hosts": [
+    {
+      "name": "DeepInfra",
+      "pricing_highlights": "Genellikle en düşük liste fiyatı + Flex 0,8x + H100 $2,90/sa",
+      "discounts": "Flex (0,8x)",
+      "best_for": "Maliyet odaklı açık ağırlık API çağrıları ve özel GPU kiralama.",
+      "source_url": "https://deepinfra.com/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Fireworks AI",
+      "pricing_highlights": "Düşük gecikmeli çıkarım + Batch %50 + Spot %30 indirim",
+      "discounts": "Batch %50, Spot %30",
+      "best_for": "Yüksek hız ve toplu (batch) iş yükleri.",
+      "source_url": "https://fireworks.ai/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Together AI",
+      "pricing_highlights": "Batch API, Dedicated/PTU ve fine-tuning desteği",
+      "discounts": "Batch ve kurumsal PTU",
+      "best_for": "Özel ince ayar (fine-tuning) ve öngörülebilir kurumsal kapasite.",
+      "source_url": "https://www.together.ai/pricing",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

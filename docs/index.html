@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ai-fp-radar — Yapay Zekâ F/P, Türkiye Arbitrajı &amp; Gizlilik Radarı</title>
+  <meta name="description" content="Geliştiriciler, araştırmacılar ve öğrenciler için yapay zekâ F/P benchmarkları, Türkiye kanal arbitrajı, gizlilik/ZDR matrisi, öğrenci indirimleri ve yerel LLM rehberi." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="radar-dot" aria-hidden="true"></span>
+        <span class="brand-name">ai-fp-radar</span>
+        <span class="badge badge-emerald" id="last-checked-badge">Doğrulama: 2026-12-20</span>
+      </div>
+      <nav class="top-links" aria-label="Hızlı bağlantılar">
+        <a href="#benchmarks">F/P Endeksi</a>
+        <a href="#arbitrage">TR Arbitrajı</a>
+        <a href="#explorer">Katalog</a>
+        <a href="#playbook">Playbook</a>
+        <a class="btn-outline" href="https://github.com/bahattinyunus/ai-fp-radar" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">AÇIK KAYNAK KARAR DESTEK RADARI</p>
+        <h1>Token fiyatına değil, <span class="gradient-text">görev başı maliyete</span> ve <span class="gradient-text">gizliliğe</span> bak.</h1>
+        <p class="hero-sub">
+          Yapay zekâ abonelikleri, Türkiye +%20 KDV kanal arbitrajı, kodlama ajanları, ZDR/gizlilik gerçekleri, öğrenci fırsatları ve yerel LLM rehberi — tek panoda, canlı hesaplayıcılarla.
+        </p>
+      </div>
+      <div class="hero-banner-wrap">
+        <img src="assets/hero-banner.svg" alt="ai-fp-radar banner" class="hero-banner-img" onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <!-- Urgent Deadlines Alert Bar -->
+    <section id="urgent-alerts" class="alerts-grid" aria-label="Acil tarihler"></section>
+
+    <!-- KPI Strip -->
+    <section class="kpi-grid" id="kpi-grid" aria-label="Özet metrikler"></section>
+
+    <!-- Section 1: F/P Benchmark Explorer -->
+    <section id="benchmarks" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>1. Görev Başına Maliyet &amp; F/P Liderlik Tablosu</h2>
+          <p class="muted">Formül: <code>F/P Skoru = AA Kalite Endeksi / Görev Başına Maliyet ($)</code> — Token fiyatı tek başına yanıltıcıdır.</p>
+        </div>
+        <div class="controls-row">
+          <input type="search" id="bench-search" placeholder="Model veya sağlayıcı ara..." aria-label="Model ara" />
+          <select id="bench-sort" aria-label="Sıralama">
+            <option value="fp">Sırala: F/P Skoru (Yüksek → Düşük)</option>
+            <option value="quality">Sırala: AA Kalite Puanı</option>
+            <option value="cost">Sırala: Görev Maliyeti (Ucuz → Pahalı)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="bench-chart" class="bench-chart" aria-label="F/P görselleştirme"></div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Sağlayıcı</th>
+              <th class="num">AA Kalite</th>
+              <th class="num">Liste $/1M (In/Out)</th>
+              <th class="num">Görev Başı ($)</th>
+              <th class="num">F/P Skoru</th>
+              <th>Not</th>
+            </tr>
+          </thead>
+          <tbody id="bench-tbody"></tbody>
+        </table>
+      </div>
+      <p class="footnote" id="bench-cache-note"></p>
+    </section>
+
+    <!-- Section 2: Interactive Turkey Channel Arbitrage Calculator -->
+    <section id="arbitrage" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>2. Canlı Türkiye Kanal Arbitrajı Hesaplayıcısı</h2>
+          <p class="muted">USD/TRY kurunu ve %20 KDV etkisini değiştirerek <strong>Web TR</strong> vs <strong>App Store / Resmi TL</strong> farkını anlık görün.</p>
+        </div>
+        <div class="fx-controls">
+          <label class="fx-field">
+            <span>USD/TRY Kuru</span>
+            <input type="number" id="fx-rate" step="0.1" min="1" value="51.42" />
+          </label>
+          <label class="fx-check">
+            <input type="checkbox" id="fx-vat" checked />
+            <span>Web'de +%20 KDV</span>
+          </label>
+          <button type="button" id="fx-reset" class="btn-ghost">Varsayılana Dön</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th class="num">ABD Web ($)</th>
+              <th class="num">Web TR (Hesaplanan TL)</th>
+              <th class="num">App Store / Resmi TL</th>
+              <th>Avantajlı Kanal</th>
+              <th>Not</th>
+            </tr>
+          </thead>
+          <tbody id="arb-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 3: Tabbed Catalog Explorer -->
+    <section id="explorer" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>3. Detaylı Katalog &amp; Matrisler</h2>
+          <p class="muted">Tüm veri setlerini kategorilere göre filtreleyin ve doğrudan resmî kaynaklara ulaşın.</p>
+        </div>
+        <div class="controls-row">
+          <input type="search" id="catalog-search" placeholder="Aktif sekmede ara..." aria-label="Katalogda ara" />
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" id="catalog-tabs">
+        <button class="tab active" data-tab="privacy" role="tab" aria-selected="true">Gizlilik &amp; ZDR</button>
+        <button class="tab" data-tab="coding" role="tab" aria-selected="false">Kodlama Ajanları</button>
+        <button class="tab" data-tab="students" role="tab" aria-selected="false">Öğrenci &amp; Tuzaklar</button>
+        <button class="tab" data-tab="aggregators" role="tab" aria-selected="false">Çoklu Model Siteleri</button>
+        <button class="tab" data-tab="apis" role="tab" aria-selected="false">Ücretsiz API &amp; Gateway</button>
+        <button class="tab" data-tab="startups" role="tab" aria-selected="false">Startup Kredileri</button>
+        <button class="tab" data-tab="local" role="tab" aria-selected="false">Yerel LLM (VRAM)</button>
+      </div>
+
+      <div id="tab-content" class="tab-content"></div>
+    </section>
+
+    <!-- Section 4: Interactive Budget Playbook -->
+    <section id="playbook" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>4. Bütçeye Göre Geliştirici Harcama Playbook'u</h2>
+          <p class="muted">Aylık bütçenizi ve veri hassasiyetinizi seçin; önerilen optimum stack'i görün.</p>
+        </div>
+      </div>
+      <div class="playbook-controls">
+        <div class="pill-group" id="budget-pills">
+          <button class="pill active" data-budget="0">0 TL (Öğrenci / Ücretsiz)</button>
+          <button class="pill" data-budget="1000">~₺870–₺1.000 / ay</button>
+          <button class="pill" data-budget="30">$20–$40 / ay</button>
+          <button class="pill" data-budget="100">$100+ / ay (Pro)</button>
+        </div>
+        <label class="fx-check">
+          <input type="checkbox" id="privacy-strict" />
+          <span>Gizli / Kurumsal Kod (Sıkı ZDR &amp; Yerel Öncelikli)</span>
+        </label>
+      </div>
+      <div id="playbook-result" class="playbook-card"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>ai-fp-radar</strong> — MIT Lisansı · Gri pazar proxy / paylaşımlı hesap önerilmez · Veriler
+        <a href="https://github.com/bahattinyunus/ai-fp-radar" target="_blank" rel="noopener">GitHub deposundan</a>
+        otomatik paketlenir.
+      </p>
+      <p class="muted" id="footer-meta"></p>
+    </div>
+  </footer>
+
+  <script src="data/radar-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

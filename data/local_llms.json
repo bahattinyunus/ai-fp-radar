@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-20",
+  "engines": [
+    {
+      "name": "Ollama",
+      "best_for": "Varsayılan localhost API, en kolay tek komut kurulumu",
+      "platforms": "Windows, macOS, Linux",
+      "source_url": "https://ollama.com/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "vLLM",
+      "best_for": "Çoklu kullanıcı, yüksek throughput ve üretim servisleri",
+      "platforms": "Linux (CUDA / ROCm)",
+      "source_url": "https://docs.vllm.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "LM Studio",
+      "best_for": "Masaüstü GUI, kolay GGUF/MLX model yönetimi ve yerel sunucu",
+      "platforms": "Windows, macOS, Linux",
+      "source_url": "https://lmstudio.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "llama.cpp",
+      "best_for": "CPU/hibrit çalışma ve en ince kuantizasyon kontrolü",
+      "platforms": "Windows, macOS, Linux",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Jan",
+      "best_for": "Tamamen çevrimdışı, gizlilik odaklı masaüstü sohbet uygulaması",
+      "platforms": "Windows, macOS, Linux",
+      "source_url": "https://jan.ai/",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "hardware_tiers": [
+    {
+      "tier_label": "8 GB VRAM",
+      "min_memory_gb": 8,
+      "models": [
+        {
+          "ollama_tag": "qwen3.5:4b",
+          "size_gb": 4.0,
+          "use_case": "Hızlı genel sohbet ve hafif kod tamamlama"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "tier_label": "16 GB RAM / VRAM",
+      "min_memory_gb": 16,
+      "models": [
+        {
+          "ollama_tag": "qwen3.5:9b",
+          "size_gb": 7.6,
+          "use_case": "Dengeli günlük geliştirici asistanı"
+        },
+        {
+          "ollama_tag": "gemma4:12b",
+          "size_gb": 8.0,
+          "use_case": "Güçlü çok dilli (Türkçe dahil) metin ve analiz"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "tier_label": "24 GB VRAM / 32 GB RAM",
+      "min_memory_gb": 24,
+      "models": [
+        {
+          "ollama_tag": "devstral-small-2:24b",
+          "size_gb": 15.0,
+          "use_case": "Ajanik yazılım geliştirme ve depo düzenleme"
+        },
+        {
+          "ollama_tag": "qwen3-coder:30b",
+          "size_gb": 19.0,
+          "use_case": "Yüksek kaliteli yerel kod üretimi ve refactoring"
+        },
+        {
+          "ollama_tag": "gemma4:26b",
+          "size_gb": 19.0,
+          "use_case": "Derin akıl yürütme ve teknik dokümantasyon"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "tier_label": "64 GB RAM (Hibrit MoE)",
+      "min_memory_gb": 64,
+      "models": [
+        {
+          "ollama_tag": "qwen4:35b-a3b",
+          "size_gb": 37.0,
+          "use_case": "MoE mimarisi ile düşük aktif parametre, yüksek hız ve kalite"
+        },
+        {
+          "ollama_tag": "qwen3.6:35b",
+          "size_gb": 23.0,
+          "use_case": "Uzun bağlamlı karmaşık görevler ve yerel araştırma"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

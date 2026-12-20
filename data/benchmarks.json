@@ -1,0 +1,163 @@
+{
+  "checked_at": "2026-12-20",
+  "formula": "F/P Skoru = AA Kalite Endeksi / Görev Başına Ortalama Maliyet ($)",
+  "cache_note": "Önbellek uçurumu: DeepSeek V4.1 Flash off-peak cache hit $0,003/M, GPT-6 Luna cache $0,01/M, GPT-6 Astra uncached $10/M (1.000x–3.333x fark).",
+  "models": [
+    {
+      "model": "Claude Fable 5.2 Max",
+      "provider": "Anthropic",
+      "aa_index": 62,
+      "input_per_1m_usd": 8.0,
+      "output_per_1m_usd": 40.0,
+      "cost_per_task_usd": 32.63,
+      "context_length": "1M",
+      "pricing_note": "Sınır kalite lideri; yüksek düşünme maliyeti.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "GPT-6.3 Astra Max",
+      "provider": "OpenAI",
+      "aa_index": 61,
+      "input_per_1m_usd": 8.0,
+      "output_per_1m_usd": 40.0,
+      "cost_per_task_usd": 8.06,
+      "context_length": "1M",
+      "pricing_note": "Aynı liste fiyatında Fable'a göre ~4x daha düşük görev başı maliyet.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Gemini 4 Neon Xhigh",
+      "provider": "Google",
+      "aa_index": 59,
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "cost_per_task_usd": 7.52,
+      "context_length": "1M",
+      "pricing_note": "Üst seviye akıl yürütme ve dengeli görev maliyeti.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Claude Opus 5.5 Max",
+      "provider": "Anthropic",
+      "aa_index": 55,
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "cost_per_task_usd": 12.22,
+      "context_length": "1M",
+      "pricing_note": "Kodlama ve uzun muhakeme odaklı.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Gemini 4 Carbon High",
+      "provider": "Google",
+      "aa_index": 55,
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "cost_per_task_usd": 8.8,
+      "context_length": "1M",
+      "pricing_note": "Yüksek bağlam + orta-üst görev maliyeti.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Gemini Helium Xhigh",
+      "provider": "Google",
+      "aa_index": 55,
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "cost_per_task_usd": 3.8,
+      "context_length": "1M",
+      "pricing_note": "55 kalite bandında en verimli seçeneklerden biri.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "GPT-6.2 Sol Max",
+      "provider": "OpenAI",
+      "aa_index": 54,
+      "input_per_1m_usd": 2.0,
+      "output_per_1m_usd": 10.0,
+      "cost_per_task_usd": 1.14,
+      "context_length": "1M",
+      "pricing_note": "Yüksek kalite (54) + çok düşük görev başı maliyet ($1,14) ile üst segment F/P yıldızı.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Claude Sonnet 5.5 Max",
+      "provider": "Anthropic",
+      "aa_index": 52,
+      "input_per_1m_usd": 2.0,
+      "output_per_1m_usd": 10.0,
+      "cost_per_task_usd": 12.25,
+      "context_length": "1M",
+      "pricing_note": "Aynı liste fiyatlı GPT-6.2 Sol'a göre daha uzun düşünme çıktısı sebebiyle yüksek görev maliyeti.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "GPT-6.1 Terra Max",
+      "provider": "OpenAI",
+      "aa_index": 47,
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 5.0,
+      "cost_per_task_usd": 1.08,
+      "context_length": "1M",
+      "pricing_note": "Ekonomik orta-üst sınıf genel amaçlı model.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "MiniMax-M4 Max",
+      "provider": "MiniMax",
+      "aa_index": 43,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "cost_per_task_usd": 1.91,
+      "context_length": "1M",
+      "pricing_note": "Açık ağırlık / 3. parti barındırma seçenekleri mevcut.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "aa_index": 38,
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "cost_per_task_usd": 0.97,
+      "context_length": "1M",
+      "pricing_note": "Off-peak $0,15/$0,60 · Peak $0,30/$1,20. Off-peak cache hit $0,003/M.",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Muse Ember 1.1 Max",
+      "provider": "Muse",
+      "aa_index": 37,
+      "input_per_1m_usd": null,
+      "output_per_1m_usd": null,
+      "cost_per_task_usd": 0.0882,
+      "context_length": "1M",
+      "pricing_note": "Ultra düşük görev başı maliyet ($0,0882) ile yüksek hacimli işlerde öne çıkar.",
+      "source_url": "https://artificialanalysis.ai/",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "aa_index": 36,
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.5,
+      "cost_per_task_usd": 0.41,
+      "context_length": "100K",
+      "pricing_note": "Hızlı ve düşük maliyetli sınıflandırma/özetleme işleri.",
+      "source_url": "https://www.anthropic.com/pricing",
+      "checked_at": "2026-12-20"
+    }
+  ]
+}

@@ -26,9 +26,18 @@ jobs:
       - name: Check campaign and price deadlines
         run: python scripts/check_deadlines.py
 
+      - name: Validate datasets against AGENTS.md rules
+        run: python scripts/validate_data.py
+
+      - name: Rebuild interactive dashboard bundle
+        run: python scripts/build_dashboard_data.py
+
+      - name: Run test suite
+        run: python -m unittest discover -s tests -v
+
       - name: Commit and push changes if any
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/snapshots/
-          git diff --staged --quiet || (git commit -m "chore: update AI pricing snapshot and deadlines report" && git push)
+          git add data/snapshots/ docs/data/ docs/assets/
+          git diff --staged --quiet || (git commit -m "chore: update AI pricing snapshot, deadlines, and dashboard bundle" && git push)
