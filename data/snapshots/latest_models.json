@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:45:57.550267+00:00",
-  "total_models": 479,
+  "updated_at": "2026-12-21T06:21:03.098051+00:00",
+  "total_models": 480,
   "free_models_count": 18,
   "dynamic_models_count": 9,
   "models": [
@@ -221,20 +221,20 @@
       "is_dynamic": false
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.096,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "context_length": 1048576,
       "input_per_1m_usd": 0.0248,
       "output_per_1m_usd": 0.099,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.025,
+      "output_per_1m_usd": 0.1,
       "is_free": false,
       "is_dynamic": false
     },
@@ -374,6 +374,15 @@
       "is_dynamic": false
     },
     {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.11,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
       "id": "cohere/command-r7b-12-2024",
       "name": "Cohere: Command R7B (12-2024)",
       "context_length": 128000,
@@ -397,15 +406,6 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.048,
       "output_per_1m_usd": 0.144,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.15,
       "is_free": false,
       "is_dynamic": false
     },
@@ -500,29 +500,11 @@
       "is_dynamic": false
     },
     {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "tencent/hy-mt2-1.8b",
       "name": "Tencent: Hy-MT2-1.8B",
       "context_length": 8192,
       "input_per_1m_usd": 0.044,
       "output_per_1m_usd": 0.177,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.0562,
-      "output_per_1m_usd": 0.1688,
       "is_free": false,
       "is_dynamic": false
     },
@@ -545,11 +527,29 @@
       "is_dynamic": false
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.045,
+      "output_per_1m_usd": 0.191,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "context_length": 1048576,
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.18,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "context_length": 131072,
+      "input_per_1m_usd": 0.08,
+      "output_per_1m_usd": 0.16,
       "is_free": false,
       "is_dynamic": false
     },
@@ -613,6 +613,15 @@
       "context_length": 1000000,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.25,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.225,
       "is_free": false,
       "is_dynamic": false
     },
@@ -950,24 +959,6 @@
       "is_dynamic": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.48,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "google/gemma-3-27b-it",
-      "name": "Google: Gemma 3 27B",
-      "context_length": 131072,
-      "input_per_1m_usd": 0.08,
-      "output_per_1m_usd": 0.45,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "openai/gpt-oss-safeguard-20b",
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "context_length": 131072,
@@ -1148,15 +1139,6 @@
       "is_dynamic": false
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.09,
-      "output_per_1m_usd": 0.55,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "thinkingmachines/inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
       "context_length": 1048576,
@@ -1189,6 +1171,15 @@
       "context_length": 1050000,
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.6,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.59,
       "is_free": false,
       "is_dynamic": false
     },
@@ -1373,6 +1364,24 @@
       "is_dynamic": false
     },
     {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.14,
+      "output_per_1m_usd": 0.8,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.117,
+      "output_per_1m_usd": 0.878,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
       "id": "kt/midm-k-3.0-pro",
       "name": "KT: Mi:dm K 3.0 Pro",
       "context_length": 261795,
@@ -1405,15 +1414,6 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 0.75,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.12,
-      "output_per_1m_usd": 0.9,
       "is_free": false,
       "is_dynamic": false
     },
@@ -1544,6 +1544,15 @@
       "is_dynamic": false
     },
     {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.04,
+      "output_per_1m_usd": 1.25,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
       "id": "google/gemma-2-27b-it",
       "name": "Google: Gemma 2 27B",
       "context_length": 8192,
@@ -1556,6 +1565,15 @@
       "id": "qwen/qwen3-coder",
       "name": "Qwen: Qwen3 Coder 480B A35B",
       "context_length": 262144,
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.0,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "context_length": 524288,
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.0,
       "is_free": false,
@@ -1819,15 +1837,6 @@
       "context_length": 1048576,
       "input_per_1m_usd": 0.37,
       "output_per_1m_usd": 1.25,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "qwen/qwen3.8-27b:tee",
-      "name": "Qwen: Qwen3.8 27B (TEE)",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 1.56,
       "is_free": false,
       "is_dynamic": false
     },
@@ -2159,7 +2168,7 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.8812,
+      "input_per_1m_usd": 0.8882,
       "output_per_1m_usd": 1.5082,
       "is_free": false,
       "is_dynamic": false
@@ -2215,24 +2224,6 @@
       "context_length": 400000,
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 2.25,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.66,
-      "output_per_1m_usd": 1.98,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.66,
-      "output_per_1m_usd": 1.98,
       "is_free": false,
       "is_dynamic": false
     },
@@ -2381,15 +2372,6 @@
       "is_dynamic": false
     },
     {
-      "id": "amazon/ergo-1.0",
-      "name": "Amazon Ergo",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.78,
-      "output_per_1m_usd": 2.34,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "qwen/qwen3.6-27b:tee",
       "name": "Qwen: Qwen3.6 27B (TEE)",
       "context_length": 262144,
@@ -2516,29 +2498,20 @@
       "is_dynamic": false
     },
     {
-      "id": "z-ai/glm-5.1",
-      "name": "Z.ai: GLM 5.1",
-      "context_length": 204800,
-      "input_per_1m_usd": 0.94,
-      "output_per_1m_usd": 2.95,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
-      "id": "z-ai/glm-5.1:tee",
-      "name": "Z.ai: GLM 5.1 (TEE)",
-      "context_length": 202752,
-      "input_per_1m_usd": 0.94,
-      "output_per_1m_usd": 2.95,
-      "is_free": false,
-      "is_dynamic": false
-    },
-    {
       "id": "minimax/minimax-m4",
       "name": "MiniMax: MiniMax M4",
       "context_length": 1048576,
       "input_per_1m_usd": 0.8,
       "output_per_1m_usd": 3.1,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 3.0,
       "is_free": false,
       "is_dynamic": false
     },
@@ -2566,6 +2539,15 @@
       "context_length": 256000,
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 3.0,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "name": "Z.ai: GLM 5.1",
+      "context_length": 204800,
+      "input_per_1m_usd": 0.966,
+      "output_per_1m_usd": 3.036,
       "is_free": false,
       "is_dynamic": false
     },
@@ -2705,11 +2687,38 @@
       "is_dynamic": false
     },
     {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "context_length": 202752,
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 4.0,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
       "id": "~openai/gpt-mini-latest",
       "name": "OpenAI: GPT Mini Latest",
       "context_length": 400000,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 4.5,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.32,
+      "output_per_1m_usd": 3.96,
+      "is_free": false,
+      "is_dynamic": false
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.32,
+      "output_per_1m_usd": 3.96,
       "is_free": false,
       "is_dynamic": false
     },
