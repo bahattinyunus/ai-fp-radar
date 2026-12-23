@@ -11,7 +11,17 @@ from contextlib import redirect_stdout
 from datetime import date
 from pathlib import Path
 
-from scripts import build_dashboard_data, check_deadlines, fetch_prices, fp_cli, validate_data
+from scripts import (
+    build_dashboard_data,
+    check_deadlines,
+    fetch_fx,
+    fetch_hf_local,
+    fetch_models_catalog,
+    fetch_prices,
+    fetch_zdr_providers,
+    fp_cli,
+    validate_data,
+)
 
 
 class RadarTests(unittest.TestCase):
@@ -268,6 +278,176 @@ class RadarTests(unittest.TestCase):
             rc3 = fp_cli.main(["deadlines"])
         self.assertEqual(rc3, 0)
         self.assertIn("2026-12-31", buf3.getvalue())
+
+    def test_fetch_fx_parsers_and_history(self) -> None:
+        xml_bytes = b"""<?xml version="1.0" encoding="UTF-8"?>
+        <Tarih_Date Tarih="22.12.2026" Date="12/22/2026" Bulten_No="2026/241">
+          <Currency CurrencyCode="USD">
+            <Unit>1</Unit>
+            <ForexBuying>51.3744</ForexBuying>
+            <ForexSelling>51.4670</ForexSelling>
+            <BanknoteSelling>51.5442</BanknoteSelling>
+          </Currency>
+          <Currency CurrencyCode="EUR">
+            <Unit>1</Unit>
+            <ForexBuying>54.9634</ForexBuying>
+            <ForexSelling>55.0624</ForexSelling>
+            <BanknoteSelling>55.1450</BanknoteSelling>
+          </Currency>
+        </Tarih_Date>"""
+        parsed = fetch_fx.parse_tcmb_xml(xml_bytes)
+        self.assertEqual(parsed["date"], "2026-12-22")
+        self.assertEqual(parsed["bulletin_no"], "2026/241")
+        self.assertAlmostEqual(parsed["usd_try"], 51.467, places=3)
+        self.assertAlmostEqual(parsed["eur_try"], 55.0624, places=4)
+
+        ff = fetch_fx.parse_frankfurter_json(
+            {"date": "2026-12-22", "rates": {"TRY": 51.4, "EUR": 0.93, "GBP": 0.78}}
+        )
+        self.assertAlmostEqual(ff["usd_try"], 51.4, places=2)
+        self.assertIsNotNone(ff["eur_try"])
+
+        hist = fetch_fx.update_history([{"date": "2026-12-20", "usd_try": 51.1}], parsed)
+        self.assertEqual(len(hist), 2)
+        self.assertEqual(hist[-1]["date"], "2026-12-22")
+
+    def test_fetch_zdr_providers_join_and_jurisdiction(self) -> None:
+        prov_payload = {
+            "data": [
+                {
+                    "name": "Acme EU",
+                    "slug": "acme-eu",
+                    "headquarters": "DE",
+                    "datacenters": ["DE", "FR"],
+                    "privacy_policy_url": "https://example.eu/privacy",
+                },
+                {
+                    "name": "Beta CN",
+                    "slug": "beta-cn",
+                    "headquarters": "CN",
+                    "datacenters": ["CN"],
+                    "privacy_policy_url": "https://example.cn/privacy",
+                },
+            ]
+        }
+        zdr_payload = {
+            "data": [
+                {
+                    "model_id": "org/model-a",
+                    "model_name": "Model A",
+                    "provider_name": "Acme EU",
+                    "tag": "acme-eu/fp8",
+                    "context_length": 128000,
+                    "quantization": "fp8",
+                    "pricing": {"prompt": "0.000001", "completion": "0.000002", "input_cache_read": "0.0000001"},
+                    "supported_parameters": ["reasoning", "tools"],
+                }
+            ]
+        }
+        providers = fetch_zdr_providers.normalize_providers(prov_payload)
+        idx = fetch_zdr_providers.build_provider_index(providers)
+        eps = fetch_zdr_providers.normalize_zdr_endpoints(zdr_payload, idx)
+        fetch_zdr_providers.compute_provider_zdr_counts(providers, eps)
+
+        self.assertEqual(len(eps), 1)
+        self.assertEqual(eps[0]["jurisdiction_group"], "EU/EEA")
+        self.assertEqual(eps[0]["input_per_1m_usd"], 1.0)
+        self.assertEqual(eps[0]["cache_read_per_1m_usd"], 0.1)
+        self.assertTrue(eps[0]["supports_reasoning"])
+        self.assertTrue(eps[0]["supports_tools"])
+        self.assertEqual(providers[0]["zdr_endpoint_count"], 1)
+        self.assertEqual(providers[1]["jurisdiction_group"], "CN")
+
+    def test_fetch_models_catalog_normalizers(self) -> None:
+        mdev_payload = {
+            "openai": {
+                "name": "OpenAI",
+                "doc": "https://platform.openai.com/docs",
+                "models": {
+                    "gpt-test": {
+                        "name": "GPT Test",
+                        "open_weights": False,
+                        "reasoning": True,
+                        "tool_call": True,
+                        "limit": {"context": 128000, "output": 16000},
+                        "cost": {"input": 1.0, "output": 5.0, "cache_read": 0.1},
+                    }
+                },
+            }
+        }
+        mdev = fetch_models_catalog.normalize_models_dev(mdev_payload)
+        self.assertEqual(mdev["total_providers"], 1)
+        self.assertEqual(mdev["extracted_models_count"], 1)
+        self.assertEqual(mdev["models"][0]["cache_read_per_1m_usd"], 0.1)
+
+        ll_payload = {
+            "sample_spec": {},
+            "openai/gpt-test": {
+                "mode": "chat",
+                "litellm_provider": "openai",
+                "input_cost_per_token": 0.000002,
+                "output_cost_per_token": 0.000008,
+                "cache_read_input_token_cost": 0.0000002,
+                "input_cost_per_token_batches": 0.000001,
+                "deprecation_date": "2027-02-01",
+                "successor_model": "openai/gpt-next",
+            },
+            "openai/text-embedding-test": {
+                "mode": "embedding",
+                "litellm_provider": "openai",
+                "input_cost_per_token": 0.00000002,
+                "output_vector_size": 1536,
+            },
+        }
+        ll = fetch_models_catalog.normalize_litellm_pricing(ll_payload)
+        self.assertEqual(ll["summary"]["cache_read_count"], 1)
+        self.assertEqual(ll["summary"]["batch_pricing_count"], 1)
+        self.assertEqual(ll["summary"]["deprecation_count"], 1)
+        self.assertEqual(ll["cache_and_batch_models"][0]["cache_discount_pct"], 90.0)
+        self.assertEqual(ll["cache_and_batch_models"][0]["batch_discount_pct"], 50.0)
+        self.assertEqual(len(ll["multimodal_models"]["embedding"]), 1)
+
+    def test_fetch_hf_local_param_and_vram_estimation(self) -> None:
+        self.assertEqual(fetch_hf_local.estimate_params_billions("unsloth/Qwen4-35B-A3B-GGUF"), 35.0)
+        self.assertEqual(fetch_hf_local.estimate_params_billions("org/Mixtral-8x7B-Instruct"), 56.0)
+        v_fp16 = fetch_hf_local.estimate_vram_gb(8, "q4_k_m", 32768, "fp16")
+        v_q8 = fetch_hf_local.estimate_vram_gb(8, "q4_k_m", 32768, "q8_0")
+        self.assertLess(v_q8["kv_cache_vram_gb"], v_fp16["kv_cache_vram_gb"])
+        self.assertAlmostEqual(v_q8["kv_cache_vram_gb"] * 2, v_fp16["kv_cache_vram_gb"], places=2)
+
+    def test_snapshots_pass_validation(self) -> None:
+        errors = validate_data.validate_snapshots(Path("data"))
+        self.assertEqual(errors, [], f"Snapshot doğrulama hataları: {errors}")
+
+    def test_check_deadlines_model_deprecations(self) -> None:
+        ll = {
+            "deprecations": [
+                {"model": "old-a", "provider": "openai", "deprecation_date": "2027-01-15", "successor_model": "new-a"},
+                {"model": "far-b", "provider": "openai", "deprecation_date": "2028-06-01", "successor_model": None},
+            ]
+        }
+        lines = check_deadlines.analyze_model_deprecations(ll, date(2026, 12, 23), window_days=90)
+        self.assertEqual(len(lines), 1)
+        self.assertIn("old-a", lines[0])
+
+    def test_cli_new_commands_and_flags(self) -> None:
+        for argv, must_contain in (
+            (["fx", "--json"], "usd_try"),
+            (["zdr", "--hq", "US", "--limit", "3", "--json"], "endpoints"),
+            (["catalog", "--mode", "cache_batch", "--limit", "3", "--json"], "cache_and_batch_models"[0:6]),
+            (["catalog", "--mode", "providers", "--limit", "3", "--json"], "providers"),
+            (["hf", "--category", "gguf_top", "--limit", "3", "--json"], "gguf_top"),
+            (["vram", "--params", "14", "--context", "32768", "--json"], "total_vram_gb"),
+            (["stats", "--json"], "live_snapshots"),
+            (["arbitrage", "--fx", "51.47", "--spread", "2.5", "--json"], "effective_fx"),
+            (["estimate", "--batch", "--limit", "3", "--json"], "batch_applied"),
+            (["openrouter", "--zdr-only", "--limit", "3", "--json"], "zdr_endpoint_count"),
+        ):
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                rc = fp_cli.main(argv)
+            self.assertEqual(rc, 0, f"CLI failed for {argv}")
+            self.assertIn(must_contain, buf.getvalue())
 
 
 if __name__ == "__main__":

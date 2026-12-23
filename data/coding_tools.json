@@ -64,6 +64,46 @@
       "quota_and_traps": "Replit/Lovable tam uygulama üretim odaklı; Zed hafif BYOK editör.",
       "source_url": "https://zed.dev/pricing",
       "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Aider (Açık Kaynak BYOK)",
+      "free_tier": "Tamamen ücretsiz & açık kaynak (Apache-2.0)",
+      "paid_plans": "Yalnız kendi API anahtarınız (OpenRouter, Bedrock, Ollama, vb.)",
+      "quota_and_traps": "Git entegreli terminal kodlama ajanı; repo map ile token tüketimini düşürür. Ek abonelik kilidi yok.",
+      "source_url": "https://aider.chat/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "OpenCode (Açık Kaynak BYOK)",
+      "free_tier": "Tamamen ücretsiz & açık kaynak",
+      "paid_plans": "Kendi API anahtarınız, yerel Ollama veya Coding Plan anahtarları",
+      "quota_and_traps": "TUI tabanlı çoklu sağlayıcı ajanı; MCP ve özel router desteği sunar.",
+      "source_url": "https://opencode.ai/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Cline / Roo Code (VS Code BYOK)",
+      "free_tier": "Ücretsiz eklenti (Apache-2.0)",
+      "paid_plans": "Yalnız kendi API faturanız (BYOK / OpenRouter / Bedrock / Vertex / Ollama)",
+      "quota_and_traps": "Ajanik düzenleme güçlüdür ancak prompt cache açılmazsa uzun turlarda yüksek API token tüketebilir.",
+      "source_url": "https://github.com/cline/cline",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Continue.dev (Açık Kaynak)",
+      "free_tier": "Açık kaynak VS Code & JetBrains eklentisi",
+      "paid_plans": "BYOK / yerel Ollama / ekip yönetim katmanı",
+      "quota_and_traps": "Tamamen yerel (air-gapped) kod tamamlama ve sohbet kurulumu için ideal.",
+      "source_url": "https://www.continue.dev/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "JetBrains Junie / AI Assistant",
+      "free_tier": "AI Free (kısıtlı kota); Öğrencilere tüm IDE'ler + 30 gün AI Pro ücretsiz",
+      "paid_plans": "AI Pro / Ultimate (JetBrains aboneliğine ek kredi bazlı)",
+      "quota_and_traps": "IntelliJ, PyCharm, WebStorm derin IDE analizi; yerel Ollama bağlantısını destekler.",
+      "source_url": "https://www.jetbrains.com/ai/",
+      "checked_at": "2026-12-23"
     }
   ],
   "china_coding_plans": [

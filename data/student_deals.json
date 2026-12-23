@@ -169,6 +169,45 @@
       "notes": "Harcama alarmı (AWS Budgets) kurmayı unutmayın.",
       "source_url": "https://aws.amazon.com/free/",
       "checked_at": "2026-12-20"
+    },
+    {
+      "id": "digitalocean-student-pack",
+      "program": "DigitalOcean (GitHub Student Pack)",
+      "offer": "$200 bulut kredisi (1 yıl geçerli; VPS, App Platform, AI proxy)",
+      "normal_value": "$200",
+      "turkey_eligible": true,
+      "verification": "GitHub Student Developer Pack (.edu.tr)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "LiteLLM veya kendi RAG servisinizi 1 yıl ücretsiz barındırmak için ideal.",
+      "source_url": "https://education.github.com/pack",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "mongodb-atlas-student",
+      "program": "MongoDB Atlas (GitHub Student Pack)",
+      "offer": "$50 Atlas kredisi + ücretsiz MongoDB sertifika sınavı (Vector Search dahil)",
+      "normal_value": "$50+",
+      "turkey_eligible": true,
+      "verification": "GitHub Student Developer Pack (.edu.tr)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "RAG ve embedding projeleri için M0 ücretsiz kümeyle birleştirilebilir.",
+      "source_url": "https://www.mongodb.com/students",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "namecheap-heroku-student",
+      "program": "Namecheap & Heroku (GitHub Student Pack)",
+      "offer": "1 yıl ücretsiz .me alan adı + SSL + Heroku aylık $13 platform kredisi (24 ay)",
+      "normal_value": "~$320+",
+      "turkey_eligible": true,
+      "verification": "GitHub Student Developer Pack (.edu.tr)",
+      "deadline": null,
+      "auto_renews": false,
+      "notes": "Yıl sonunda alan adı otomatik yenilenmesini kapatmayı unutmayın.",
+      "source_url": "https://education.github.com/pack",
+      "checked_at": "2026-12-23"
     }
   ],
   "expired_or_trap_deals": [

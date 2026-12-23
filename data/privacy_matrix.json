@@ -89,6 +89,83 @@
       "zdr_exceptions": "Yok — tam izolasyon.",
       "source_url": "https://ollama.com/",
       "checked_at": "2026-12-20"
+    },
+    {
+      "service": "Amazon Bedrock (AWS)",
+      "jurisdiction": "AWS seçilen bölge (ABD / AB Frankfurt, İrlanda vb.)",
+      "default_training_or_risk": "Varsayılan eğitim yok; müşteri prompt/yanıtları temel model sağlayıcısıyla paylaşılmaz.",
+      "disk_kv_cache": "Varsayılan prompt cache geçici bellek/bölgesel; model invocation logging kapalı gelir",
+      "risk_level": "low",
+      "mitigation": "IAM/SCP ile Data Retention Mode = 'none' tanımlayın; AB veri ikameti için eu-central-1 / eu-west-1 kullanın.",
+      "zdr_exceptions": "Küçük bir model alt kümesi güvenlik/inceleme saklaması gerektirebilir; 'none' modu bu modelleri otomatik bloklar.",
+      "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "Google Cloud Vertex AI",
+      "jurisdiction": "GCP seçilen bölge (ABD / AB / Global)",
+      "default_training_or_risk": "Ücretli kurumsal katmanda varsayılan eğitim yok; IAM, CMEK ve VPC-SC desteği.",
+      "disk_kv_cache": "Varsayılan 24 saat model caching aktif (disableCache: true ile kapatılabilir)",
+      "risk_level": "low",
+      "mitigation": "cacheConfig.disableCache: true gönderin, kurumsal AUP log opt-out isteyin ve gerekmedikçe Grounding kapatın.",
+      "zdr_exceptions": "İşaretlenen prompt'larda 90 gün AUP güvenlik logu ve Search/Maps Grounding aktifse 30 gün saklama uygulanabilir.",
+      "source_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "Azure AI Foundry / Azure OpenAI",
+      "jurisdiction": "Microsoft Azure seçilen bölge (AB / ABD)",
+      "default_training_or_risk": "Varsayılan eğitim yok; kurumsal DPA ve özel ağ (Private Link) desteği.",
+      "disk_kv_cache": "Varsayılan 30 günlük otomatik + insan destekli abuse monitoring saklaması",
+      "risk_level": "low",
+      "mitigation": "Gerçek ZDR için Microsoft Support üzerinden 'Modified Abuse Monitoring' onayı alın (ContentLogging: false).",
+      "zdr_exceptions": "Onaylı muafiyet olmadan 30 günlük kötüye kullanım izleme saklaması varsayılandır; self-servis kapatma düğmesi yoktur.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/abuse-monitoring",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "Mistral AI API (Ücretli / La Plateforme)",
+      "jurisdiction": "Fransa / Avrupa Birliği (GDPR)",
+      "default_training_or_risk": "Ücretli API katmanında varsayılan eğitim yok (Experiment/ücretsiz katmanda eğitim VAR!).",
+      "disk_kv_cache": "API çağrıları için geçici işleme; kurumsal ZDR anlaşması mevcut",
+      "risk_level": "low",
+      "mitigation": "AB/GDPR uyumu için ücretli API veya Azure/Vertex üzerinden Mistral modellerini kullanın; Experiment katmanına PII göndermeyin.",
+      "zdr_exceptions": "Ücretsiz Experiment katmanı eğitim izinlidir; yasal uyumluluk/kötüye kullanım inceleme saklamaları istisnadır.",
+      "source_url": "https://docs.mistral.ai/getting-started/data_privacy/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "GroqCloud API",
+      "jurisdiction": "ABD",
+      "default_training_or_risk": "API girdileri varsayılan olarak model eğitiminde kullanılmaz; ultra düşük gecikmeli LPU çıkarım.",
+      "disk_kv_cache": "Varsayılan prompt/çıktı saklama yok (isteğe bağlı batch/cache hariç); 30 gün sistem metadata",
+      "risk_level": "low",
+      "mitigation": "Açık ağırlık modellerde hızlı ve eğitimsiz çıkarım için uygundur; hassas verilerde hesap ayarlarından loglamayı kontrol edin.",
+      "zdr_exceptions": "Hizmet güvenliği/kötüye kullanım ve Batch API dosyaları geçici saklama kapsamındadır.",
+      "source_url": "https://console.groq.com/docs/your-data",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "Fireworks AI",
+      "jurisdiction": "ABD",
+      "default_training_or_risk": "Varsayılan eğitim yok; SOC 2 Type II ve HIPAA seçenekleri mevcut.",
+      "disk_kv_cache": "Paylaşımlı/özel uçlarda prompt saklama varsayılan kapalı (isteğe bağlı caching/fine-tuning hariç)",
+      "risk_level": "low",
+      "mitigation": "Çin kökenli açık ağırlık modelleri (DeepSeek, Qwen vb.) ABD yargı bölgesinde çalıştırmak için tercih edilebilir.",
+      "zdr_exceptions": "İsteğe bağlı kaydedilen Batch/Fine-tune veri setleri ve kötüye kullanım/yasal yükümlülük logları.",
+      "source_url": "https://docs.fireworks.ai/security-and-privacy/data-handling",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "service": "DeepInfra",
+      "jurisdiction": "ABD",
+      "default_training_or_risk": "API çıkarımında varsayılan eğitim yok; düşük maliyetli açık ağırlık host.",
+      "disk_kv_cache": "Çıkarım verileri varsayılan olarak diskte tutulmaz; kısa süreli RAM/ağ işleme",
+      "risk_level": "low",
+      "mitigation": "Maliyet odaklı açık ağırlık üretim trafiğinde ZDR sözleşme koşullarını OpenRouter/doğrudan panelden doğrulayın.",
+      "zdr_exceptions": "Özel GPU/loglama açılmışsa veya kötüye kullanım/yasal inceleme gerekiyorsa istisna uygulanabilir.",
+      "source_url": "https://deepinfra.com/privacy",
+      "checked_at": "2026-12-23"
     }
   ]
 }

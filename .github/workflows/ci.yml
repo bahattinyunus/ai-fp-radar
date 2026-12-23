@@ -29,8 +29,8 @@ jobs:
       - name: Build dashboard data bundle
         run: python scripts/build_dashboard_data.py
 
-      - name: Validate dashboard bundle sync
-        run: python scripts/validate_data.py --check-bundle
+      - name: Validate dashboard bundle and snapshots sync
+        run: python scripts/validate_data.py --check-bundle --check-snapshots
 
       - name: Check frontend JavaScript syntax
         run: node --check docs/app.js

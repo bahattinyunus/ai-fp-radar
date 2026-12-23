@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-12-23T10:10:08.436418+00:00",
+  "source": "TCMB (Türkiye Cumhuriyet Merkez Bankası)",
+  "source_url": "https://www.tcmb.gov.tr/kurlar/today.xml",
+  "date": "2026-12-22",
+  "bulletin_no": "2026/241",
+  "base": "TRY",
+  "usd_try": 51.467,
+  "eur_try": 55.0624,
+  "gbp_try": 65.8509,
+  "rates": {
+    "USD": {
+      "forex_buying": 51.3744,
+      "forex_selling": 51.467,
+      "banknote_selling": 51.5442
+    },
+    "EUR": {
+      "forex_buying": 54.9634,
+      "forex_selling": 55.0624,
+      "banknote_selling": 55.145
+    },
+    "GBP": {
+      "forex_buying": 65.5093,
+      "forex_selling": 65.8509,
+      "banknote_selling": 65.9497
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-22",
+      "usd_try": 51.467,
+      "eur_try": 55.0624,
+      "gbp_try": 65.8509,
+      "source": "TCMB (Türkiye Cumhuriyet Merkez Bankası)"
+    }
+  ]
+}

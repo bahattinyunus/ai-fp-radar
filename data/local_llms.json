@@ -35,7 +35,35 @@
       "platforms": "Windows, macOS, Linux",
       "source_url": "https://jan.ai/",
       "checked_at": "2026-12-20"
+    },
+    {
+      "name": "SGLang",
+      "best_for": "RadixAttention prefix cache ile yüksek hızlı ajan/çoklu tur sunumu",
+      "platforms": "Linux (CUDA / ROCm)",
+      "source_url": "https://docs.sglang.ai/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "MLX / mlx-lm",
+      "best_for": "Apple Silicon (M1–M4) birleşik bellekte maksimum hız ve verimlilik",
+      "platforms": "macOS (Apple Silicon)",
+      "source_url": "https://github.com/ml-explore/mlx-lm",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "KoboldCpp",
+      "best_for": "Tek çalıştırılabilir dosya ile taşınabilir GGUF/GPU-CPU çıkarımı",
+      "platforms": "Windows, macOS, Linux",
+      "source_url": "https://github.com/LostRuins/koboldcpp",
+      "checked_at": "2026-12-23"
     }
+  ],
+  "quantization_presets": [
+    { "id": "q4_k_m", "label": "Q4_K_M (~4.85 bpw)", "bpw": 4.85, "note": "Hız/kalite tatlı noktası" },
+    { "id": "q5_k_m", "label": "Q5_K_M (~5.65 bpw)", "bpw": 5.65, "note": "Dengeli kalite artışı" },
+    { "id": "q6_k", "label": "Q6_K (~6.60 bpw)", "bpw": 6.6, "note": "Kodlamada düşük kayıp" },
+    { "id": "q8_0", "label": "Q8_0 (~8.50 bpw)", "bpw": 8.5, "note": "FP16'ya çok yakın" },
+    { "id": "fp16", "label": "FP16 (16 bpw)", "bpw": 16.0, "note": "Kayıpsız tam hassasiyet" }
   ],
   "hardware_tiers": [
     {
@@ -50,6 +78,24 @@
       ],
       "source_url": "https://ollama.com/library",
       "checked_at": "2026-12-20"
+    },
+    {
+      "tier_label": "12 GB VRAM",
+      "min_memory_gb": 12,
+      "models": [
+        {
+          "ollama_tag": "qwen3.5:9b",
+          "size_gb": 7.6,
+          "use_case": "RTX 3060 / 4070 sınıfında rahat KV cache ile günlük kodlama"
+        },
+        {
+          "ollama_tag": "gemma4:12b",
+          "size_gb": 8.0,
+          "use_case": "Q8_0 KV cache ile Türkçe ve çok dilli analiz"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-23"
     },
     {
       "tier_label": "16 GB RAM / VRAM",
@@ -109,6 +155,24 @@
       ],
       "source_url": "https://ollama.com/library",
       "checked_at": "2026-12-20"
+    },
+    {
+      "tier_label": "48 GB / 128 GB Birleşik Bellek (Apple Silicon / Çift GPU)",
+      "min_memory_gb": 48,
+      "models": [
+        {
+          "ollama_tag": "qwen3-coder:30b",
+          "size_gb": 19.0,
+          "use_case": "Uzun bağlamda (64K–128K) Q8_0 KV cache ile sıfır VRAM baskısı"
+        },
+        {
+          "ollama_tag": "qwen4:35b-a3b",
+          "size_gb": 37.0,
+          "use_case": "Apple Silicon M-Pro/Max üzerinde yüksek hızlı MoE ajanik kodlama"
+        }
+      ],
+      "source_url": "https://ollama.com/library",
+      "checked_at": "2026-12-23"
     }
   ]
 }

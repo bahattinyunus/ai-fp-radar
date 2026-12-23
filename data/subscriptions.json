@@ -1,10 +1,13 @@
 {
-  "checked_at": "2026-12-20",
+  "checked_at": "2026-12-23",
   "reference_fx": {
     "pair": "USD/TRY",
-    "rate": 51.42,
-    "date": "2026-12-18",
-    "tr_vat_rate": 0.20
+    "rate": 51.47,
+    "date": "2026-12-22",
+    "tr_vat_rate": 0.2,
+    "source": "TCMB (Türkiye Cumhuriyet Merkez Bankası)",
+    "source_url": "https://www.tcmb.gov.tr/kurlar/today.xml",
+    "bulletin_no": "2026/241"
   },
   "subscriptions": [
     {
@@ -12,7 +15,7 @@
       "plan": "Claude Pro (Aylık)",
       "us_web_usd": 20.0,
       "tr_web_with_vat_usd": 24.0,
-      "tr_web_approx_try": 1234,
+      "tr_web_approx_try": 1235,
       "tr_store_or_local_try": 999.99,
       "local_channel_name": "App Store",
       "billing_period": "monthly",
@@ -26,7 +29,7 @@
       "plan": "Claude Pro (Yıllık)",
       "us_web_usd": 200.0,
       "tr_web_with_vat_usd": 240.0,
-      "tr_web_approx_try": 12340,
+      "tr_web_approx_try": 12353,
       "tr_store_or_local_try": 11999.99,
       "local_channel_name": "App Store",
       "billing_period": "yearly",
@@ -40,7 +43,7 @@
       "plan": "Claude Max (eski 5x)",
       "us_web_usd": 100.0,
       "tr_web_with_vat_usd": 120.0,
-      "tr_web_approx_try": 6170,
+      "tr_web_approx_try": 6176,
       "tr_store_or_local_try": 6999.99,
       "local_channel_name": "App Store",
       "billing_period": "monthly",
@@ -54,7 +57,7 @@
       "plan": "Claude Ultra (eski 20x)",
       "us_web_usd": 200.0,
       "tr_web_with_vat_usd": 240.0,
-      "tr_web_approx_try": 12340,
+      "tr_web_approx_try": 12353,
       "tr_store_or_local_try": 12999.99,
       "local_channel_name": "App Store",
       "billing_period": "monthly",
@@ -82,7 +85,7 @@
       "plan": "ChatGPT Plus",
       "us_web_usd": 20.0,
       "tr_web_with_vat_usd": 24.0,
-      "tr_web_approx_try": 1234,
+      "tr_web_approx_try": 1235,
       "tr_store_or_local_try": 999.99,
       "local_channel_name": "App Store",
       "billing_period": "monthly",
@@ -96,7 +99,7 @@
       "plan": "ChatGPT Pro (100 / 200 / 500)",
       "us_web_usd": 200.0,
       "tr_web_with_vat_usd": 240.0,
-      "tr_web_approx_try": 12340,
+      "tr_web_approx_try": 12353,
       "tr_store_or_local_try": null,
       "local_channel_name": null,
       "billing_period": "monthly",
@@ -174,6 +177,48 @@
       "notes": "Plus $8 · Premium $30 · Super $100 · Ultra $200 (yıllık $80/$300/$1.000/$2.000). Premium eski SuperGrok + Premium+'ı birleştirir.",
       "source_url": "https://x.ai/grok",
       "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "GitHub",
+      "plan": "GitHub Copilot Pro (Aylık)",
+      "us_web_usd": 10.0,
+      "tr_web_with_vat_usd": 12.0,
+      "tr_web_approx_try": 618,
+      "tr_store_or_local_try": null,
+      "local_channel_name": null,
+      "billing_period": "monthly",
+      "cheaper_channel": "Web (yıllık $100 ≈ 2 ay avantaj)",
+      "notes": "$15 AI kredisi + Claude Code & Codex 3. parti ajan erişimi; eğitim opt-out yapılmalı.",
+      "source_url": "https://github.com/features/copilot/plans",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "provider": "Mistral",
+      "plan": "Mistral Le Chat Pro",
+      "us_web_usd": 14.99,
+      "tr_web_with_vat_usd": 17.99,
+      "tr_web_approx_try": 926,
+      "tr_store_or_local_try": null,
+      "local_channel_name": null,
+      "billing_period": "monthly",
+      "cheaper_channel": "Web (AB/Fransa merkezli)",
+      "notes": "Genişletilmiş mesaj kotası, web arama ve dosya analizi; öğrenci indirimi $5,99/ay (bölge kontrolü).",
+      "source_url": "https://mistral.ai/pricing",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "provider": "Quora / Poe",
+      "plan": "Poe Subscription (Standart)",
+      "us_web_usd": 19.99,
+      "tr_web_with_vat_usd": 23.99,
+      "tr_web_approx_try": 1235,
+      "tr_store_or_local_try": null,
+      "local_channel_name": null,
+      "billing_period": "monthly",
+      "cheaper_channel": "Web (660K puan/ay, devreder)",
+      "notes": "Mesaj başı puan maliyetini şeffaf gösteren çoklu model platformu; $4,99 giriş paketi mevcut.",
+      "source_url": "https://poe.com/subscribe",
+      "checked_at": "2026-12-23"
     }
   ]
 }

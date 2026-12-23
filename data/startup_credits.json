@@ -63,6 +63,55 @@
       "summary": "Bulut altyapı, ürün analitiği ve gözlemlenebilirlik startup kredi programları",
       "source_url": "https://www.digitalocean.com/hatch",
       "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Anthropic for Startups",
+      "credits_up_to_usd": 25000,
+      "summary": "Partner VC / hızlandırıcı üzerinden Claude API kredileri ve teknik destek",
+      "source_url": "https://www.anthropic.com/startups",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "NVIDIA Inception",
+      "credits_up_to_usd": null,
+      "summary": "Ücretsiz üyelik: bulut GPU kredileri, donanım indirimleri, DGX Cloud ve DLI eğitimleri",
+      "source_url": "https://www.nvidia.com/en-us/startups/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Vercel for Startups",
+      "credits_up_to_usd": 10000,
+      "summary": "Frontend barındırma, AI Gateway ve serverless bütçe kredileri (partner/uygunluk şartlı)",
+      "source_url": "https://vercel.com/startups",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Supabase for Startups",
+      "credits_up_to_usd": 500,
+      "summary": "Postgres + pgvector altyapısı için erken aşama startup kredisi (partner ağlarda daha yüksek)",
+      "source_url": "https://supabase.com/startups",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "MongoDB for Startups",
+      "credits_up_to_usd": 5000,
+      "summary": "Atlas Vector Search ve bulut veritabanı kredileri + teknik danışmanlık",
+      "source_url": "https://www.mongodb.com/solutions/startups",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "OVHcloud Startup Program",
+      "credits_up_to_usd": 100000,
+      "summary": "Avrupa/GDPR veri ikametli bulut ve GPU kredileri (12 ay)",
+      "source_url": "https://startup.ovhcloud.com/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "ElevenLabs Grants",
+      "credits_up_to_usd": 4000,
+      "summary": "AI ses/TTS/STT ürünleri geliştiren erken aşama ekiplere 12 aylık karakter kredisi",
+      "source_url": "https://elevenlabs.io/startup-grants",
+      "checked_at": "2026-12-23"
     }
   ]
 }

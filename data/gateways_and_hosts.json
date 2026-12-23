@@ -45,6 +45,51 @@
       "notes": "Açık kaynak, kendi sunucunuzda bütçe, anahtar ve uyumluluk kontrolü.",
       "source_url": "https://docs.litellm.ai/",
       "checked_at": "2026-12-20"
+    },
+    {
+      "name": "Portkey AI Gateway",
+      "credit_fee": "%0 (açık kaynak) / SaaS plan",
+      "byok_fee": "%0",
+      "zdr_support": "Self-hosted tam izolasyon; kurumsal ZDR seçeneği",
+      "notes": "Fallback, semantic caching, guardrails ve 250+ LLM yönlendirme.",
+      "source_url": "https://portkey.ai/docs",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Helicone AI Gateway",
+      "credit_fee": "%0 (BYOK / açık kaynak)",
+      "byok_fee": "%0",
+      "zdr_support": "Loglama kapatılabilir; self-host edilebilir",
+      "notes": "Gözlemlenebilirlik, maliyet analitiği, cache ve hız limiti proxy'si.",
+      "source_url": "https://docs.helicone.ai/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Amazon Bedrock (AWS)",
+      "credit_fee": "%0 (AWS faturalama)",
+      "byok_fee": "— (native bulut modelleri)",
+      "zdr_support": "Native Data Retention Mode: 'none'",
+      "notes": "Claude, Nova, Llama, Mistral, DeepSeek vb. modeller için VPC/IAM/AB ikameti.",
+      "source_url": "https://aws.amazon.com/bedrock/pricing/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Google Cloud Vertex AI",
+      "credit_fee": "%0 (GCP faturalama)",
+      "byok_fee": "— (native bulut modelleri)",
+      "zdr_support": "disableCache: true + kurumsal AUP opt-out",
+      "notes": "Gemini + Model Garden (Claude, Llama, Mistral); CMEK & VPC-SC uyumu.",
+      "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Azure AI Foundry",
+      "credit_fee": "%0 (Azure faturalama)",
+      "byok_fee": "— (native bulut modelleri)",
+      "zdr_support": "Modified Abuse Monitoring onayı gerekir",
+      "notes": "OpenAI, DeepSeek, Mistral, Cohere modelleri; kurumsal SLA & Private Link.",
+      "source_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
+      "checked_at": "2026-12-23"
     }
   ],
   "open_weight_hosts": [
@@ -71,6 +116,46 @@
       "best_for": "Özel ince ayar (fine-tuning) ve öngörülebilir kurumsal kapasite.",
       "source_url": "https://www.together.ai/pricing",
       "checked_at": "2026-12-20"
+    },
+    {
+      "name": "GroqCloud",
+      "pricing_highlights": "Özel LPU donanımında ~300–1.000 tok/sn ultra düşük gecikme",
+      "discounts": "Ücretsiz geliştirici katmanı + Batch %50",
+      "best_for": "Gerçek zamanlı sesli/sohbet ajanları ve hızlı yönlendirme (routing).",
+      "source_url": "https://groq.com/pricing/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Cerebras Inference",
+      "pricing_highlights": "Wafer-Scale Engine ile çok yüksek token/sn hız",
+      "discounts": "Free Trial (1M tok/gün) + kademeli kurumsal",
+      "best_for": "Büyük kod üretimi ve düşük gecikmeli uzun bağlam yanıtları.",
+      "source_url": "https://www.cerebras.ai/pricing",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Baseten",
+      "pricing_highlights": "Özel model dağıtımı + sunucusuz GPU (Truss) & API uçları",
+      "discounts": "Scale-to-zero + committed GPU indirimi",
+      "best_for": "Kendi ince ayarlı açık ağırlık modellerini üretimde barındırmak.",
+      "source_url": "https://www.baseten.co/pricing/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Nebius AI Studio",
+      "pricing_highlights": "AB/Helsinki GPU kümelerinde rekabetçi açık ağırlık API",
+      "discounts": "Kullandıkça öde + toplu işlem indirimi",
+      "best_for": "Avrupa merkezli düşük maliyetli açık ağırlık çıkarım.",
+      "source_url": "https://nebius.com/services/studio-inference-service",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "name": "Novita AI",
+      "pricing_highlights": "Geniş açık ağırlık LLM/görsel/video kataloğu & düşük fiyat",
+      "discounts": "Kullandıkça öde + sunucusuz GPU",
+      "best_for": "Uygun fiyatlı multimodal açık ağırlık API denemeleri.",
+      "source_url": "https://novita.ai/pricing",
+      "checked_at": "2026-12-23"
     }
   ]
 }

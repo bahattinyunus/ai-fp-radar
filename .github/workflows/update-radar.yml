@@ -20,17 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch OpenRouter model prices
-        run: python scripts/fetch_prices.py
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
 
-      - name: Check campaign and price deadlines
-        run: python scripts/check_deadlines.py
+      - name: Run full live multi-source data pipeline
+        run: python -m scripts.fetch_all
 
-      - name: Validate datasets against AGENTS.md rules
-        run: python scripts/validate_data.py
+      - name: Validate datasets, snapshots, and dashboard bundle
+        run: python scripts/validate_data.py --check-bundle --check-snapshots
 
-      - name: Rebuild interactive dashboard bundle
-        run: python scripts/build_dashboard_data.py
+      - name: Check frontend JavaScript syntax
+        run: node --check docs/app.js
 
       - name: Run test suite
         run: python -m unittest discover -s tests -v
@@ -39,5 +41,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/snapshots/ docs/data/ docs/assets/
-          git diff --staged --quiet || (git commit -m "chore: update AI pricing snapshot, deadlines, and dashboard bundle" && git push)
+          git add data/snapshots/ data/subscriptions.json docs/data/ docs/assets/
+          git diff --staged --quiet || (git commit -m "chore: update live FX, ZDR, pricing, catalog, HF snapshots and dashboard bundle" && git push)

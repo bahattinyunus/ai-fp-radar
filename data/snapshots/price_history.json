@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-12-23T10:10:09.637338+00:00",
+  "points_count": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "total_models": 488,
+      "free_models_count": 18,
+      "open_weight_count": 193,
+      "zdr_covered_models_count": 262,
+      "changes_count": 43,
+      "median_input_per_1m_usd": 0.5,
+      "median_output_per_1m_usd": 2.08
+    }
+  ]
+}

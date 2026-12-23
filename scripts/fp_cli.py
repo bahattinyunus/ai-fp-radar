@@ -11,8 +11,10 @@ from typing import Any
 
 try:
     from scripts.build_dashboard_data import compute_pareto_flags
+    from scripts.fetch_hf_local import estimate_vram_gb
 except ModuleNotFoundError:  # pragma: no cover - direct `python scripts/fp_cli.py` invocation
     from build_dashboard_data import compute_pareto_flags
+    from fetch_hf_local import estimate_vram_gb
 
 DATA_DIR = Path("data")
 
@@ -69,6 +71,9 @@ def cmd_benchmarks(args: argparse.Namespace) -> int:
 def cmd_arbitrage(args: argparse.Namespace) -> int:
     data = load_json("subscriptions.json")
     fx = args.fx if args.fx is not None else data["reference_fx"]["rate"]
+    spread = float(getattr(args, "spread", 0.0) or 0.0)
+    spread_mult = 1.0 + (spread / 100.0)
+    effective_fx = fx * spread_mult
     vat = 0.0 if args.no_vat else data["reference_fx"]["tr_vat_rate"]
     vat_mult = 1.0 + vat
 
@@ -87,7 +92,7 @@ def cmd_arbitrage(args: argparse.Namespace) -> int:
         else:
             web_usd = None
 
-        web_try = round(web_usd * fx) if web_usd is not None else None
+        web_try = round(web_usd * effective_fx) if web_usd is not None else None
         local_try = s.get("tr_store_or_local_try")
         local_name = s.get("local_channel_name") or "TR Mağaza"
 
@@ -98,7 +103,7 @@ def cmd_arbitrage(args: argparse.Namespace) -> int:
             and isinstance(local_try, (int, float))
             and local_try > 0
         ):
-            break_even_fx = round(local_try / (s["us_web_usd"] * vat_mult), 2)
+            break_even_fx = round(local_try / (s["us_web_usd"] * vat_mult * spread_mult), 2)
 
         if web_try is not None and local_try is not None:
             diff = web_try - local_try
@@ -125,9 +130,12 @@ def cmd_arbitrage(args: argparse.Namespace) -> int:
         )
 
     if args.json:
-        return emit_json({"fx": fx, "vat_rate": vat, "subscriptions": items})
+        return emit_json(
+            {"fx": fx, "spread_pct": spread, "effective_fx": round(effective_fx, 4), "vat_rate": vat, "subscriptions": items}
+        )
 
-    print(f"Türkiye Kanal Arbitrajı (Kur: 1 USD = {fx:.2f} TL | KDV: %{int(vat * 100)})")
+    spread_txt = f" | Makas: +%{spread:.1f} (efektif {effective_fx:.2f})" if spread > 0 else ""
+    print(f"Türkiye Kanal Arbitrajı (Kur: 1 USD = {fx:.2f} TL{spread_txt} | KDV: %{int(vat * 100)})")
     print(f"{'Plan':<32} {'Web TR (TL)':>12} {'TR Mağaza':>12} {'Başabaş Kur':>12}  {'Fark / Avantaj'}")
     print("-" * 98)
 
@@ -230,6 +238,8 @@ def cmd_estimate(args: argparse.Namespace) -> int:
     bench = load_json("benchmarks.json")
     subs = load_json("subscriptions.json")
     fx = args.fx if args.fx is not None else subs["reference_fx"]["rate"]
+    use_batch = bool(getattr(args, "batch", False))
+    batch_mult = 0.5 if use_batch else 1.0
 
     total_in_m = (args.requests * args.in_tokens) / 1_000_000
     total_out_m = (args.requests * args.out_tokens) / 1_000_000
@@ -244,7 +254,7 @@ def cmd_estimate(args: argparse.Namespace) -> int:
         explicit_cache = m.get("cache_input_per_1m_usd")
         cache_p = explicit_cache if explicit_cache is not None else in_p * (1.0 - args.cache_discount)
         eff_in_p = (1.0 - args.cache_hit) * in_p + args.cache_hit * cache_p
-        cached_usd = total_in_m * eff_in_p + total_out_m * out_p
+        cached_usd = (total_in_m * eff_in_p + total_out_m * out_p) * batch_mult
         savings_pct = ((uncached_usd - cached_usd) / uncached_usd * 100.0) if uncached_usd > 0 else 0.0
         rows.append(
             {
@@ -255,6 +265,7 @@ def cmd_estimate(args: argparse.Namespace) -> int:
                 "cached_usd": round(cached_usd, 4),
                 "cached_try": round(cached_usd * fx, 2),
                 "savings_pct": round(savings_pct, 1),
+                "batch_applied": use_batch,
                 "uses_official_cache_price": explicit_cache is not None,
             }
         )
@@ -269,17 +280,19 @@ def cmd_estimate(args: argparse.Namespace) -> int:
                 "out_tokens": args.out_tokens,
                 "cache_hit": args.cache_hit,
                 "cache_discount": args.cache_discount,
+                "batch": use_batch,
                 "fx": fx,
                 "estimates": rows,
             }
         )
 
+    batch_lbl = " · Batch %50" if use_batch else ""
     print(
         f"Aylık API Maliyet Simülasyonu: {args.requests:,} istek · "
         f"{args.in_tokens:,} in / {args.out_tokens:,} out · "
-        f"%{int(args.cache_hit * 100)} cache hit · 1 USD = {fx:.2f} TL"
+        f"%{int(args.cache_hit * 100)} cache hit{batch_lbl} · 1 USD = {fx:.2f} TL"
     )
-    print(f"{'Model':<28} {'AA':>4} {'Cache\'siz':>11} {'Cache\'li':>11} {'TL':>11} {'Tasarruf':>9}")
+    print(f"{'Model':<28} {'AA':>4} {'Cache\'siz':>11} {'Optimize':>11} {'TL':>11} {'Tasarruf':>9}")
     print("-" * 80)
     for r in rows:
         tag = "*" if r["uses_official_cache_price"] else ""
@@ -288,7 +301,7 @@ def cmd_estimate(args: argparse.Namespace) -> int:
             f"${r['uncached_usd']:>10.2f} ${r['cached_usd']:>10.2f} "
             f"₺{r['cached_try']:>10.2f} %{r['savings_pct']:>7.1f}"
         )
-    print(f"\n* Resmî cache hit fiyatı (DeepSeek: $0,003/M). Diğerleri %{int(args.cache_discount * 100)} cache indirimi varsayımı.")
+    print(f"\n* Resmî/canlı doğrulanmış cache hit fiyatı. Diğerleri %{int(args.cache_discount * 100)} cache indirimi varsayımı.")
     return 0
 
 
@@ -365,6 +378,14 @@ def cmd_openrouter(args: argparse.Namespace) -> int:
     for m in snap.get("models", []):
         if args.free and not m.get("is_free"):
             continue
+        if getattr(args, "zdr_only", False) and not (m.get("zdr_endpoint_count", 0) > 0):
+            continue
+        if getattr(args, "open_weight", False) and not m.get("is_open_weight"):
+            continue
+        if getattr(args, "reasoning", False) and not m.get("supports_reasoning"):
+            continue
+        if getattr(args, "tools", False) and not m.get("supports_tools"):
+            continue
         if q and q not in (m.get("id") or "").lower() and q not in (m.get("name") or "").lower():
             continue
         ctx = m.get("context_length") or 0
@@ -417,10 +438,283 @@ def cmd_deals(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_fx(args: argparse.Namespace) -> int:
+    fx_path = DATA_DIR / "snapshots" / "fx_rates.json"
+    if not fx_path.exists():
+        print("Kur snapshot'ı bulunamadı: data/snapshots/fx_rates.json", file=sys.stderr)
+        return 1
+    data = json.loads(fx_path.read_text(encoding="utf-8"))
+    if args.json:
+        return emit_json(data)
+    print(f"Resmî Döviz Kurları — {data.get('source')} ({data.get('date')}, Bülten: {data.get('bulletin_no') or '—'})")
+    for code in ("USD", "EUR", "GBP"):
+        r = (data.get("rates") or {}).get(code) or {}
+        buy = f"₺{r['forex_buying']:.4f}" if r.get("forex_buying") else "—"
+        sell = f"₺{r['forex_selling']:.4f}" if r.get("forex_selling") else "—"
+        bn = f"₺{r['banknote_selling']:.4f}" if r.get("banknote_selling") else "—"
+        print(f"  {code}/TRY | Döviz Alış: {buy:>10} | Döviz Satış: {sell:>10} | Efektif Satış: {bn:>10}")
+    print(f"\nKaynak: {data.get('source_url')} | Kayıtlı geçmiş: {len(data.get('history') or [])} gün")
+    return 0
+
+
+def cmd_zdr(args: argparse.Namespace) -> int:
+    zdr_path = DATA_DIR / "snapshots" / "zdr_endpoints.json"
+    if not zdr_path.exists():
+        print("ZDR snapshot'ı bulunamadı: data/snapshots/zdr_endpoints.json", file=sys.stderr)
+        return 1
+    data = json.loads(zdr_path.read_text(encoding="utf-8"))
+    hq_q = (args.hq or "").strip().upper()
+    prov_q = (args.provider or "").strip().lower()
+    model_q = (args.model or "").strip().lower()
+    rows = []
+    for ep in data.get("endpoints", []):
+        if hq_q:
+            if hq_q in {"US", "EU/EEA", "CN", "OTHER/UNKNOWN"}:
+                if (ep.get("jurisdiction_group") or "").upper() != hq_q:
+                    continue
+            elif (ep.get("headquarters") or "").upper() != hq_q:
+                continue
+        if prov_q and prov_q not in (ep.get("provider_name") or "").lower():
+            continue
+        if model_q and model_q not in (ep.get("model_id") or "").lower() and model_q not in (ep.get("model_name") or "").lower():
+            continue
+        if args.max_out is not None and (ep.get("output_per_1m_usd") is None or ep["output_per_1m_usd"] > args.max_out):
+            continue
+        rows.append(ep)
+    rows = rows[: args.limit]
+    if args.json:
+        return emit_json({"updated_at": data.get("updated_at"), "total_matches": len(rows), "endpoints": rows})
+    print(f"Canlı OpenRouter ZDR Endpoints ({data.get('total_endpoints')} toplam, {len(rows)} gösteriliyor)")
+    print(f"{'Model ID':<40} {'Sağlayıcı':<18} {'HQ/Bölge':<12} {'In/Out ($/1M)':>16} {'Cache':>8}")
+    print("-" * 100)
+    for ep in rows:
+        hq = f"{ep.get('headquarters') or '?'}/{ep.get('jurisdiction_group') or '?'}"
+        io = (
+            f"${ep['input_per_1m_usd']:.3f}/${ep['output_per_1m_usd']:.3f}"
+            if ep.get("input_per_1m_usd") is not None and ep.get("output_per_1m_usd") is not None
+            else "—"
+        )
+        cr = f"${ep['cache_read_per_1m_usd']:.3f}" if ep.get("cache_read_per_1m_usd") is not None else "—"
+        print(f"{(ep.get('model_id') or '')[:39]:<40} {(ep.get('provider_name') or '')[:17]:<18} {hq[:11]:<12} {io:>16} {cr:>8}")
+    return 0
+
+
+def cmd_catalog(args: argparse.Namespace) -> int:
+    ll_path = DATA_DIR / "snapshots" / "litellm_pricing.json"
+    mdev_path = DATA_DIR / "snapshots" / "models_dev_catalog.json"
+    mode = args.mode
+    prov_q = (args.provider or "").strip().lower()
+    q = (args.query or "").strip().lower()
+
+    if mode == "providers":
+        if not mdev_path.exists():
+            print("models.dev snapshot bulunamadı.", file=sys.stderr)
+            return 1
+        mdev = json.loads(mdev_path.read_text(encoding="utf-8"))
+        rows = [
+            p for p in mdev.get("providers_summary", [])
+            if (not q or q in p["id"].lower() or q in p["name"].lower())
+        ][: args.limit]
+        if args.json:
+            return emit_json({"total_providers": mdev.get("total_providers"), "total_models": mdev.get("total_models"), "providers": rows})
+        print(f"models.dev Sağlayıcı Özeti ({mdev.get('total_providers')} sağlayıcı, {mdev.get('total_models')} model)")
+        print(f"{'ID':<24} {'Ad':<26} {'Model':>6} {'OSS':>5} {'Reas':>5} {'Cache':>6}")
+        print("-" * 78)
+        for p in rows:
+            print(f"{p['id'][:23]:<24} {p['name'][:25]:<26} {p['model_count']:>6} {p['open_weight_count']:>5} {p['reasoning_count']:>5} {p['cache_pricing_count']:>6}")
+        return 0
+
+    if not ll_path.exists():
+        print("LiteLLM snapshot bulunamadı.", file=sys.stderr)
+        return 1
+    ll = json.loads(ll_path.read_text(encoding="utf-8"))
+
+    if mode == "cache_batch":
+        rows = [
+            r for r in ll.get("cache_and_batch_models", [])
+            if (not prov_q or prov_q in r.get("provider", "").lower())
+            and (not q or q in r.get("model", "").lower())
+        ][: args.limit]
+        if args.json:
+            return emit_json({"mode": mode, "models": rows})
+        print(f"LiteLLM Cache & Batch Modelleri ({len(rows)} sonuç)")
+        print(f"{'Model':<42} {'Sağlayıcı':<16} {'In':>7} {'CacheR':>7} {'BatchIn':>8}")
+        print("-" * 86)
+        for r in rows:
+            cr = f"${r['cache_read_per_1m_usd']:.3f}" if r.get("cache_read_per_1m_usd") is not None else "—"
+            bi = f"${r['batch_input_per_1m_usd']:.3f}" if r.get("batch_input_per_1m_usd") is not None else "—"
+            print(f"{r['model'][:41]:<42} {r['provider'][:15]:<16} ${r['input_per_1m_usd']:>6.3f} {cr:>7} {bi:>8}")
+        return 0
+
+    if mode == "deprecations":
+        rows = [
+            r for r in ll.get("deprecations", [])
+            if (not prov_q or prov_q in r.get("provider", "").lower())
+            and (not q or q in r.get("model", "").lower())
+        ][: args.limit]
+        if args.json:
+            return emit_json({"mode": mode, "deprecations": rows})
+        print(f"Model Emeklilik Tarihleri ({len(rows)} sonuç)")
+        for r in rows:
+            succ = f" -> {r['successor_model']}" if r.get("successor_model") else ""
+            print(f"- [{r['deprecation_date']}] {r['model']} ({r['provider']}){succ}")
+        return 0
+
+    rows = [
+        r for r in (ll.get("multimodal_models") or {}).get(mode, [])
+        if (not prov_q or prov_q in r.get("provider", "").lower())
+        and (not q or q in r.get("model", "").lower())
+    ][: args.limit]
+    if args.json:
+        return emit_json({"mode": mode, "models": rows})
+    print(f"LiteLLM Multimodal [{mode}] ({len(rows)} sonuç)")
+    for r in rows:
+        parts = []
+        if r.get("input_per_1m_usd") is not None:
+            parts.append(f"in=${r['input_per_1m_usd']}/M")
+        if r.get("cost_per_image_usd") is not None:
+            parts.append(f"${r['cost_per_image_usd']}/img")
+        if r.get("cost_per_second_usd") is not None:
+            parts.append(f"${r['cost_per_second_usd']}/s")
+        print(f"- {r['model']} ({r['provider']}): {' · '.join(parts) or '—'}")
+    return 0
+
+
+def cmd_hf(args: argparse.Namespace) -> int:
+    hf_path = DATA_DIR / "snapshots" / "hf_local_models.json"
+    if not hf_path.exists():
+        print("HF snapshot bulunamadı: data/snapshots/hf_local_models.json", file=sys.stderr)
+        return 1
+    hf = json.loads(hf_path.read_text(encoding="utf-8"))
+    q = (args.query or "").strip().lower()
+    rows = []
+    for m in hf.get(args.category, []):
+        if q and q not in (m.get("id") or "").lower():
+            continue
+        if args.max_vram is not None:
+            est = m.get("q4_vram_gb_est")
+            if est is None or est > args.max_vram:
+                continue
+        rows.append(m)
+    rows = rows[: args.limit]
+    if args.json:
+        return emit_json({"category": args.category, "models": rows})
+    print(f"Hugging Face [{args.category}] ({len(rows)} sonuç)")
+    print(f"{'Model ID':<50} {'İndirme':>11} {'Beğeni':>7} {'Q4 VRAM':>9}")
+    print("-" * 82)
+    for m in rows:
+        vr = f"~{m['q4_vram_gb_est']} GB" if m.get("q4_vram_gb_est") else "—"
+        print(f"{m['id'][:49]:<50} {m['downloads']:>11,} {m['likes']:>7,} {vr:>9}")
+    return 0
+
+
+def cmd_vram(args: argparse.Namespace) -> int:
+    res = estimate_vram_gb(
+        params_b=args.params,
+        quant=args.quant,
+        context_len=args.context,
+        kv_quant=args.kv_quant,
+        n_layers=args.layers,
+        n_kv_heads=args.kv_heads,
+        head_dim=args.head_dim,
+    )
+    llama_cmd = (
+        f"llama-server -m model-{res['quant']}.gguf -c {res['context_length']} "
+        f"--cache-type-k {args.kv_quant.lower()} --cache-type-v {args.kv_quant.lower()}"
+    )
+    res["llama_server_command"] = llama_cmd
+    if args.json:
+        return emit_json(res)
+    print(f"Local LLM VRAM Tahmini ({res['params_b']}B | {res['quant']} | {res['context_length']:,} ctx | KV: {res['kv_quant']})")
+    print(f"  Ağırlık VRAM:   {res['weight_vram_gb']:.2f} GB ({res['bpw']} bpw)")
+    print(f"  KV Cache VRAM:  {res['kv_cache_vram_gb']:.2f} GB ({res['n_layers']} katman, {res['n_kv_heads']} KV head, {res['head_dim']} dim)")
+    print(f"  Runtime Buffer: {res['runtime_buffer_gb']:.2f} GB")
+    print(f"  TOPLAM:         {res['total_vram_gb']:.2f} GB  -> Önerilen sınıf: {res['recommended_tier']}")
+    print(f"\nÖrnek komut:\n  {llama_cmd}")
+    return 0
+
+
+def cmd_stats(args: argparse.Namespace) -> int:
+    snap_dir = DATA_DIR / "snapshots"
+
+    def _safe_load(p: Path) -> dict[str, Any]:
+        if not p.exists():
+            return {}
+        return json.loads(p.read_text(encoding="utf-8"))
+
+    bench = _safe_load(DATA_DIR / "benchmarks.json")
+    subs = _safe_load(DATA_DIR / "subscriptions.json")
+    priv = _safe_load(DATA_DIR / "privacy_matrix.json")
+    aggs = _safe_load(DATA_DIR / "aggregators.json")
+    coding = _safe_load(DATA_DIR / "coding_tools.json")
+    gw = _safe_load(DATA_DIR / "gateways_and_hosts.json")
+    fapi = _safe_load(DATA_DIR / "free_apis.json")
+    deals = _safe_load(DATA_DIR / "student_deals.json")
+    stups = _safe_load(DATA_DIR / "startup_credits.json")
+    loc = _safe_load(DATA_DIR / "local_llms.json")
+
+    fx = _safe_load(snap_dir / "fx_rates.json")
+    orm = _safe_load(snap_dir / "latest_models.json")
+    zdr = _safe_load(snap_dir / "zdr_endpoints.json")
+    provs = _safe_load(snap_dir / "provider_jurisdictions.json")
+    mdev = _safe_load(snap_dir / "models_dev_catalog.json")
+    ll = _safe_load(snap_dir / "litellm_pricing.json")
+    hf = _safe_load(snap_dir / "hf_local_models.json")
+
+    summary = {
+        "curated": {
+            "benchmarks": len(bench.get("models", [])),
+            "subscriptions": len(subs.get("subscriptions", [])),
+            "privacy_services": len(priv.get("services", [])),
+            "aggregators": len(aggs.get("aggregators", [])),
+            "coding_tools_global": len(coding.get("global_coding_tools", [])),
+            "coding_plans_china": len(coding.get("china_coding_plans", [])),
+            "gateways": len(gw.get("gateways", [])),
+            "open_weight_hosts": len(gw.get("open_weight_hosts", [])),
+            "free_apis": len(fapi.get("free_apis", [])),
+            "student_deals_active": len(deals.get("active_deals", [])),
+            "student_deals_expired_or_trap": len(deals.get("expired_or_trap_deals", [])),
+            "startup_credits": len(stups.get("programs", [])),
+            "local_engines": len(loc.get("engines", [])),
+            "local_hardware_tiers": len(loc.get("hardware_tiers", [])),
+        },
+        "live_snapshots": {
+            "fx_date": fx.get("date"),
+            "fx_usd_try": fx.get("usd_try"),
+            "openrouter_models": orm.get("total_models", 0),
+            "openrouter_free": orm.get("free_models_count", 0),
+            "openrouter_open_weight": orm.get("open_weight_count", 0),
+            "openrouter_zdr_covered": orm.get("zdr_covered_models_count", 0),
+            "zdr_endpoints": zdr.get("total_endpoints", 0),
+            "zdr_capable_providers": provs.get("zdr_capable_providers", 0),
+            "providers_total": provs.get("total_providers", 0),
+            "models_dev_providers": mdev.get("total_providers", 0),
+            "models_dev_models": mdev.get("total_models", 0),
+            "litellm_entries": (ll.get("summary") or {}).get("total_entries", 0),
+            "litellm_cache_models": (ll.get("summary") or {}).get("cache_read_count", 0),
+            "litellm_batch_models": (ll.get("summary") or {}).get("batch_pricing_count", 0),
+            "litellm_deprecations": (ll.get("summary") or {}).get("deprecation_count", 0),
+            "hf_gguf_top": len(hf.get("gguf_top", [])),
+            "hf_trending_llm": len(hf.get("trending_llm", [])),
+            "hf_trending_vlm": len(hf.get("trending_vlm", [])),
+        },
+    }
+    if args.json:
+        return emit_json(summary)
+    print("ai-fp-radar Veri Envanteri")
+    print("\n[Küratörlü Veri Setleri (data/*.json)]")
+    for k, v in summary["curated"].items():
+        print(f"  {k:<30}: {v}")
+    print("\n[Canlı Snapshot Kaynakları (data/snapshots/*.json)]")
+    for k, v in summary["live_snapshots"].items():
+        print(f"  {k:<30}: {v}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="fp_cli",
-        description="ai-fp-radar: Yapay zekâ F/P, Türkiye arbitrajı, maliyet simülasyonu ve gizlilik sorgu aracı.",
+        description="ai-fp-radar: Yapay zekâ F/P, Türkiye arbitrajı, maliyet simülasyonu, ZDR, multimodal ve yerel LLM sorgu aracı.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -434,6 +728,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_arb = sub.add_parser("arbitrage", help="Türkiye Web (+%20 KDV) vs TR mağaza TL arbitrajı")
     p_arb.add_argument("--fx", type=float, default=None, help="Özel USD/TRY kuru")
+    p_arb.add_argument("--spread", type=float, default=0.0, help="Kredi kartı döviz makası (%)")
     p_arb.add_argument("--no-vat", action="store_true", help="Web fiyatına %20 KDV ekleme")
     p_arb.add_argument("--json", action="store_true", help="JSON çıktısı ver")
     p_arb.set_defaults(func=cmd_arbitrage)
@@ -458,6 +753,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_est.add_argument("--out-tokens", type=int, default=1000)
     p_est.add_argument("--cache-hit", type=float, default=0.7)
     p_est.add_argument("--cache-discount", type=float, default=0.9)
+    p_est.add_argument("--batch", action="store_true", help="%50 Batch API indirimi uygula")
     p_est.add_argument("--fx", type=float, default=None)
     p_est.add_argument("--limit", type=int, default=10)
     p_est.add_argument("--json", action="store_true", help="JSON çıktısı ver")
@@ -472,6 +768,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_or = sub.add_parser("openrouter", help="Canlı OpenRouter model snapshot'ında arama yap")
     p_or.add_argument("--free", action="store_true")
+    p_or.add_argument("--zdr-only", action="store_true")
+    p_or.add_argument("--open-weight", action="store_true")
+    p_or.add_argument("--reasoning", action="store_true")
+    p_or.add_argument("--tools", action="store_true")
     p_or.add_argument("--query", type=str, default="")
     p_or.add_argument("--max-out", type=float, default=None)
     p_or.add_argument("--min-context", type=int, default=0)
@@ -484,6 +784,65 @@ def build_parser() -> argparse.ArgumentParser:
     p_deals.add_argument("--include-traps", action="store_true")
     p_deals.add_argument("--json", action="store_true", help="JSON çıktısı ver")
     p_deals.set_defaults(func=cmd_deals)
+
+    p_fx = sub.add_parser("fx", help="Resmî TCMB döviz kurlarını görüntüle")
+    p_fx.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_fx.set_defaults(func=cmd_fx)
+
+    p_zdr = sub.add_parser("zdr", help="Canlı ZDR endpoint ve yargı bölgesi sorgusu")
+    p_zdr.add_argument("--hq", type=str, default="", help="US, EU/EEA, CN veya ülke kodu")
+    p_zdr.add_argument("--provider", type=str, default="")
+    p_zdr.add_argument("--model", type=str, default="")
+    p_zdr.add_argument("--max-out", type=float, default=None)
+    p_zdr.add_argument("--limit", type=int, default=20)
+    p_zdr.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_zdr.set_defaults(func=cmd_zdr)
+
+    p_cat = sub.add_parser("catalog", help="LiteLLM cache/batch/multimodal ve models.dev indeksi")
+    p_cat.add_argument(
+        "--mode",
+        choices=[
+            "cache_batch",
+            "embedding",
+            "image_generation",
+            "video_generation",
+            "audio_transcription",
+            "audio_speech",
+            "realtime",
+            "rerank",
+            "deprecations",
+            "providers",
+        ],
+        default="cache_batch",
+    )
+    p_cat.add_argument("--provider", type=str, default="")
+    p_cat.add_argument("--query", type=str, default="")
+    p_cat.add_argument("--limit", type=int, default=20)
+    p_cat.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_cat.set_defaults(func=cmd_catalog)
+
+    p_hf = sub.add_parser("hf", help="Hugging Face popüler GGUF ve trend açık LLM/VLM listesi")
+    p_hf.add_argument("--category", choices=["gguf_top", "trending_llm", "trending_vlm"], default="gguf_top")
+    p_hf.add_argument("--max-vram", type=float, default=None)
+    p_hf.add_argument("--query", type=str, default="")
+    p_hf.add_argument("--limit", type=int, default=20)
+    p_hf.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_hf.set_defaults(func=cmd_hf)
+
+    p_vram = sub.add_parser("vram", help="GGUF ağırlık + KV cache VRAM hesaplayıcısı")
+    p_vram.add_argument("--params", type=float, required=True, help="Parametre sayısı (milyar)")
+    p_vram.add_argument("--quant", choices=["q4_k_m", "q4_0", "q5_k_m", "q6_k", "q8_0", "fp16"], default="q4_k_m")
+    p_vram.add_argument("--context", type=int, default=8192)
+    p_vram.add_argument("--kv-quant", choices=["fp16", "q8_0", "q4_0"], default="q8_0")
+    p_vram.add_argument("--layers", type=int, default=None)
+    p_vram.add_argument("--kv-heads", type=int, default=None)
+    p_vram.add_argument("--head-dim", type=int, default=128)
+    p_vram.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_vram.set_defaults(func=cmd_vram)
+
+    p_stats = sub.add_parser("stats", help="Tüm küratörlü ve canlı veri setlerinin özet sayımları")
+    p_stats.add_argument("--json", action="store_true", help="JSON çıktısı ver")
+    p_stats.set_defaults(func=cmd_stats)
 
     return parser
 

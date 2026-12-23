@@ -387,6 +387,97 @@ def validate_bundle(
             errors.append(f"Bundle openrouter_models negatif fiyat içeriyor: {m.get('id')}")
             break
 
+    snap_dir = data_dir / "snapshots"
+    if (snap_dir / "fx_rates.json").exists() and not bundle.get("fx_snapshot"):
+        errors.append("Bundle 'fx_snapshot' eksik (data/snapshots/fx_rates.json mevcut).")
+    if (snap_dir / "provider_jurisdictions.json").exists() and not bundle.get("provider_jurisdictions"):
+        errors.append("Bundle 'provider_jurisdictions' eksik.")
+    if (snap_dir / "zdr_endpoints.json").exists() and not bundle.get("zdr_endpoints"):
+        errors.append("Bundle 'zdr_endpoints' eksik.")
+    if (snap_dir / "litellm_pricing.json").exists() and not bundle.get("multimodal_catalog"):
+        errors.append("Bundle 'multimodal_catalog' eksik.")
+    if (snap_dir / "hf_local_models.json").exists() and not bundle.get("hf_local"):
+        errors.append("Bundle 'hf_local' eksik.")
+
+    return errors
+
+
+def validate_snapshots(data_dir: Path = DATA_DIR) -> list[str]:
+    """Validate live snapshot JSON files inside data/snapshots/."""
+    errors: list[str] = []
+    snap_dir = data_dir / "snapshots"
+    if not snap_dir.exists():
+        return [f"Snapshot dizini bulunamadı: {snap_dir}"]
+
+    def _load(name: str) -> dict[str, Any] | None:
+        p = snap_dir / name
+        if not p.exists():
+            return None
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"snapshots/{name}: geçersiz JSON ({exc})")
+            return None
+
+    fx = _load("fx_rates.json")
+    if fx is not None:
+        if not isinstance(fx.get("usd_try"), (int, float)) or fx["usd_try"] <= 0:
+            errors.append("snapshots/fx_rates.json: 'usd_try' pozitif sayı olmalı.")
+        if not is_valid_iso_date(fx.get("date")):
+            errors.append("snapshots/fx_rates.json: geçerli 'date' (YYYY-MM-DD) eksik.")
+
+    latest = _load("latest_models.json")
+    if latest is not None:
+        models = latest.get("models")
+        if not isinstance(models, list) or not models:
+            errors.append("snapshots/latest_models.json: 'models' boş veya liste değil.")
+        else:
+            for m in models:
+                if (m.get("input_per_1m_usd") is not None and m["input_per_1m_usd"] < 0) or (
+                    m.get("output_per_1m_usd") is not None and m["output_per_1m_usd"] < 0
+                ):
+                    errors.append(f"snapshots/latest_models.json: negatif fiyat -> {m.get('id')}")
+                    break
+
+    zdr = _load("zdr_endpoints.json")
+    if zdr is not None:
+        eps = zdr.get("endpoints")
+        if not isinstance(eps, list) or not eps:
+            errors.append("snapshots/zdr_endpoints.json: 'endpoints' boş veya liste değil.")
+        else:
+            for ep in eps:
+                if (ep.get("input_per_1m_usd") is not None and ep["input_per_1m_usd"] < 0) or (
+                    ep.get("output_per_1m_usd") is not None and ep["output_per_1m_usd"] < 0
+                ):
+                    errors.append(f"snapshots/zdr_endpoints.json: negatif fiyat -> {ep.get('model_id')}")
+                    break
+
+    provs = _load("provider_jurisdictions.json")
+    if provs is not None:
+        plist = provs.get("providers")
+        if not isinstance(plist, list) or not plist:
+            errors.append("snapshots/provider_jurisdictions.json: 'providers' boş veya liste değil.")
+
+    mdev = _load("models_dev_catalog.json")
+    if mdev is not None:
+        if not isinstance(mdev.get("providers_summary"), list) or not mdev["providers_summary"]:
+            errors.append("snapshots/models_dev_catalog.json: 'providers_summary' boş.")
+
+    ll = _load("litellm_pricing.json")
+    if ll is not None:
+        if not isinstance(ll.get("summary"), dict):
+            errors.append("snapshots/litellm_pricing.json: 'summary' eksik.")
+
+    hf = _load("hf_local_models.json")
+    if hf is not None:
+        if not isinstance(hf.get("gguf_top"), list) or not hf["gguf_top"]:
+            errors.append("snapshots/hf_local_models.json: 'gguf_top' boş.")
+
+    hist = _load("price_history.json")
+    if hist is not None:
+        if not isinstance(hist.get("history"), list):
+            errors.append("snapshots/price_history.json: 'history' liste olmalı.")
+
     return errors
 
 
@@ -397,9 +488,16 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="docs/data/radar-bundle.{json,js} senkronizasyonunu da doğrula.",
     )
+    parser.add_argument(
+        "--check-snapshots",
+        action="store_true",
+        help="data/snapshots/*.json canlı veri dosyalarını da doğrula.",
+    )
     args = parser.parse_args(argv)
 
     errors = validate_all()
+    if args.check_snapshots:
+        errors.extend(validate_snapshots())
     if args.check_bundle:
         errors.extend(validate_bundle())
 
@@ -409,10 +507,12 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  - {err}")
         return 1
 
-    suffix = " ve dashboard bundle" if args.check_bundle else ""
-    print(
-        f"Doğrulama BAŞARILI: {len(REQUIRED_FILES)} veri dosyası{suffix} AGENTS.md kurallarına uyuyor."
-    )
+    parts = [f"{len(REQUIRED_FILES)} veri dosyası"]
+    if args.check_snapshots:
+        parts.append("canlı snapshot'lar")
+    if args.check_bundle:
+        parts.append("dashboard bundle")
+    print(f"Doğrulama BAŞARILI: {', '.join(parts)} AGENTS.md kurallarına uyuyor.")
     return 0
 
 

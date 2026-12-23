@@ -15,7 +15,8 @@
       <div class="brand">
         <span class="radar-dot" aria-hidden="true"></span>
         <span class="brand-name">ai-fp-radar</span>
-        <span class="badge badge-emerald" id="last-checked-badge">Doğrulama: 2026-12-20</span>
+        <span class="badge badge-emerald" id="last-checked-badge">Doğrulama: 2026-12-23</span>
+        <span class="badge badge-cyan" id="live-fx-badge" title="Resmî TCMB döviz satış kuru">TCMB: —</span>
       </div>
       <nav class="top-links" aria-label="Hızlı bağlantılar">
         <a href="#benchmarks">F/P &amp; Pareto</a>
@@ -133,6 +134,14 @@
           <span>Cache Hit: <strong id="sim-cache-label">%70</strong></span>
           <input type="range" id="sim-cache-hit" min="0" max="95" step="5" value="70" />
         </label>
+        <label class="fx-field sim-slider-field" title="Trafiğin bu oranını ucuz katman modele (Haiku / DeepSeek) yönlendir">
+          <span>Routing (ucuz): <strong id="sim-route-label">%0</strong></span>
+          <input type="range" id="sim-route-pct" min="0" max="80" step="10" value="0" />
+        </label>
+        <label class="fx-check" title="Asenkron 24 saatlik Batch API (%50 indirim)">
+          <input type="checkbox" id="sim-batch" />
+          <span>Batch API (%50)</span>
+        </label>
       </div>
 
       <div class="kpi-grid sim-kpis" id="sim-summary"></div>
@@ -166,14 +175,23 @@
         <div class="fx-controls">
           <label class="fx-field">
             <span>USD/TRY Kuru</span>
-            <input type="number" id="fx-rate" step="0.1" min="1" value="51.42" />
+            <input type="number" id="fx-rate" step="0.01" min="1" value="51.47" />
           </label>
           <div class="preset-chips" id="fx-presets" aria-label="Hızlı kur ön ayarları">
             <button type="button" class="chip" data-fx="45">45</button>
-            <button type="button" class="chip active" data-fx="51.42">51,42 Ref</button>
+            <button type="button" class="chip active" id="fx-tcmb-chip" data-fx="51.47">TCMB Ref</button>
             <button type="button" class="chip" data-fx="55">55</button>
             <button type="button" class="chip" data-fx="60">60</button>
           </div>
+          <label class="fx-field" title="Kredi kartı yurt dışı USD ödemelerindeki banka döviz makası">
+            <span>Kart Makası</span>
+            <select id="fx-spread">
+              <option value="0">%0</option>
+              <option value="0.02">+%2</option>
+              <option value="0.03">+%3</option>
+              <option value="0.04">+%4</option>
+            </select>
+          </label>
           <label class="fx-check">
             <input type="checkbox" id="fx-vat" checked />
             <span>Web'de +%20 KDV</span>
@@ -217,12 +235,15 @@
 
       <div class="tabs" role="tablist" id="catalog-tabs">
         <button class="tab active" data-tab="privacy" role="tab" aria-selected="true">Gizlilik &amp; ZDR <span class="tab-count" id="count-privacy"></span></button>
+        <button class="tab" data-tab="zdr" role="tab" aria-selected="false">Canlı ZDR &amp; Bölgeler <span class="tab-count" id="count-zdr"></span></button>
         <button class="tab" data-tab="coding" role="tab" aria-selected="false">Kodlama Ajanları <span class="tab-count" id="count-coding"></span></button>
         <button class="tab" data-tab="students" role="tab" aria-selected="false">Öğrenci &amp; Tuzaklar <span class="tab-count" id="count-students"></span></button>
         <button class="tab" data-tab="aggregators" role="tab" aria-selected="false">Çoklu Model Siteleri <span class="tab-count" id="count-aggregators"></span></button>
         <button class="tab" data-tab="apis" role="tab" aria-selected="false">Ücretsiz API &amp; Gateway <span class="tab-count" id="count-apis"></span></button>
+        <button class="tab" data-tab="multimodal" role="tab" aria-selected="false">Cache, Batch &amp; Multimodal <span class="tab-count" id="count-multimodal"></span></button>
         <button class="tab" data-tab="startups" role="tab" aria-selected="false">Startup Kredileri <span class="tab-count" id="count-startups"></span></button>
         <button class="tab" data-tab="local" role="tab" aria-selected="false">Yerel LLM (VRAM) <span class="tab-count" id="count-local"></span></button>
+        <button class="tab" data-tab="hf_local" role="tab" aria-selected="false">HF GGUF &amp; Trendler <span class="tab-count" id="count-hf_local"></span></button>
         <button class="tab" data-tab="openrouter" role="tab" aria-selected="false">Canlı OpenRouter <span class="tab-count" id="count-openrouter"></span></button>
       </div>
 

@@ -99,6 +99,28 @@
       "credit_card_required": false,
       "source_url": "https://build.nvidia.com",
       "checked_at": "2026-12-20"
+    },
+    {
+      "provider": "SambaNova Cloud (Free Tier)",
+      "models": ["Llama 3.3 70B", "DeepSeek / Qwen açık ağırlıklar"],
+      "limits": "Düşük geliştirici hız limiti (model bazlı RPM/RPD, kartsız başlangıç)",
+      "context_length": "128K",
+      "trains_on_data": false,
+      "training_notes": "API verileri varsayılan olarak eğitimde kullanılmaz.",
+      "credit_card_required": false,
+      "source_url": "https://cloud.sambanova.ai/plans/pricing",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "provider": "Hugging Face Inference Providers",
+      "models": ["Yüzlerce açık ağırlıklı LLM, VLM ve embedding"],
+      "limits": "Ücretsiz hesaplara aylık düşük kredi ödeneği (PRO: $2/ay dahil)",
+      "context_length": "Modele bağlı",
+      "trains_on_data": null,
+      "training_notes": "Seçilen alt sağlayıcıya (Fireworks, Together, Novita, HF vb.) bağlıdır.",
+      "credit_card_required": false,
+      "source_url": "https://huggingface.co/docs/inference-providers/pricing",
+      "checked_at": "2026-12-23"
     }
   ]
 }
