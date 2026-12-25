@@ -24,6 +24,7 @@
         <a href="#arbitrage">TR Arbitrajı</a>
         <a href="#explorer">Katalog</a>
         <a href="#playbook">Playbook</a>
+        <a href="#quotes">Alıntılar &amp; İlkeler</a>
         <button type="button" id="theme-toggle" class="btn-outline btn-icon" aria-label="Tema değiştir" title="Karanlık / Aydınlık tema">☀️</button>
         <a class="btn-outline" href="https://github.com/bahattinyunus/ai-fp-radar" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
@@ -45,11 +46,42 @@
       </div>
     </section>
 
+    <!-- Epigraph Quote -->
+    <blockquote class="hero-epigraph">
+      <p>&ldquo;Fiyat ödediğiniz şeydir; değer ise karşılığında aldığınız şeydir.&rdquo;</p>
+      <cite>— <strong>Warren Buffett</strong>, Berkshire Hathaway Hissedar Mektubu (2008)</cite>
+    </blockquote>
+
     <!-- Urgent Deadlines Alert Bar -->
     <section id="urgent-alerts" class="alerts-grid" aria-label="Acil tarihler"></section>
 
     <!-- KPI Strip -->
     <section class="kpi-grid" id="kpi-grid" aria-label="Özet metrikler"></section>
+
+    <!-- Visual Showcase Gallery (Nano Banana) -->
+    <section class="visual-showcase" aria-label="Görsel radar özeti">
+      <a class="visual-card" href="#benchmarks">
+        <img src="assets/pareto-cost-engineering.jpg" alt="F/P, Pareto ve API Maliyet Mühendisliği" loading="lazy" />
+        <div class="visual-caption">
+          <span class="visual-tag">Bölüm 1–2</span>
+          <strong>F/P, Pareto &amp; Maliyet Mühendisliği</strong>
+        </div>
+      </a>
+      <a class="visual-card" href="#arbitrage">
+        <img src="assets/turkey-arbitrage-vault.jpg" alt="Türkiye %20 KDV ve Kur Arbitrajı" loading="lazy" />
+        <div class="visual-caption">
+          <span class="visual-tag">Bölüm 3</span>
+          <strong>Türkiye %20 KDV &amp; Kur Arbitrajı</strong>
+        </div>
+      </a>
+      <a class="visual-card" href="#explorer" data-jump-tab="privacy">
+        <img src="assets/privacy-zdr-shield.jpg" alt="Gizlilik, ZDR ve KVKK Kalkanı" loading="lazy" />
+        <div class="visual-caption">
+          <span class="visual-tag">Gizlilik &amp; KVKK</span>
+          <strong>Gizlilik, ZDR &amp; KVKK Kalkanı</strong>
+        </div>
+      </a>
+    </section>
 
     <!-- Section 1: F/P Benchmark Explorer & Pareto Frontier -->
     <section id="benchmarks" class="panel">
@@ -276,6 +308,31 @@
         </label>
       </div>
       <div id="playbook-result" class="playbook-card"></div>
+    </section>
+
+    <!-- Section 6: Engineering Quotes & Official Source Principles -->
+    <section id="quotes" class="panel">
+      <div class="panel-header">
+        <div>
+          <h2>6. Mühendislik Alıntıları &amp; Resmî Kaynak İlkeleri</h2>
+          <p class="muted">Depodaki F/P formülü, maliyet mühendisliği, gizlilik/ZDR ve yerel çıkarım kararlarının dayandığı doğrulanmış ilkeler ve birincil kaynaklar.</p>
+        </div>
+        <button type="button" id="quote-shuffle" class="btn-ghost">↻ Rastgele Öne Çıkar</button>
+      </div>
+
+      <div class="playbook-controls">
+        <div class="pill-group" id="quote-category-pills" role="tablist" aria-label="Alıntı kategorileri">
+          <button type="button" class="pill active" data-qcat="all" role="tab" aria-selected="true">Tümü</button>
+          <button type="button" class="pill" data-qcat="fp" role="tab" aria-selected="false">F/P &amp; Ekonomi</button>
+          <button type="button" class="pill" data-qcat="cost" role="tab" aria-selected="false">Maliyet Mühendisliği</button>
+          <button type="button" class="pill" data-qcat="privacy" role="tab" aria-selected="false">Gizlilik &amp; KVKK</button>
+          <button type="button" class="pill" data-qcat="local" role="tab" aria-selected="false">Yerel LLM &amp; Sistemler</button>
+          <button type="button" class="pill" data-qcat="official" role="tab" aria-selected="false">Resmî Kaynaklar</button>
+        </div>
+      </div>
+
+      <div id="featured-quote" class="featured-quote"></div>
+      <div id="quotes-grid" class="quotes-grid"></div>
     </section>
   </main>
 

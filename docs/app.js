@@ -58,7 +58,184 @@
     budget: "0",
     profile: "indie",
     privacyStrict: false,
+    quoteCategory: "all",
+    featuredQuoteIndex: 0,
   };
+
+  const QUOTE_CATEGORIES = {
+    fp: { label: "F/P & Ekonomi", badge: "badge-emerald" },
+    cost: { label: "Maliyet Mühendisliği", badge: "badge-cyan" },
+    privacy: { label: "Gizlilik & KVKK", badge: "badge-rose" },
+    local: { label: "Yerel LLM & Sistemler", badge: "badge-violet" },
+    official: { label: "Resmî Kaynaklar", badge: "badge-amber" },
+  };
+
+  const CURATED_QUOTES = [
+    {
+      cat: "fp",
+      text: "Fiyat ödediğiniz şeydir; değer ise karşılığında aldığınız şeydir.",
+      author: "Warren Buffett",
+      source: "Berkshire Hathaway Hissedar Mektubu (2008)",
+      context: "Liste token fiyatı ($/1M) değil, görev başı maliyet ($/task) ve AA Kalite birlikte ölçülür.",
+      url: "https://artificialanalysis.ai/",
+    },
+    {
+      cat: "fp",
+      text: "Bir ölçüt hedef hâline geldiğinde, artık iyi bir ölçüt olmaktan çıkar.",
+      author: "Goodhart Yasası",
+      source: "Charles Goodhart / Marilyn Strathern (1997)",
+      context: "Yalnız en ucuz $/1M token'ı kovalamak, uzun düşünen modellerde faturayı 10× büyütebilir.",
+    },
+    {
+      cat: "fp",
+      text: "Veri olmadan, yalnızca fikri olan başka bir kişisiniz.",
+      author: "W. Edwards Deming",
+      source: "Kalite ve İstatistik İlkesi",
+      context: "Her F/P iddiası canlı snapshot ve testlerle doğrulanır; varsayıma dayalı sıralama yapılmaz.",
+    },
+    {
+      cat: "fp",
+      text: "Ölçemediğiniz şeyi yönetemezsiniz.",
+      author: "Peter Drucker",
+      source: "Yaygın Yönetim İlkesi",
+      context: "Türkiye %20 KDV, banka kartı makası ve başabaş kur hesabı ölçülmeden abonelik seçilmez.",
+      url: "https://www.tcmb.gov.tr/kurlar/today.xml",
+    },
+    {
+      cat: "fp",
+      text: "Ölçüp sayılarla ifade edemediğiniz sürece bilginiz yetersiz ve tatmin edici olmaktan uzaktır.",
+      author: "Lord Kelvin",
+      source: "Popüler Konferanslar (1883)",
+      context: "Arbitraj tablosu ve API simülatörü her senaryoyu TL ve USD cinsinden sayısallaştırır.",
+    },
+    {
+      cat: "fp",
+      text: "Bedava öğle yemeği diye bir şey yoktur.",
+      author: "Milton Friedman",
+      source: "There's No Such Thing as a Free Lunch (1975)",
+      context: "Çoklu model siteleri kullanılmayan kota (breakage) ve ağır kredi çarpanlarıyla finanse edilir.",
+    },
+    {
+      cat: "cost",
+      text: "Erken optimizasyon tüm kötülüklerin köküdür — ancak kritik %3'lük kısımda fırsatlarımızı kaçırmamalıyız.",
+      author: "Donald Knuth",
+      source: "Structured Programming with go to Statements (1974)",
+      context: "Önbellekleme (%90+), %50 Batch API ve oturum-sabit yönlendirme asıl büyük tasarruf kaldıraçlarıdır.",
+    },
+    {
+      cat: "cost",
+      text: "Sadelik, güvenilirliğin ön koşuludur.",
+      author: "Edsger W. Dijkstra",
+      source: "How Do We Tell Truths That Might Hurt? (1975)",
+      context: "Ajanik IDE'lerde kısa ve net görev oturumları, bağlam şişmesini ve gizli API aşımlarını önler.",
+    },
+    {
+      cat: "cost",
+      text: "Bilgisayar bilimindeki her problem, bir soyutlama katmanı daha eklenerek çözülebilir — çok fazla soyutlama katmanı problemi hariç.",
+      author: "David Wheeler",
+      source: "Klasik Bilgisayar Bilimi Özdeyişi",
+      context: "API gateway komisyonları ile self-hosted LiteLLM (%0) arasındaki dengeyi iyi kurun.",
+      url: "https://docs.litellm.ai/",
+    },
+    {
+      cat: "privacy",
+      text: "Bir ürün için ödeme yapmıyorsanız, ürün sizsiniz.",
+      author: "Andrew Lewis",
+      source: "2010",
+      context: "Google AI Studio ücretsiz (AB dışı) ve Mistral Experiment katmanlarında eğitim riski vardır.",
+      url: "https://ai.google.dev/gemini-api/terms",
+    },
+    {
+      cat: "privacy",
+      text: "Güvenlik bir ürün değil, bir süreçtir.",
+      author: "Bruce Schneier",
+      source: "Secrets and Lies (2000)",
+      context: "Sağlayıcı gizlilik maddeleri, ZDR endpoint sayıları ve emeklilik tarihleri haftalık izlenir.",
+      url: "https://openrouter.ai/docs/features/privacy-and-logging",
+    },
+    {
+      cat: "privacy",
+      text: "Tamamen kendiniz yazmadığınız koda güvenemezsiniz.",
+      author: "Ken Thompson",
+      source: "Reflections on Trusting Trust, Turing Ödülü (1984)",
+      context: "Sözleşmesel ZDR beyanları çekirdek kilidi değildir; gri pazar proxy'lerden kesinlikle uzak durun.",
+    },
+    {
+      cat: "privacy",
+      text: "Gizlilik hakkına önem vermemek, saklayacak bir şeyin olmadığı için ifade özgürlüğüne önem vermemek gibidir.",
+      author: "Edward Snowden",
+      source: "2015",
+      context: "KVKK m. 9 kapsamında yurt dışı aktarımda PII maskeleme ve DPA doğrulaması zorunludur.",
+      url: "https://www.kvkk.gov.tr",
+    },
+    {
+      cat: "local",
+      text: "Yazılımı gerçekten ciddiye alan insanlar kendi donanımlarını üretmelidir.",
+      author: "Alan Kay",
+      source: "1982",
+      context: "Tam gizlilik ve sıfır ağ çıkışı için Ollama, llama.cpp ve vLLM ile kendi donanımınızı yönetin.",
+      url: "https://ollama.com/",
+    },
+    {
+      cat: "local",
+      text: "Bir doğru ölçüm, bin uzman görüşüne bedeldir.",
+      author: "Grace Hopper",
+      source: "Yaygın Mühendislik Özdeyişi",
+      context: "GGUF bpw ve KV cache Q8_0 bellek hesabı ile OOM sürprizini önceden önleyin.",
+    },
+    {
+      cat: "local",
+      text: "İşleyen karmaşık bir sistem, istisnasız olarak işleyen basit bir sistemden evrilmiştir.",
+      author: "John Gall (Gall Yasası)",
+      source: "Systemantics (1975)",
+      context: "0 TL stack ile başlayın; gerçek ihtiyaç kanıtlandıkça abonelik ve API katmanlarını büyütün.",
+    },
+    {
+      cat: "local",
+      text: "Tek bir işi iyi yapan ve birbirleriyle metin akışları üzerinden birlikte çalışan programlar yazın.",
+      author: "Doug McIlroy",
+      source: "Unix Felsefesi",
+      context: "ai-fp-radar CLI'nin 15 alt komutu saf stdlib ve --json çıktısıyla otomasyona hazırdır.",
+    },
+    {
+      cat: "official",
+      text: "Anthropic Prompt Caching okuma indirimleri (%90 / 0,025×), asenkron Message Batches (%50 indirim) çarpanıyla üst üste binebilir (best-effort).",
+      author: "Anthropic Resmî Dokümantasyonu",
+      source: "Prompt Caching & Message Batches · checked_at: 2026-12-25",
+      context: "Uzun sistem prompt'ları olan toplu değerlendirme ve özetleme işlerinde bileşik tasarruf sağlar.",
+      url: "https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching",
+    },
+    {
+      cat: "official",
+      text: "Öğrenilmiş yönlendiricilerle MT-Bench üzerinde ~%95 kalite korunumuyla %85'e varan maliyet düşüşü elde edilebilir.",
+      author: "LMSYS RouteLLM Araştırması",
+      source: "github.com/lm-sys/RouteLLM · checked_at: 2026-12-25",
+      context: "Tur ortasında model değiştirmek cache-busting yapar; oturum-sabit yönlendirme tercih edin.",
+      url: "https://github.com/lm-sys/RouteLLM",
+    },
+    {
+      cat: "official",
+      text: "6698 sayılı KVKK m. 9 kapsamında imzalanan Standart Sözleşme, imza tarihinden itibaren 5 iş günü içinde KVK Kurumu'na bildirilmelidir.",
+      author: "KVK Kurumu / 7499 Sayılı Kanun",
+      source: "10 Temmuz 2024 Yönetmelik · checked_at: 2026-12-25",
+      context: "Yabancı LLM API'sine kişisel veri göndermek yurt dışına veri aktarımı sayılır.",
+      url: "https://www.kvkk.gov.tr",
+    },
+    {
+      cat: "official",
+      text: "Bilgiye yapılan yatırım en yüksek faizi öder.",
+      author: "Benjamin Franklin",
+      source: "The Way to Wealth (1758)",
+      context: "TR'ye açık aktif öğrenci indirimlerini kaçırmayın; otomatik yenilenme tarihine alarm kurun.",
+    },
+    {
+      cat: "official",
+      text: "Varsayılan olarak hayatta kal (Default Alive).",
+      author: "Paul Graham",
+      source: "Default Alive or Default Dead? (2015)",
+      context: "Kendi nakdinizi yakmadan önce Cloudflare, Founders Hub ve AWS Activate kredilerini kullanın.",
+    },
+  ];
 
   let lastBenchRows = [];
   let lastArbRows = [];
@@ -1937,6 +2114,46 @@
       renderPlaybook();
     });
 
+    // Visual showcase jump links to specific catalog tabs
+    document.querySelectorAll("[data-jump-tab]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const tab = el.dataset.jumpTab;
+        if (tab && VALID_TABS.has(tab)) {
+          setActiveTab(tab);
+          syncUrlState();
+        }
+      });
+    });
+
+    // Quotes category pills & shuffle
+    const quotePills = document.getElementById("quote-category-pills");
+    if (quotePills) {
+      quotePills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        quotePills.querySelectorAll(".pill").forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-selected", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-selected", "true");
+        state.quoteCategory = btn.dataset.qcat || "all";
+        state.featuredQuoteIndex = 0;
+        renderQuotes();
+      });
+    }
+    const quoteShuffle = document.getElementById("quote-shuffle");
+    if (quoteShuffle) {
+      quoteShuffle.addEventListener("click", () => {
+        const filtered = getFilteredQuotes();
+        if (filtered.length <= 1) return;
+        let next = Math.floor(Math.random() * filtered.length);
+        if (next === state.featuredQuoteIndex) next = (next + 1) % filtered.length;
+        state.featuredQuoteIndex = next;
+        renderQuotes();
+      });
+    }
+
     // Keyboard shortcut '/' -> focus search
     document.addEventListener("keydown", (e) => {
       if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -1949,6 +2166,67 @@
           ? document.getElementById("catalog-search")
           : document.getElementById("bench-search");
       target.focus();
+    });
+  }
+
+  function getFilteredQuotes() {
+    if (state.quoteCategory === "all") return CURATED_QUOTES;
+    return CURATED_QUOTES.filter((q) => q.cat === state.quoteCategory);
+  }
+
+  function renderQuotes() {
+    const featEl = document.getElementById("featured-quote");
+    const gridEl = document.getElementById("quotes-grid");
+    if (!featEl || !gridEl) return;
+
+    const list = getFilteredQuotes();
+    if (!list.length) {
+      featEl.innerHTML = "";
+      gridEl.innerHTML = `<p class="muted">Bu kategoride alıntı bulunamadı.</p>`;
+      return;
+    }
+    const idx = Math.min(Math.max(state.featuredQuoteIndex, 0), list.length - 1);
+    const feat = list[idx];
+    const featCat = QUOTE_CATEGORIES[feat.cat] || { label: feat.cat, badge: "badge-cyan" };
+    featEl.innerHTML = `
+      <div class="quote-card-head">
+        <span class="badge ${featCat.badge}">${esc(featCat.label)}</span>
+        <span class="muted small-note">Öne Çıkan İlke (${idx + 1}/${list.length})</span>
+      </div>
+      <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+      <p class="quote-text">${esc(feat.text)}</p>
+      <div class="quote-meta" style="margin-top:0.6rem;">
+        — <strong>${esc(feat.author)}</strong> · ${esc(feat.source)}
+        ${feat.url ? `<a class="src-link" href="${esc(feat.url)}" target="_blank" rel="noopener">Resmî kaynak ↗</a>` : ""}
+      </div>
+      <p class="quote-context" style="margin-top:0.65rem;"><strong>ai-fp-radar karşılığı:</strong> ${esc(feat.context)}</p>
+    `;
+
+    gridEl.innerHTML = list
+      .map((q, i) => {
+        const cat = QUOTE_CATEGORIES[q.cat] || { label: q.cat, badge: "badge-cyan" };
+        return `
+          <article class="quote-card"${i === idx ? ' style="border-color: var(--emerald);"' : ""}>
+            <div class="quote-card-head">
+              <span class="badge ${cat.badge}">${esc(cat.label)}</span>
+            </div>
+            <p class="quote-text">&ldquo;${esc(q.text)}&rdquo;</p>
+            <div class="quote-meta">— <strong>${esc(q.author)}</strong> · ${esc(q.source)}</div>
+            <p class="quote-context">${esc(q.context)}</p>
+            <div class="quote-footer">
+              ${q.url ? `<a class="src-link" style="margin-left:0;" href="${esc(q.url)}" target="_blank" rel="noopener">Resmî kaynak ↗</a>` : `<span></span>`}
+              <button type="button" class="btn-copy" data-feat-idx="${i}">Öne çıkar</button>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    gridEl.querySelectorAll("[data-feat-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.featuredQuoteIndex = Number(btn.dataset.featIdx) || 0;
+        renderQuotes();
+      });
     });
   }
 
@@ -2012,6 +2290,7 @@
       renderArbitrage();
       setActiveTab(state.activeTab);
       renderPlaybook();
+      renderQuotes();
     } catch (err) {
       document.body.innerHTML = `<main class="container" style="padding:3rem 0;"><h1>Veri Yükleme Hatası</h1><p>${esc(err.message)}</p></main>`;
     }

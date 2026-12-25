@@ -8,6 +8,9 @@
 [![Update AI F/P Radar](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/update-radar.yml/badge.svg)](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/update-radar.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
 
+> *"Fiyat ödediğiniz şeydir; değer ise karşılığında aldığınız şeydir."*  
+> — **Warren Buffett**, Berkshire Hathaway Hissedar Mektubu (2008)
+
 Geliştiriciler, araştırmacılar, öğrenciler ve teknik liderler için yapay zekâ aboneliklerini, çoklu model toplayıcılarını, kodlama ajanlarını, **API maliyet mühendisliğini (Prompt Caching, Batch API, Model Routing)**, **Türkiye kanal arbitrajını (`%20 KDV` + kur makası + başabaş kur)**, **veri gizliliği / ZDR gerçeklerini ve KVKK uyumunu**, **öğrenci indirimlerini**, **startup kredilerini** ve **yerel çıkarım (Local LLM / GGUF / VRAM)** mühendisliğini tek çatıda toplayan açık kaynak F/P karar destek rehberi ve otomasyon deposu.
 
 > **Son Doğrulama:** 23 Aralık 2026 | **Resmî TCMB Kuru:** 1 USD = 51,4670 TL (`51,47`, Bülten `2026/241`, 22 Aralık 2026) | **TR KDV:** `%20`  
@@ -57,11 +60,21 @@ Geliştiriciler, araştırmacılar, öğrenciler ve teknik liderler için yapay 
 11. [Yerel Çıkarım (Local LLM) Mühendisliği: GGUF, VRAM & KV Cache Formülü](#11-yerel-çıkarım-local-llm-mühendisliği-gguf-vram--kv-cache-formülü)
 12. [Bütçe, Profil & Gizlilik Düzeyine Göre Harcama Playbook'u](#12-bütçe-profil--gizlilik-düzeyine-göre-harcama-playbooku)
 13. [Kurulum, Geliştirici CLI, İnteraktif Pano & Otomasyon Mimarisi](#13-kurulum-geliştirici-cli-i̇nteraktif-pano--otomasyon-mimarisi)
-14. [Sık Sorulan Sorular (SSS)](#14-sık-sorulan-sorular-sss)
+14. [Alıntılar Antolojisi & Resmî Kaynakça İndeksi](#14-alıntılar-antolojisi--resmî-kaynakça-i̇ndeksi)
+15. [Sık Sorulan Sorular (SSS)](#15-sık-sorulan-sorular-sss)
 
 ---
 
 ## 1. Neden Token Fiyatı Yanıltır? (F/P Formülü, Pareto Sınırı & Canlı Benchmark)
+
+> *"Bir ölçüt hedef hâline geldiğinde, artık iyi bir ölçüt olmaktan çıkar."*  
+> — **Goodhart Yasası** (Charles Goodhart / Marilyn Strathern formülasyonu, 1997)
+>
+> *"Veri olmadan, yalnızca fikri olan başka bir kişisiniz."*  
+> — **W. Edwards Deming**
+
+> [!IMPORTANT]
+> Token başına liste fiyatı (`$/1M`) tek başına bir modelin ucuz ya da F/P lideri olduğunu **göstermez**. Akıl yürütme token'ları sebebiyle aynı liste fiyatlı iki model arasında **4× – 10,7× görev maliyeti farkı** oluşabilir. Karar verirken [Artificial Analysis](https://artificialanalysis.ai/) (`checked_at: 2026-12-23`) **AA Kalite Endeksi** ve **Görev Başına Maliyet (`$/task`)** verisini birlikte değerlendirin.
 
 Bir modelin `$/1M token` liste fiyatı, **gerçek görev faturasını tek başına açıklamaz**. Akıl yürütme (reasoning) modelleri aynı zorlukta bir problemi çözerken birbirinden tamamen farklı miktarda gizli/açık düşünme token'ı üretebilir:
 
@@ -107,6 +120,17 @@ Kaynaklar: [Artificial Analysis](https://artificialanalysis.ai/), [DeepSeek Pric
 ---
 
 ## 2. API Maliyet Mühendisliği: Prompt Caching, %50 Batch API & Model Routing
+
+<p align="center">
+  <img src="assets/pareto-cost-engineering.jpg" alt="API Maliyet Mühendisliği: Prompt Caching, Batch Pipelines ve Model Routing" width="100%" />
+</p>
+<p align="center"><em>Görsel: Nano Banana — Prompt Caching, Batch API &amp; Model Routing akışı</em></p>
+
+> *"Erken optimizasyon tüm kötülüklerin köküdür — ancak kritik %3'lük kısımda fırsatlarımızı kaçırmamalıyız."*  
+> — **Donald Knuth**, *Structured Programming with go to Statements* (1974)
+
+> [!TIP]
+> **Resmî Doküman Bulgusu (`checked_at: 2026-12-25`):** [Anthropic Prompt Caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching) dokümantasyonu cache okuma indirimlerinin **%90'a** (seçili modellerde `0,025×`) ulaştığını ve **Message Batches (%50 indirim)** çarpanıyla üst üste binebildiğini (*best-effort*) doğrular. Açık kaynak [LMSYS RouteLLM](https://github.com/lm-sys/RouteLLM) araştırması ise MT-Bench üzerinde **~%95 kalite korunumuyla %85'e varan maliyet düşüşü** raporlar.
 
 Üretim ortamında API faturasını düşürmenin üç kaldıraç noktası vardır: **önbellekleme (caching)**, **asenkron toplu işleme (batch)** ve **kademeli yönlendirme (routing)**.
 
@@ -170,6 +194,20 @@ flowchart LR
 
 ## 3. Doğrudan Abonelikler, Türkiye %20 KDV + Kur Makası & Başabaş Kur Arbitrajı
 
+<p align="center">
+  <img src="assets/turkey-arbitrage-vault.jpg" alt="Türkiye Kanal Arbitrajı ve Başabaş Kur Dengesi" width="100%" />
+</p>
+<p align="center"><em>Görsel: Nano Banana — Yerel TL Mağaza vs. Küresel USD Kanal Dengesi</em></p>
+
+> *"Ölçemediğiniz şeyi yönetemezsiniz."*  
+> — **Peter Drucker** (yaygın yönetim ilkesi)
+>
+> *"Ölçüp sayılarla ifade edemediğiniz sürece bilginiz yetersiz ve tatmin edici olmaktan uzaktır."*  
+> — **Lord Kelvin** (1883)
+
+> [!NOTE]
+> Resmî referans döviz kuru olarak [TCMB Gösterge Niteliğindeki Kurlar (`today.xml`)](https://www.tcmb.gov.tr/kurlar/today.xml) (`checked_at: 2026-12-23`, Bülten `2026/241`) kullanılır. Web üzerinden USD ödeme yaparken **`%20 KDV` + kredi kartı döviz makasını** hesaba katmadan yerel TL mağaza fiyatlarıyla kıyaslama yapmayın.
+
 Türkiye'de bir yapay zekâ aboneliğinin gerçek maliyeti üç katmandan oluşur:
 
 1. **%20 Katma Değer Vergisi (KDV):** Yurt dışı dijital aboneliklerde tüketici fiyatına uygulanır.
@@ -208,6 +246,9 @@ Kaynaklar: [Anthropic Pricing](https://www.anthropic.com/pricing), [OpenAI Prici
 
 ## 4. Çoklu Model Siteleri ($5–$30) — İş Modeli & Şeffaflık Karşılaştırması
 
+> *"Bedava öğle yemeği diye bir şey yoktur."*  
+> — **Milton Friedman**, *There's No Such Thing as a Free Lunch* (1975)
+
 Resmî çoklu model siteleri çoğunlukla veri satarak değil şu dört ekonomik mekanizma ile kâr eder:
 1. **Kullanılmayan kota (*breakage*):** Pasif aboneler, yoğun kullanıcıları sübvanse eder.
 2. **Puan/kredi çarpanları:** Ağır akıl yürütme ve video modelleri yüksek kredi tüketir.
@@ -229,6 +270,12 @@ Resmî çoklu model siteleri çoğunlukla veri satarak değil şu dört ekonomik
 ---
 
 ## 5. Kodlama Ajanları, IDE'ler & Çin Merkezli Coding Plan'leri
+
+> *"Sadelik, güvenilirliğin ön koşuludur."*  
+> — **Edsger W. Dijkstra**, *How Do We Tell Truths That Might Hurt?* (1975)
+
+> [!WARNING]
+> Ajanik IDE'lerde kontrolsüz bağlam şişmesi ve "havuza dahil olmayan 3. parti modeller" (ör. [Grok Build / xAI](https://x.ai) üzerinde Claude/GPT/Gemini API aşımı, `checked_at: 2026-12-23`) tek bir uzun oturumda aylık abonelik bedelini aşabilir. Küçük/sabit hedefli oturumlar kullanın.
 
 ### 5.1 Küresel Kodlama Ajanları & IDE'ler
 
@@ -256,6 +303,9 @@ Resmî çoklu model siteleri çoğunlukla veri satarak değil şu dört ekonomik
 
 ## 6. API Router / Gateway'ler & Açık Ağırlık Hostları
 
+> *"Bilgisayar bilimindeki her problem, bir soyutlama katmanı daha eklenerek çözülebilir — çok fazla soyutlama katmanı problemi hariç."*  
+> — **David Wheeler**
+
 ### 6.1 API Gateway'ler
 
 | Gateway | Kredi Komisyonu | BYOK Ücreti | ZDR / Gizlilik Desteği | Öne Çıkan Özellik |
@@ -278,6 +328,12 @@ Resmî çoklu model siteleri çoğunlukla veri satarak değil şu dört ekonomik
 
 ## 7. Ücretsiz Kalıcı API Katmanları
 
+> *"Bir ürün için ödeme yapmıyorsanız, ürün sizsiniz."*  
+> — **Andrew Lewis** (2010)
+
+> [!CAUTION]
+> [Google AI Studio](https://ai.google.dev/gemini-api/terms) ücretsiz katmanı (AB/AEA/UK dışı) ve [Mistral Experiment](https://mistral.ai/technology/#pricing) ücretsiz katmanı verilerinizi model eğitiminde kullanabilir (`checked_at: 2026-12-23`). Yalnızca sentetik test ve öğrenme verisi gönderin.
+
 Kredi kartı gerektirmeyen prototip ve öğrenme amaçlı kalıcı ücretsiz katmanlar ([`data/free_apis.json`](data/free_apis.json)):
 
 | Sağlayıcı | Örnek Modeller | Limitler | Bağlam | Eğitim? | Kart? | Kaynak |
@@ -296,7 +352,22 @@ Kredi kartı gerektirmeyen prototip ve öğrenme amaçlı kalıcı ücretsiz kat
 
 ## 8. Gizlilik, Veri Toplama, ZDR Gerçekleri, Kurumsal Bulut & KVKK Uyumluluğu
 
-> **Altın Gizlilik Kuralı:** Müşteri verisi, şirket içi gizli kod, savunma/sağlık verisi veya kimlik bilgilerini ücretsiz API katmanlarına, gri pazar proxy'lere ve varsayılan yönlendirici ayarlarına **asla göndermeyin**.
+<p align="center">
+  <img src="assets/privacy-zdr-shield.jpg" alt="Zero Data Retention (ZDR), Gizlilik Kalkanı ve KVKK Uyumluluğu" width="100%" />
+</p>
+<p align="center"><em>Görsel: Nano Banana — ZDR ve KVKK Gizlilik Kalkanı</em></p>
+
+> *"Güvenlik bir ürün değil, bir süreçtir."*  
+> — **Bruce Schneier**, *Secrets and Lies* (2000)
+>
+> *"Tamamen kendiniz yazmadığınız koda güvenemezsiniz."*  
+> — **Ken Thompson**, *Reflections on Trusting Trust* (ACM Turing Ödülü Konuşması, 1984)
+>
+> *"Gizlilik hakkına önem vermemek, saklayacak bir şeyin olmadığı için ifade özgürlüğüne önem vermemek gibidir."*  
+> — **Edward Snowden** (2015)
+
+> [!CAUTION]
+> **Altın Gizlilik Kuralı:** Müşteri verisi, şirket içi gizli kod, savunma/sağlık verisi veya kimlik bilgilerini ücretsiz API katmanlarına, gri pazar proxy'lere ve varsayılan yönlendirici ayarlarına **asla göndermeyin**. Kurumsal uyum için [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html), [Vertex AI Data Governance](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance), [Azure OpenAI Abuse Monitoring](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/abuse-monitoring) ve [KVK Kurumu](https://www.kvkk.gov.tr) (`6698 sayılı KVKK m. 9`, `checked_at: 2026-12-23`) dokümanlarını doğrudan doğrulayın.
 
 ### 8.1 Hizmet Bazlı Gizlilik & ZDR Matrisi
 
@@ -339,6 +410,9 @@ Bulut tabanlı yabancı bir LLM API'sine kişisel veri göndermek (veya yurt dı
 
 ## 9. Öğrenci İndirimleri, Doğrulama İpuçları & Kapanan Tuzaklar
 
+> *"Bilgiye yapılan yatırım en yüksek faizi öder."*  
+> — **Benjamin Franklin**, *The Way to Wealth* (1758)
+
 ### 9.1 Aktif Öğrenci Fırsatları (20 Aralık 2026)
 
 | Program | Teklif | Normal Değer | TR Uygun? | Doğrulama | Son Tarih |
@@ -374,6 +448,9 @@ Bulut tabanlı yabancı bir LLM API'sine kişisel veri göndermek (veya yurt dı
 
 ## 10. Startup Kredi Havuzu & Başvuru Sırası
 
+> *"Varsayılan olarak hayatta kal (Default Alive)."*  
+> — **Paul Graham**, *Default Alive or Default Dead?* (2015)
+
 | Program | Maks. Kredi | Özet & Uygunluk |
 | :--- | :---: | :--- |
 | **[Google for Startups Cloud](https://cloud.google.com/startup)** | **`$350.000`** | Standart `$200K` · AI Track `$350K` (`<2 yıl`, `<$5M` yatırım) |
@@ -391,6 +468,12 @@ Bulut tabanlı yabancı bir LLM API'sine kişisel veri göndermek (veya yurt dı
 ---
 
 ## 11. Yerel Çıkarım (Local LLM) Mühendisliği: GGUF, VRAM & KV Cache Formülü
+
+> *"Yazılımı gerçekten ciddiye alan insanlar kendi donanımlarını üretmelidir."*  
+> — **Alan Kay** (1982)
+>
+> *"Bir doğru ölçüm, bin uzman görüşüne bedeldir."*  
+> — **Grace Hopper**
 
 Tam gizlilik, sıfır ağ çıkışı ve sabit sıfır token faturası için yerel çıkarım hesapları iki ayrı bellek havuzuna bölünür: **Model Ağırlıkları** ve **Dinamik KV Cache**.
 
@@ -447,6 +530,9 @@ llama-server -m model-Q4_K_M.gguf -c 32768 --cache-type-k q8_0 --cache-type-v q8
 
 ## 12. Bütçe, Profil & Gizlilik Düzeyine Göre Harcama Playbook'u
 
+> *"İşleyen karmaşık bir sistem, istisnasız olarak işleyen basit bir sistemden evrilmiştir."*  
+> — **John Gall** (Gall Yasası), *Systemantics* (1975)
+
 | Bütçe | Standart Geliştirici Stack | Sıkı Gizlilik / ZDR Modu |
 | :--- | :--- | :--- |
 | **0 TL** | Google AI Plus TR (31 Ara öncesi) + GitHub Copilot Student + JetBrains + Groq/Cerebras/AI Studio | Yalnız yerel **Ollama** (`qwen3.5:9b` / `devstral-small-2:24b`) + Copilot Student (eğitimden muaf) |
@@ -459,6 +545,9 @@ llama-server -m model-Q4_K_M.gguf -c 32768 --cache-type-k q8_0 --cache-type-v q8
 ---
 
 ## 13. Kurulum, Geliştirici CLI, İnteraktif Pano & Otomasyon Mimarisi
+
+> *"Tek bir işi iyi yapan ve birbirleriyle metin akışları üzerinden birlikte çalışan programlar yazın."*  
+> — **Doug McIlroy** (Unix Felsefesi)
 
 <p align="center">
   <img src="assets/fp-architecture.svg" alt="ai-fp-radar Veri ve Otomasyon Mimarisi" width="100%" />
@@ -542,8 +631,11 @@ ai-fp-radar/
 ├── pyproject.toml                  # Saf stdlib Python paket tanımı (`ai-fp-radar` CLI)
 ├── LICENSE                         # MIT Lisansı
 ├── assets/
-│   ├── hero-banner.svg
-│   └── fp-architecture.svg
+│   ├── hero-banner.svg             # Kapak vektör banner
+│   ├── fp-architecture.svg         # Veri ve otomasyon mimarisi diyagramı
+│   ├── pareto-cost-engineering.jpg # Nano Banana: Caching, Batch & Routing
+│   ├── turkey-arbitrage-vault.jpg  # Nano Banana: Türkiye %20 KDV & kur dengesi
+│   └── privacy-zdr-shield.jpg      # Nano Banana: ZDR & KVKK gizlilik kalkanı
 ├── docs/                           # GitHub Pages interaktif dashboard
 │   ├── .nojekyll
 │   ├── index.html
@@ -597,7 +689,55 @@ ai-fp-radar/
 
 ---
 
-## 14. Sık Sorulan Sorular (SSS)
+## 14. Alıntılar Antolojisi & Resmî Kaynakça İndeksi
+
+Depodaki tüm karar kurallarını ve hesaplamaları şekillendiren seçkin ilkeler ile birincil resmî dokümanlar (`checked_at: 2026-12-25` itibarıyla doğrulanmış URL indeksi):
+
+### Seçkin Mühendislik, Ekonomi ve Gizlilik İlkeleri
+
+| Kategori | Alıntı | Kaynak / Yazar | Repodaki Karşılığı |
+| :--- | :--- | :--- | :--- |
+| **F/P & Ekonomi** | *"Fiyat ödediğiniz şeydir; değer ise karşılığında aldığınız şeydir."* | Warren Buffett (2008) | `$/1M` yerine `$/task` + AA Kalite |
+| **F/P & Ekonomi** | *"Bir ölçüt hedef hâline geldiğinde, artık iyi bir ölçüt olmaktan çıkar."* | Goodhart Yasası (1997) | Liste fiyatı tuzağına karşı Pareto sınırı |
+| **F/P & Ekonomi** | *"Veri olmadan, yalnızca fikri olan başka bir kişisiniz."* | W. Edwards Deming | Canlı JSON snapshot + birim testler |
+| **F/P & Ekonomi** | *"Ölçemediğiniz şeyi yönetemezsiniz."* | Peter Drucker (yaygın atıf) | Başabaş kur ve `%20 KDV` hesabı |
+| **F/P & Ekonomi** | *"Ölçüp sayılarla ifade edemediğiniz sürece bilginiz yetersizdir."* | Lord Kelvin (1883) | `fp_cli.py estimate` & `arbitrage` |
+| **F/P & Ekonomi** | *"Bedava öğle yemeği diye bir şey yoktur."* | Milton Friedman (1975) | Toplayıcılarda breakage & çarpan ekonomisi |
+| **Maliyet Mühendisliği** | *"Erken optimizasyon tüm kötülüklerin köküdür — ancak kritik %3'te fırsatları kaçırmamalıyız."* | Donald Knuth (1974) | Prompt Caching + Batch %50 + Session-sticky routing |
+| **Maliyet Mühendisliği** | *"Sadelik, güvenilirliğin ön koşuludur."* | Edsger W. Dijkstra (1975) | Kontrolsüz ajan bağlam şişmesini önleme |
+| **Maliyet Mühendisliği** | *"Her problem bir soyutlama katmanı daha eklenerek çözülebilir — çok fazla soyutlama hariç."* | David Wheeler | Gateway komisyonu vs. self-hosted LiteLLM |
+| **Gizlilik & KVKK** | *"Bir ürün için ödeme yapmıyorsanız, ürün sizsiniz."* | Andrew Lewis (2010) | Ücretsiz API katmanlarında veri eğitimi riski |
+| **Gizlilik & KVKK** | *"Güvenlik bir ürün değil, bir süreçtir."* | Bruce Schneier (2000) | Sürekli `zdr_endpoints.json` & politika denetimi |
+| **Gizlilik & KVKK** | *"Tamamen kendiniz yazmadığınız koda güvenemezsiniz."* | Ken Thompson (1984) | Sözleşmesel ZDR vs. yerel çıkarım; gri pazar yasağı |
+| **Gizlilik & KVKK** | *"Gizlilik hakkına önem vermemek, saklayacak bir şeyin olmadığı için ifade özgürlüğüne önem vermemek gibidir."* | Edward Snowden (2015) | PII maskeleme ve KVKK m. 9 uyumu |
+| **Yerel LLM & Sistemler** | *"Yazılımı gerçekten ciddiye alan insanlar kendi donanımlarını üretmelidir."* | Alan Kay (1982) | Ollama / `llama.cpp` / vLLM ile tam veri egemenliği |
+| **Yerel LLM & Sistemler** | *"Bir doğru ölçüm, bin uzman görüşüne bedeldir."* | Grace Hopper | GGUF `bpw` + KV cache `Q8_0` VRAM hesabı |
+| **Yerel LLM & Sistemler** | *"İşleyen karmaşık bir sistem, istisnasız olarak işleyen basit bir sistemden evrilmiştir."* | John Gall (1975) | 0 TL'den `$100+`'a kademeli Harcama Playbook'u |
+| **Yerel LLM & Sistemler** | *"Tek bir işi iyi yapan ve metin akışlarıyla birlikte çalışan programlar yazın."* | Doug McIlroy | Saf stdlib, `--json` çıktılı 15 alt komutlu CLI |
+| **Kariyer & Büyüme** | *"Bilgiye yapılan yatırım en yüksek faizi öder."* | Benjamin Franklin (1758) | Öğrenci indirimleri & doğrulama rehberi |
+| **Kariyer & Büyüme** | *"Varsayılan olarak hayatta kal (Default Alive)."* | Paul Graham (2015) | API faturası yakmadan startup kredisi stratejisi |
+
+### Resmî Kaynakça İndeksi
+
+| Alan | Resmî Kaynak | Kullanım / Doğrulanan Kapsam | `checked_at` |
+| :--- | :--- | :--- | :---: |
+| **Benchmark & Kalite** | [Artificial Analysis](https://artificialanalysis.ai/) | AA Kalite Endeksi & `$/task` metodolojisi | `2026-12-23` |
+| **API Caching & Batch** | [Anthropic Prompt Caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching) | `%90` / `0,025×` cache okuma, TTL & Batch birleşimi | `2026-12-25` |
+| **API Caching & Batch** | [OpenAI Prompt Caching](https://platform.openai.com/docs/guides/prompt-caching) | Prefix cache & Batch `%50` kuralları | `2026-12-25` |
+| **API Caching & Batch** | [Google Gemini Caching](https://ai.google.dev/gemini-api/docs/caching) | Implicit/explicit context caching | `2026-12-25` |
+| **Model Routing** | [LMSYS RouteLLM](https://github.com/lm-sys/RouteLLM) | Ucuz→sınır yönlendirme kalite/maliyet bulguları | `2026-12-25` |
+| **Resmî Döviz Kuru** | [TCMB `today.xml`](https://www.tcmb.gov.tr/kurlar/today.xml) | Resmî USD/EUR/GBP döviz satış kurları | `2026-12-23` |
+| **Fiyat & ZDR Verisi** | [OpenRouter Models & ZDR](https://openrouter.ai/docs/features/privacy-and-logging) | Model kataloğu, ZDR uç noktaları & CSAM istisnası | `2026-12-23` |
+| **Çoklu Sağlayıcı** | [`models.dev`](https://models.dev/api.json) · [LiteLLM](https://github.com/BerriAI/litellm) | 330+ sağlayıcı, cache/batch/multimodal/emeklilik | `2026-12-23` |
+| **Kurumsal ZDR** | [AWS Bedrock Data Protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html) | Native `Data Retention Mode: none` | `2026-12-23` |
+| **Kurumsal ZDR** | [Vertex AI Data Governance](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) | `disableCache: true`, AUP log & Grounding | `2026-12-23` |
+| **Kurumsal ZDR** | [Azure OpenAI Abuse Monitoring](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/abuse-monitoring) | `Modified Abuse Monitoring` & 30 gün varsayılan | `2026-12-23` |
+| **KVKK Mevzuatı** | [KVK Kurumu](https://www.kvkk.gov.tr) | 6698 sayılı Kanun m. 9 & 5 iş günü bildirimi | `2026-12-25` |
+| **Yerel Çıkarım** | [Ollama](https://ollama.com/) · [llama.cpp](https://github.com/ggml-org/llama.cpp) · [Hugging Face](https://huggingface.co/models) | GGUF kuantizasyonu, KV cache `q8_0` & trendler | `2026-12-23` |
+
+---
+
+## 15. Sık Sorulan Sorular (SSS)
 
 1. **App Store neden Claude Pro'da ucuzken Claude Max'te pahalı?**  
    App Store TL fiyatları yerel kademelere sabitlenir. `Claude Pro` (`₺999,99`) için başabaş kur `₺41,67`'dir; kur bunun üzerindeyken App Store ucuzdur. `Claude Max` (`₺6.999,99`) için başabaş kur `₺58,33`'tür; `51,42` kurda Web (`~₺6.170`) daha ucuzdur.

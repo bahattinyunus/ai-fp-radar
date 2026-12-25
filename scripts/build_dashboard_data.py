@@ -271,8 +271,9 @@ def main() -> None:
     )
     if ASSETS_DIR.exists():
         DOCS_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
-        for asset in ASSETS_DIR.glob("*.svg"):
-            shutil.copy2(asset, DOCS_ASSETS_DIR / asset.name)
+        for pattern in ("*.svg", "*.png", "*.webp", "*.jpg"):
+            for asset in ASSETS_DIR.glob(pattern):
+                shutil.copy2(asset, DOCS_ASSETS_DIR / asset.name)
     size_kb = BUNDLE_JS_PATH.stat().st_size / 1024
     print(
         f"Dashboard paketi oluşturuldu: {BUNDLE_JSON_PATH} ve {BUNDLE_JS_PATH} "
