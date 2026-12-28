@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T10:10:09.046097+00:00",
+  "updated_at": "2026-12-28T06:21:37.391261+00:00",
   "source_url": "https://openrouter.ai/api/v1/providers",
   "total_providers": 137,
-  "zdr_capable_providers": 68,
+  "zdr_capable_providers": 67,
   "by_jurisdiction_group": {
-    "US": 89,
+    "US": 91,
     "EU/EEA": 11,
-    "Other/Unknown": 30,
+    "Other/Unknown": 28,
     "CN": 7
   },
   "providers": [
@@ -19,8 +19,8 @@
       "privacy_policy_url": "https://deepinfra.com/privacy",
       "terms_of_service_url": "https://deepinfra.com/terms",
       "status_page_url": "https://status.deepinfra.com/",
-      "zdr_endpoint_count": 172,
-      "zdr_models_count": 103
+      "zdr_endpoint_count": 173,
+      "zdr_models_count": 104
     },
     {
       "name": "OpenAI",
@@ -35,6 +35,18 @@
       "zdr_models_count": 40
     },
     {
+      "name": "Azure",
+      "slug": "azure",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/MCA",
+      "terms_of_service_url": "https://learn.microsoft.com/en-us/legal/ai-code-of-conduct",
+      "status_page_url": "https://status.azure.com/",
+      "zdr_endpoint_count": 72,
+      "zdr_models_count": 72
+    },
+    {
       "name": "Google",
       "slug": "google-vertex",
       "headquarters": "US",
@@ -45,18 +57,6 @@
       "status_page_url": "https://status.cloud.google.com/products/sdXM79fz1FS6ekNpu37K/history",
       "zdr_endpoint_count": 72,
       "zdr_models_count": 50
-    },
-    {
-      "name": "Azure",
-      "slug": "azure",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/MCA",
-      "terms_of_service_url": "https://learn.microsoft.com/en-us/legal/ai-code-of-conduct",
-      "status_page_url": "https://status.azure.com/",
-      "zdr_endpoint_count": 68,
-      "zdr_models_count": 68
     },
     {
       "name": "Amazon Bedrock",
@@ -79,7 +79,7 @@
       "privacy_policy_url": "https://fireworks.ai/privacy-policy",
       "terms_of_service_url": "https://fireworks.ai/terms-of-service",
       "status_page_url": "https://status.fireworks.ai/",
-      "zdr_endpoint_count": 52,
+      "zdr_endpoint_count": 51,
       "zdr_models_count": 17
     },
     {
@@ -91,8 +91,8 @@
       "privacy_policy_url": "https://www.parasail.io/legal/privacy-policy",
       "terms_of_service_url": "https://parasail.io/legal/terms-of-service",
       "status_page_url": null,
-      "zdr_endpoint_count": 50,
-      "zdr_models_count": 43
+      "zdr_endpoint_count": 51,
+      "zdr_models_count": 44
     },
     {
       "name": "PrimeIntellect",
@@ -103,20 +103,8 @@
       "privacy_policy_url": "https://www.primeintellect.ai/privacy-policy",
       "terms_of_service_url": "https://www.primeintellect.ai/terms-of-service",
       "status_page_url": null,
-      "zdr_endpoint_count": 38,
-      "zdr_models_count": 26
-    },
-    {
-      "name": "InferenceNet",
-      "slug": "inference-net",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://inference.net/privacy-policy",
-      "terms_of_service_url": "https://inference.net/terms-of-service",
-      "status_page_url": "https://status.inference.net",
-      "zdr_endpoint_count": 36,
-      "zdr_models_count": 16
+      "zdr_endpoint_count": 40,
+      "zdr_models_count": 28
     },
     {
       "name": "BaseTen",
@@ -139,8 +127,20 @@
       "privacy_policy_url": "https://www.together.ai/privacy",
       "terms_of_service_url": "https://www.together.ai/terms-of-service",
       "status_page_url": "https://status.together.ai/",
-      "zdr_endpoint_count": 33,
-      "zdr_models_count": 23
+      "zdr_endpoint_count": 34,
+      "zdr_models_count": 22
+    },
+    {
+      "name": "InferenceNet",
+      "slug": "inference-net",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://inference.net/privacy-policy",
+      "terms_of_service_url": "https://inference.net/terms-of-service",
+      "status_page_url": "https://status.inference.net",
+      "zdr_endpoint_count": 30,
+      "zdr_models_count": 12
     },
     {
       "name": "Mistral",
@@ -153,6 +153,18 @@
       "status_page_url": "https://status.mistral.ai/",
       "zdr_endpoint_count": 27,
       "zdr_models_count": 25
+    },
+    {
+      "name": "Wafer",
+      "slug": "wafer",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://www.wafer.ai/privacy-policy",
+      "terms_of_service_url": "https://www.wafer.ai/terms",
+      "status_page_url": null,
+      "zdr_endpoint_count": 26,
+      "zdr_models_count": 14
     },
     {
       "name": "Cohere",
@@ -181,18 +193,6 @@
       "zdr_models_count": 24
     },
     {
-      "name": "Wafer",
-      "slug": "wafer",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://www.wafer.ai/privacy-policy",
-      "terms_of_service_url": "https://www.wafer.ai/terms",
-      "status_page_url": null,
-      "zdr_endpoint_count": 23,
-      "zdr_models_count": 12
-    },
-    {
       "name": "Inworld",
       "slug": "inworld",
       "headquarters": "US",
@@ -203,8 +203,8 @@
       "privacy_policy_url": "https://inworld.ai/privacy",
       "terms_of_service_url": "https://inworld.ai/terms",
       "status_page_url": null,
-      "zdr_endpoint_count": 21,
-      "zdr_models_count": 21
+      "zdr_endpoint_count": 18,
+      "zdr_models_count": 18
     },
     {
       "name": "Modal",
@@ -219,14 +219,14 @@
       "zdr_models_count": 16
     },
     {
-      "name": "Perplexity",
-      "slug": "perplexity",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
+      "name": "ElevenLabs",
+      "slug": "elevenlabs",
+      "headquarters": "GB",
+      "jurisdiction_group": "EU/EEA",
       "datacenters": [],
-      "privacy_policy_url": "https://www.perplexity.ai/hub/legal/privacy-policy",
-      "terms_of_service_url": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
-      "status_page_url": "https://status.perplexity.ai/",
+      "privacy_policy_url": "https://elevenlabs.io/privacy-policy",
+      "terms_of_service_url": "https://elevenlabs.io/terms-of-use",
+      "status_page_url": "https://status.elevenlabs.io",
       "zdr_endpoint_count": 16,
       "zdr_models_count": 16
     },
@@ -255,28 +255,30 @@
       "zdr_models_count": 15
     },
     {
-      "name": "ElevenLabs",
-      "slug": "elevenlabs",
-      "headquarters": "GB",
-      "jurisdiction_group": "EU/EEA",
+      "name": "Perplexity",
+      "slug": "perplexity",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
       "datacenters": [],
-      "privacy_policy_url": "https://elevenlabs.io/privacy-policy",
-      "terms_of_service_url": "https://elevenlabs.io/terms-of-use",
-      "status_page_url": "https://status.elevenlabs.io",
+      "privacy_policy_url": "https://www.perplexity.ai/hub/legal/privacy-policy",
+      "terms_of_service_url": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+      "status_page_url": "https://status.perplexity.ai/",
       "zdr_endpoint_count": 15,
       "zdr_models_count": 15
     },
     {
-      "name": "Nebius",
-      "slug": "nebius",
-      "headquarters": "NL",
-      "jurisdiction_group": "EU/EEA",
-      "datacenters": [],
-      "privacy_policy_url": "https://docs.nebius.com/legal/studio/privacy/",
-      "terms_of_service_url": "https://docs.nebius.com/legal/studio/terms-of-use/",
-      "status_page_url": null,
-      "zdr_endpoint_count": 15,
-      "zdr_models_count": 15
+      "name": "Featherless",
+      "slug": "featherless",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [
+        "US"
+      ],
+      "privacy_policy_url": "https://featherless.ai/privacy",
+      "terms_of_service_url": "https://featherless.ai/terms",
+      "status_page_url": "https://featherless.ai/status",
+      "zdr_endpoint_count": 14,
+      "zdr_models_count": 14
     },
     {
       "name": "Doubleword",
@@ -308,46 +310,8 @@
       "privacy_policy_url": "https://doubleword.ai/privacy",
       "terms_of_service_url": "https://doubleword.ai/terms-of-service",
       "status_page_url": "https://status.doubleword.ai",
-      "zdr_endpoint_count": 14,
+      "zdr_endpoint_count": 13,
       "zdr_models_count": 8
-    },
-    {
-      "name": "Relace",
-      "slug": "relace",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://relace.ai/legal/privacy-policy",
-      "terms_of_service_url": "https://relace.ai/legal/terms-of-use",
-      "status_page_url": "https://status.relace.ai/",
-      "zdr_endpoint_count": 14,
-      "zdr_models_count": 10
-    },
-    {
-      "name": "Crusoe",
-      "slug": "crusoe",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://legal.crusoe.ai/open-router#cloud-privacy-policy",
-      "terms_of_service_url": "https://legal.crusoe.ai/open-router#managed-inference-tos-open-router",
-      "status_page_url": "https://status.crusoecloud.com/",
-      "zdr_endpoint_count": 13,
-      "zdr_models_count": 11
-    },
-    {
-      "name": "Featherless",
-      "slug": "featherless",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [
-        "US"
-      ],
-      "privacy_policy_url": "https://featherless.ai/privacy",
-      "terms_of_service_url": "https://featherless.ai/terms",
-      "status_page_url": "https://featherless.ai/status",
-      "zdr_endpoint_count": 13,
-      "zdr_models_count": 13
     },
     {
       "name": "Morph",
@@ -361,7 +325,7 @@
       "terms_of_service_url": "https://www.morphllm.com/privacy/tos",
       "status_page_url": null,
       "zdr_endpoint_count": 13,
-      "zdr_models_count": 12
+      "zdr_models_count": 11
     },
     {
       "name": "Sail Research",
@@ -374,6 +338,18 @@
       "status_page_url": "https://status.sailresearch.com/",
       "zdr_endpoint_count": 13,
       "zdr_models_count": 7
+    },
+    {
+      "name": "Crusoe",
+      "slug": "crusoe",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://legal.crusoe.ai/open-router#cloud-privacy-policy",
+      "terms_of_service_url": "https://legal.crusoe.ai/open-router#managed-inference-tos-open-router",
+      "status_page_url": "https://status.crusoecloud.com/",
+      "zdr_endpoint_count": 12,
+      "zdr_models_count": 10
     },
     {
       "name": "Reka",
@@ -415,6 +391,45 @@
       "zdr_models_count": 6
     },
     {
+      "name": "Relace",
+      "slug": "relace",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://relace.ai/legal/privacy-policy",
+      "terms_of_service_url": "https://relace.ai/legal/terms-of-use",
+      "status_page_url": "https://status.relace.ai/",
+      "zdr_endpoint_count": 10,
+      "zdr_models_count": 9
+    },
+    {
+      "name": "River",
+      "slug": "river",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [
+        "FI",
+        "IS"
+      ],
+      "privacy_policy_url": "https://river.ai/privacy-policy",
+      "terms_of_service_url": "https://console.river.ai/terms",
+      "status_page_url": null,
+      "zdr_endpoint_count": 9,
+      "zdr_models_count": 9
+    },
+    {
+      "name": "Groq",
+      "slug": "groq",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://groq.com/privacy-policy/",
+      "terms_of_service_url": "https://groq.com/terms-of-use/",
+      "status_page_url": "https://status.groq.com/",
+      "zdr_endpoint_count": 8,
+      "zdr_models_count": 8
+    },
+    {
       "name": "Inferact vLLM",
       "slug": "inferact-vllm",
       "headquarters": "US",
@@ -426,18 +441,6 @@
       "privacy_policy_url": "https://inferact.ai/privacy-policy",
       "terms_of_service_url": "https://inferact.ai/ortoc",
       "status_page_url": null,
-      "zdr_endpoint_count": 9,
-      "zdr_models_count": 8
-    },
-    {
-      "name": "Groq",
-      "slug": "groq",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://groq.com/privacy-policy/",
-      "terms_of_service_url": "https://groq.com/terms-of-use/",
-      "status_page_url": "https://status.groq.com/",
       "zdr_endpoint_count": 8,
       "zdr_models_count": 8
     },
@@ -470,6 +473,26 @@
       "zdr_models_count": 8
     },
     {
+      "name": "Pearl Research",
+      "slug": "pearl-research",
+      "headquarters": "IL",
+      "jurisdiction_group": "Other/Unknown",
+      "datacenters": [
+        "US",
+        "DE",
+        "CZ",
+        "ES",
+        "SE",
+        "AU",
+        "IL"
+      ],
+      "privacy_policy_url": "https://pearlresearch.ai/legal/privacy",
+      "terms_of_service_url": "https://pearlresearch.ai/legal/terms",
+      "status_page_url": "https://status.pearlresearch.ai/",
+      "zdr_endpoint_count": 8,
+      "zdr_models_count": 8
+    },
+    {
       "name": "PrimaLabs",
       "slug": "primalabs",
       "headquarters": "US",
@@ -480,21 +503,6 @@
       "status_page_url": "https://status.primalabs.ai/",
       "zdr_endpoint_count": 8,
       "zdr_models_count": 7
-    },
-    {
-      "name": "River",
-      "slug": "river",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [
-        "FI",
-        "IS"
-      ],
-      "privacy_policy_url": "https://river.ai/privacy-policy",
-      "terms_of_service_url": "https://console.river.ai/terms",
-      "status_page_url": null,
-      "zdr_endpoint_count": 8,
-      "zdr_models_count": 8
     },
     {
       "name": "ModelRun",
@@ -523,22 +531,16 @@
       "zdr_models_count": 7
     },
     {
-      "name": "Pearl Research",
-      "slug": "pearl-research",
-      "headquarters": "IL",
-      "jurisdiction_group": "Other/Unknown",
+      "name": "Venice",
+      "slug": "venice",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
       "datacenters": [
-        "US",
-        "DE",
-        "CZ",
-        "ES",
-        "SE",
-        "AU",
-        "IL"
+        "US"
       ],
-      "privacy_policy_url": "https://pearlresearch.ai/legal/privacy",
-      "terms_of_service_url": "https://pearlresearch.ai/legal/terms",
-      "status_page_url": "https://status.pearlresearch.ai/",
+      "privacy_policy_url": "https://venice.ai/legal/privacy-policy",
+      "terms_of_service_url": "https://venice.ai/legal/tos",
+      "status_page_url": null,
       "zdr_endpoint_count": 7,
       "zdr_models_count": 7
     },
@@ -557,18 +559,6 @@
       "zdr_models_count": 6
     },
     {
-      "name": "Io Net",
-      "slug": "io-net",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://io.net/privacy",
-      "terms_of_service_url": "https://io.net/terms",
-      "status_page_url": "https://status.io.net/",
-      "zdr_endpoint_count": 6,
-      "zdr_models_count": 6
-    },
-    {
       "name": "Liquid",
       "slug": "liquid",
       "headquarters": "US",
@@ -577,18 +567,6 @@
       "privacy_policy_url": "https://www.liquid.ai/privacy-policy",
       "terms_of_service_url": "https://www.liquid.ai/terms-conditions",
       "status_page_url": null,
-      "zdr_endpoint_count": 6,
-      "zdr_models_count": 6
-    },
-    {
-      "name": "Makora",
-      "slug": "makora",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": null,
-      "terms_of_service_url": null,
-      "status_page_url": "https://status.makora.com",
       "zdr_endpoint_count": 6,
       "zdr_models_count": 6
     },
@@ -605,6 +583,18 @@
       "zdr_models_count": 5
     },
     {
+      "name": "Io Net",
+      "slug": "io-net",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://io.net/privacy",
+      "terms_of_service_url": "https://io.net/terms",
+      "status_page_url": "https://status.io.net/",
+      "zdr_endpoint_count": 5,
+      "zdr_models_count": 5
+    },
+    {
       "name": "Krea",
       "slug": "krea",
       "headquarters": "US",
@@ -613,6 +603,32 @@
       "privacy_policy_url": "https://www.krea.ai/privacy-policy",
       "terms_of_service_url": "https://www.krea.ai/terms",
       "status_page_url": null,
+      "zdr_endpoint_count": 5,
+      "zdr_models_count": 5
+    },
+    {
+      "name": "ScaleDown",
+      "slug": "scaledown",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://scaledown.ai/privacy",
+      "terms_of_service_url": "https://scaledown.ai/terms",
+      "status_page_url": null,
+      "zdr_endpoint_count": 5,
+      "zdr_models_count": 5
+    },
+    {
+      "name": "Tenstorrent",
+      "slug": "tenstorrent",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [
+        "US"
+      ],
+      "privacy_policy_url": "https://tenstorrent.com/privacy",
+      "terms_of_service_url": "https://console.tenstorrent.com/terms",
+      "status_page_url": "https://status.tenstorrent.com/",
       "zdr_endpoint_count": 5,
       "zdr_models_count": 5
     },
@@ -629,18 +645,16 @@
       "zdr_models_count": 5
     },
     {
-      "name": "Venice",
-      "slug": "venice",
+      "name": "Makora",
+      "slug": "makora",
       "headquarters": "US",
       "jurisdiction_group": "US",
-      "datacenters": [
-        "US"
-      ],
-      "privacy_policy_url": "https://venice.ai/legal/privacy-policy",
-      "terms_of_service_url": "https://venice.ai/legal/tos",
-      "status_page_url": null,
-      "zdr_endpoint_count": 5,
-      "zdr_models_count": 5
+      "datacenters": [],
+      "privacy_policy_url": "https://www.makora.com/privacy-policy",
+      "terms_of_service_url": "https://www.makora.com/terms-of-service",
+      "status_page_url": "https://status.makora.com",
+      "zdr_endpoint_count": 4,
+      "zdr_models_count": 4
     },
     {
       "name": "SambaNova",
@@ -655,32 +669,6 @@
       "zdr_models_count": 4
     },
     {
-      "name": "ScaleDown",
-      "slug": "scaledown",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://scaledown.ai/privacy",
-      "terms_of_service_url": "https://scaledown.ai/terms",
-      "status_page_url": null,
-      "zdr_endpoint_count": 4,
-      "zdr_models_count": 4
-    },
-    {
-      "name": "Tenstorrent",
-      "slug": "tenstorrent",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [
-        "US"
-      ],
-      "privacy_policy_url": "https://tenstorrent.com/privacy",
-      "terms_of_service_url": "https://console.tenstorrent.com/terms",
-      "status_page_url": "https://status.tenstorrent.com/",
-      "zdr_endpoint_count": 4,
-      "zdr_models_count": 4
-    },
-    {
       "name": "Upstage",
       "slug": "upstage",
       "headquarters": "KR",
@@ -691,18 +679,6 @@
       "status_page_url": null,
       "zdr_endpoint_count": 4,
       "zdr_models_count": 4
-    },
-    {
-      "name": "Anyscale",
-      "slug": "anyscale",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [],
-      "privacy_policy_url": "https://www.anyscale.com/privacy-policy",
-      "terms_of_service_url": "https://www.anyscale.com/terms",
-      "status_page_url": null,
-      "zdr_endpoint_count": 3,
-      "zdr_models_count": 2
     },
     {
       "name": "Cerebras",
@@ -741,6 +717,18 @@
       "zdr_models_count": 3
     },
     {
+      "name": "Anyscale",
+      "slug": "anyscale",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [],
+      "privacy_policy_url": "https://www.anyscale.com/privacy-policy",
+      "terms_of_service_url": "https://www.anyscale.com/terms",
+      "status_page_url": null,
+      "zdr_endpoint_count": 2,
+      "zdr_models_count": 2
+    },
+    {
       "name": "AssemblyAI",
       "slug": "assemblyai",
       "headquarters": "US",
@@ -751,6 +739,21 @@
       "privacy_policy_url": "https://www.assemblyai.com/legal/privacy-policy",
       "terms_of_service_url": "https://www.assemblyai.com/legal/terms-of-service",
       "status_page_url": "https://status.assemblyai.com",
+      "zdr_endpoint_count": 2,
+      "zdr_models_count": 2
+    },
+    {
+      "name": "Confidential AI",
+      "slug": "confidential-ai",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
+      "datacenters": [
+        "US",
+        "SV"
+      ],
+      "privacy_policy_url": "https://confidential.ai/legal/privacy-policy",
+      "terms_of_service_url": "https://confidential.ai/legal/terms-of-service",
+      "status_page_url": "https://status.confidential.ai",
       "zdr_endpoint_count": 2,
       "zdr_models_count": 2
     },
@@ -776,7 +779,7 @@
       "datacenters": [
         "ID"
       ],
-      "privacy_policy_url": "https://www.cloudeka.id/id/privacy-policy/",
+      "privacy_policy_url": "https://www.cloudeka.id/privacy-policy/",
       "terms_of_service_url": "https://docs.cloudeka.ai/service-portal-ai/end-user-license-agreement",
       "status_page_url": null,
       "zdr_endpoint_count": 2,
@@ -799,8 +802,8 @@
     {
       "name": "Ornn",
       "slug": "ornn",
-      "headquarters": null,
-      "jurisdiction_group": "Other/Unknown",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
       "datacenters": [],
       "privacy_policy_url": "https://ornn.com/privacy-policy",
       "terms_of_service_url": "https://ornn.com/terms-of-use",
@@ -833,21 +836,6 @@
       "status_page_url": null,
       "zdr_endpoint_count": 2,
       "zdr_models_count": 2
-    },
-    {
-      "name": "Confidential AI",
-      "slug": "confidential-ai",
-      "headquarters": "US",
-      "jurisdiction_group": "US",
-      "datacenters": [
-        "US",
-        "SV"
-      ],
-      "privacy_policy_url": "https://confidential.ai/legal/privacy-policy",
-      "terms_of_service_url": "https://confidential.ai/legal/terms-of-service",
-      "status_page_url": "https://status.confidential.ai",
-      "zdr_endpoint_count": 1,
-      "zdr_models_count": 1
     },
     {
       "name": "Hyperbolic",
@@ -920,7 +908,7 @@
       "headquarters": "PL",
       "jurisdiction_group": "EU/EEA",
       "datacenters": [],
-      "privacy_policy_url": "https://www.aionlabs.ai/privacy-policy/",
+      "privacy_policy_url": "https://www.aionlabs.ai/privacy/",
       "terms_of_service_url": "https://www.aionlabs.ai/terms/",
       "status_page_url": null,
       "zdr_endpoint_count": 0,
@@ -944,9 +932,9 @@
       "headquarters": null,
       "jurisdiction_group": "Other/Unknown",
       "datacenters": [],
-      "privacy_policy_url": null,
-      "terms_of_service_url": null,
-      "status_page_url": null,
+      "privacy_policy_url": "https://legal.alchemy.com/",
+      "terms_of_service_url": "https://legal.alchemy.com/",
+      "status_page_url": "https://status.alchemy.com/",
       "zdr_endpoint_count": 0,
       "zdr_models_count": 0
     },
@@ -1406,6 +1394,18 @@
       "zdr_models_count": 0
     },
     {
+      "name": "Nebius",
+      "slug": "nebius",
+      "headquarters": "NL",
+      "jurisdiction_group": "EU/EEA",
+      "datacenters": [],
+      "privacy_policy_url": "https://docs.nebius.com/legal/privacy",
+      "terms_of_service_url": "https://docs.nebius.com/legal/studio/terms-of-use/",
+      "status_page_url": null,
+      "zdr_endpoint_count": 0,
+      "zdr_models_count": 0
+    },
+    {
       "name": "Nex AGI",
       "slug": "nex-agi",
       "headquarters": "CN",
@@ -1651,7 +1651,7 @@
       "datacenters": [
         "US"
       ],
-      "privacy_policy_url": null,
+      "privacy_policy_url": "https://platform.stepfun.ai/docs/en/agreement/userprivacy",
       "terms_of_service_url": "https://platform.stepfun.ai/docs/en/agreement/userservice",
       "status_page_url": null,
       "zdr_endpoint_count": 0,
@@ -1712,8 +1712,8 @@
     {
       "name": "Thinking Machines",
       "slug": "thinkingmachines",
-      "headquarters": null,
-      "jurisdiction_group": "Other/Unknown",
+      "headquarters": "US",
+      "jurisdiction_group": "US",
       "datacenters": [],
       "privacy_policy_url": "https://thinkingmachines.ai/legal/privacy/",
       "terms_of_service_url": "https://thinkingmachines.ai/openrouter-addendum/",
@@ -1768,8 +1768,8 @@
       "datacenters": [
         "SG"
       ],
-      "privacy_policy_url": "https://chat.z.ai/legal-agreement/privacy-policy",
-      "terms_of_service_url": "https://chat.z.ai/legal-agreement/terms-of-service",
+      "privacy_policy_url": "https://docs.z.ai/legal-agreement/privacy-policy",
+      "terms_of_service_url": "https://docs.z.ai/legal-agreement/terms-of-use",
       "status_page_url": null,
       "zdr_endpoint_count": 0,
       "zdr_models_count": 0

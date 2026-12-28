@@ -1,45 +1,48 @@
-# Fiyat Değişiklikleri (2026-12-23)
+# Fiyat Değişiklikleri (2026-12-28)
 
-- YENI `particle-ai/particle-1:free`: $0.0/$0.0
-- `google/gemma-3-4b-it`: $0.05/$0.1 -> $0.04/$0.05
-- `nvidia/nemotron-3.5-lightning`: $0.02/$0.096 -> $0.025/$0.1
-- `deepseek/deepseek-v4.1-flash-1214:batch`: $0.05/$0.15 -> $0.03/$0.114
-- `deepseek/deepseek-v4.1-flash-1214`: $0.034/$0.6 -> $0.019/$0.13
-- `~deepseek/deepseek-flash-latest`: $0.034/$0.6 -> $0.019/$0.13
-- `google/gemma-3-27b-it`: $0.08/$0.45 -> $0.08/$0.16
-- `google/gemma-4-26b-a4b-it`: $0.0562/$0.1688 -> $0.075/$0.225
-- YENI `subquadratic/subq-savant-1.5`: $0.05/$0.25
-- `thinkingmachines/inkling-2-mini`: $0.0248/$0.099 -> $0.06/$0.24
-- `z-ai/glm-5.3-flash`: $0.042/$0.184 -> $0.075/$0.25
-- `~z-ai/glm-flash-latest`: $0.042/$0.184 -> $0.075/$0.25
-- `openai/gpt-oss-120b`: $0.037/$0.17 -> $0.09/$0.36
-- `cognitivecomputations/dolphin-mistral-24b-venice-edition`: $0.2/$0.9 -> $0.1/$0.45
-- `deepseek/deepseek-v4.1-flash`: $0.05/$0.48 -> $0.13/$0.59
-- `qwen/qwen3-235b-a22b-2507`: $0.09/$0.55 -> $0.14/$0.8
-- `qwen/qwen3.5-35b-a3b`: $0.065/$0.75 -> $0.15/$1.0
-- `qwen/qwen3-next-80b-a3b-instruct`: $0.1/$1.1 -> $0.09/$1.1
-- `qwen/qwen3.8-27b:tee`: $0.075/$1.56 -> $0.04/$1.25
-- YENI `thinkingmachines/inkling-2-small:tee`: $0.3/$1.0
-- `z-ai/glm-5.3`: $0.0697/$1.4 -> $0.0774/$1.554
-- `amazon/ergo-1.0:batch`: $0.5/$1.5 -> $0.448/$1.357
-- `deepseek/deepseek-v4-pro`: $0.8812/$1.5082 -> $0.8882/$1.5082
-- `amazon/ergo-1.0`: $0.78/$2.34 -> $1.0/$3.0
-- `z-ai/glm-5.1`: $0.94/$2.95 -> $0.966/$3.036
-- YENI `google/gemini-nano-banana-3:batch`: $0.75/$3.75
-- `z-ai/glm-5.1:tee`: $0.94/$2.95 -> $1.25/$4.0
-- YENI `anthropic/claude-sonnet-5.6:batch`: $1.0/$5.0
-- YENI `z-ai/glm-5.3:tee`: $1.8/$5.75
-- YENI `~z-ai/glm-latest:tee`: $1.8/$5.75
-- `moonshotai/kimi-k3.1-pro`: $0.207/$8.1 -> $0.3/$8.0
-- `~moonshotai/kimi-pro-latest`: $0.207/$8.1 -> $0.3/$8.0
-- YENI `anthropic/claude-opus-5.6:batch`: $2.0/$10.0
-- YENI `anthropic/claude-sonnet-5.6`: $2.0/$10.0
-- YENI `anthropic/claude-opus-5.6`: $4.0/$20.0
-- YENI `moonshotai/kimi-k3.1-pro:tee`: $4.0/$20.0
-- YENI `~moonshotai/kimi-pro-latest:tee`: $4.0/$20.0
-- `openai/gpt-5.6-sol`: $5.0/$30.0 -> $5.5/$33.0
-- YENI `openai/gpt-6.2-cyber`: $40.0/$200.0
-- KALDIRILDI `inclusionai/ling-3.0-flash`: $0.021/$0.063
-- KALDIRILDI `nousresearch/hermes-4-405b`: $1.0/$3.0
-- KALDIRILDI `nvidia/nemotron-3-nano-30b-a3b`: $0.06/$0.24
-- KALDIRILDI `scaledown/toolcall-fast:free`: $0.0/$0.0
+- YENI `scaledown/toolcall-fast`: $0.04/$0.0
+- `meta-llama/llama-3.1-8b-instruct`: $0.05/$0.08 -> $0.02/$0.04
+- YENI `mistralai/mistral-nemo:tee`: $0.03/$0.03
+- `deepseek/deepseek-v4.1-flash-1214`: $0.019/$0.13 -> $0.02/$0.1
+- `~deepseek/deepseek-flash-latest`: $0.019/$0.13 -> $0.02/$0.1
+- `thinkingmachines/inkling-2-mini`: $0.06/$0.24 -> $0.0248/$0.099
+- `google/gemma-3-4b-it`: $0.04/$0.05 -> $0.05/$0.1
+- `deepseek/deepseek-v4.1-flash-1214:batch`: $0.03/$0.114 -> $0.023/$0.135
+- `tencent/hy4-flash`: $0.07/$0.281 -> $0.035/$0.1405
+- YENI `tencent/hy4.1-flash`: $0.035/$0.1405
+- `google/gemma-4-31b-it`: $0.2/$0.4 -> $0.069/$0.116
+- `nvidia/nemotron-3.5-lightning`: $0.025/$0.1 -> $0.05/$0.16
+- `deepseek/deepseek-v4.1-flash`: $0.13/$0.59 -> $0.05/$0.24
+- `google/gemma-4-31b-it:tee`: $0.096/$0.296 -> $0.095/$0.29
+- `qwen/qwen3-30b-a3b-instruct-2507`: $0.1/$0.3 -> $0.09/$0.3
+- `qwen/qwen4-35b-a3b`: $0.02/$0.15 -> $0.06/$0.36
+- YENI `qwen/qwen3-30b-a3b-instruct-2507:tee`: $0.1/$0.32
+- `google/gemma-3-27b-it`: $0.08/$0.16 -> $0.08/$0.45
+- YENI `openai/gpt-oss-120b:tee`: $0.12/$0.5
+- YENI `qwen/qwen3-vl-30b-a3b-instruct:tee`: $0.17/$0.65
+- YENI `qwen/qwen3-coder-next:tee`: $0.11/$0.8
+- `cognitivecomputations/dolphin-mistral-24b-venice-edition`: $0.1/$0.45 -> $0.2/$0.9
+- `qwen/qwen3.5-35b-a3b`: $0.15/$1.0 -> $0.14/$1.0
+- `deepseek/deepseek-v4.1-flash-1214:tee`: $0.55/$1.4 -> $0.21/$1.1
+- `~deepseek/deepseek-flash-latest:tee`: $0.55/$1.4 -> $0.21/$1.1
+- `meta/muse-glimmer-1.5`: $0.3/$1.2 -> $0.29/$1.2
+- YENI `meta/muse-glimmer-1.5:tee`: $0.3/$1.2
+- YENI `moonshotai/kimi-k3.2-flash`: $0.3/$1.2
+- `inclusionai/ling-3.1-flash`: $0.075/$0.225 -> $0.4/$1.2
+- `amazon/ergo-1.0:batch`: $0.448/$1.357 -> $0.5/$1.337
+- `deepseek/deepseek-v4-pro`: $0.8882/$1.5082 -> $0.89/$1.5069
+- `z-ai/glm-5.3`: $0.0774/$1.554 -> $0.45/$2.0
+- YENI `tencent/hy4.1-flash:tee`: $0.6/$2.4
+- `qwen/qwen3.5-397b-a17b`: $0.45/$3.0 -> $0.5/$3.6
+- `deepseek/deepseek-v4-pro-0813`: $0.66/$1.98 -> $1.32/$3.96
+- `~deepseek/deepseek-pro-latest`: $0.66/$1.98 -> $1.32/$3.96
+- YENI `deepseek/deepseek-v3.2:tee`: $1.42/$4.7
+- `amazon/ergo-1.0:tee`: $0.85/$2.65 -> $1.6/$5.05
+- `z-ai/glm-5.1`: $0.966/$3.036 -> $1.95/$6.2
+- `z-ai/glm-5.1:tee`: $1.25/$4.0 -> $1.95/$6.2
+- `moonshotai/kimi-k3.1-pro:tee`: $4.0/$20.0 -> $2.7/$13.5
+- `~moonshotai/kimi-pro-latest:tee`: $4.0/$20.0 -> $2.7/$13.5
+- `juice/juice-1`: $3.2/$17.6 -> $4.0/$22.0
+- KALDIRILDI `moonshotai/kimi-k3:tee`: $1.85/$9.5
+- KALDIRILDI `thinkingmachines/inkling-small`: $0.45/$1.2
+- KALDIRILDI `~moonshotai/kimi-latest:tee`: $1.85/$9.5
