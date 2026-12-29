@@ -4,9 +4,6 @@
 
 # ai-fp-radar
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![CI — Validate & Test](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/ci.yml)
 [![Update AI F/P Radar](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/update-radar.yml/badge.svg)](https://github.com/bahattinyunus/ai-fp-radar/actions/workflows/update-radar.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
