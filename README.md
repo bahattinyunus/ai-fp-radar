@@ -758,3 +758,10 @@ Depodaki tüm karar kurallarını ve hesaplamaları şekillendiren seçkin ilkel
 ---
 
 Katkı kuralları için [`AGENTS.md`](AGENTS.md) ve [`CONTRIBUTING.md`](CONTRIBUTING.md) dosyalarına bakın. Lisans: [MIT](LICENSE).
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
